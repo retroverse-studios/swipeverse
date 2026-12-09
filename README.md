@@ -183,6 +183,10 @@ Decisions made while designing the store — recorded so future work doesn't rel
 - **React Flow** — Visual editor
 - **PWA** — Offline support
 
+## How it is made
+
+Michael Borck had the idea for SwipeVerse and directs the work. Generative AI models were used all through its development, for brainstorming, for trying out versions, and for writing most of the code, the starter decks and the text. He reviews and approves what is published. The game can also call an AI model of the player's choice while it runs. That is a feature, described above.
+
 ## License
 
 MIT — RetroVerse Studios

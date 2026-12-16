@@ -6,24 +6,24 @@
     {
       "prompt": "Survey Ship Meridian pings home: a dormant precursor megastructure drifts at the rim, its hull older than your empire's charters. How do you claim it?",
       "leftChoice": {
-        "text": "Commit a war fleet to secure the site",
-        "effects": {
-          "Power": -10,
-          "Wealth": -15,
-          "People": -5,
-          "Knowledge": 20
-        },
-        "nextCardIndex": 1
-      },
-      "rightChoice": {
         "text": "Slip in a small science team quietly",
         "effects": {
           "Power": 0,
           "Wealth": -5,
           "People": 5,
-          "Knowledge": 8
+          "Knowledge": 6
         },
         "nextCardIndex": 2
+      },
+      "rightChoice": {
+        "text": "Commit a war fleet to secure the site",
+        "effects": {
+          "Power": -10,
+          "Wealth": -15,
+          "People": -5,
+          "Knowledge": 16
+        },
+        "nextCardIndex": 1
       },
       "archetype": "opportunity"
     },
@@ -35,7 +35,7 @@
           "Power": 0,
           "Wealth": -10,
           "People": 0,
-          "Knowledge": 10
+          "Knowledge": 8
         },
         "nextCardIndex": 3
       },
@@ -45,7 +45,7 @@
           "Power": -5,
           "Wealth": 0,
           "People": -10,
-          "Knowledge": 20
+          "Knowledge": 16
         },
         "nextCardIndex": 4
       },
@@ -117,7 +117,7 @@
           "Power": 5,
           "Wealth": 0,
           "People": -20,
-          "Knowledge": 10
+          "Knowledge": 8
         },
         "nextCardIndex": 8
       },
@@ -155,7 +155,7 @@
           "Power": -15,
           "Wealth": 0,
           "People": 0,
-          "Knowledge": 25
+          "Knowledge": 20
         },
         "nextCardIndex": 9
       },
@@ -165,7 +165,7 @@
           "Power": 0,
           "Wealth": -5,
           "People": 0,
-          "Knowledge": 10
+          "Knowledge": 8
         },
         "nextCardIndex": 10
       },
@@ -227,7 +227,7 @@
           "Power": -15,
           "Wealth": 10,
           "People": 0,
-          "Knowledge": 5
+          "Knowledge": 4
         },
         "nextCardIndex": 12
       },
@@ -261,7 +261,7 @@
           "Power": 15,
           "Wealth": 0,
           "People": -10,
-          "Knowledge": 10
+          "Knowledge": 8
         },
         "nextCardIndex": 14
       },
@@ -275,7 +275,7 @@
           "Power": 25,
           "Wealth": 0,
           "People": -20,
-          "Knowledge": 5
+          "Knowledge": 4
         },
         "nextCardIndex": 14
       },
@@ -294,6 +294,16 @@
     {
       "prompt": "An intelligence officer brings evidence that saboteurs have infiltrated the expedition's inner circle.",
       "leftChoice": {
+        "text": "Feed them false data instead",
+        "effects": {
+          "Power": 0,
+          "Wealth": 5,
+          "People": 0,
+          "Knowledge": 4
+        },
+        "nextCardIndex": 16
+      },
+      "rightChoice": {
         "text": "Purge the suspected agents",
         "effects": {
           "Power": 5,
@@ -302,16 +312,6 @@
           "Knowledge": 0
         },
         "nextCardIndex": 15
-      },
-      "rightChoice": {
-        "text": "Feed them false data instead",
-        "effects": {
-          "Power": 0,
-          "Wealth": 5,
-          "People": 0,
-          "Knowledge": 5
-        },
-        "nextCardIndex": 16
       },
       "archetype": "advisor"
     },
@@ -347,7 +347,7 @@
           "Power": -20,
           "Wealth": 0,
           "People": -10,
-          "Knowledge": 30
+          "Knowledge": 24
         },
         "nextCardIndex": 17
       },
@@ -357,7 +357,7 @@
           "Power": 0,
           "Wealth": -10,
           "People": 0,
-          "Knowledge": 15
+          "Knowledge": 12
         },
         "nextCardIndex": 18
       },
@@ -371,7 +371,7 @@
           "Power": 0,
           "Wealth": -15,
           "People": 0,
-          "Knowledge": 10
+          "Knowledge": 8
         },
         "nextCardIndex": 17
       },
@@ -395,7 +395,7 @@
           "Power": 0,
           "Wealth": -15,
           "People": 0,
-          "Knowledge": 20
+          "Knowledge": 16
         },
         "nextCardIndex": 18
       },
@@ -419,7 +419,7 @@
           "Power": 5,
           "Wealth": 0,
           "People": 5,
-          "Knowledge": 10
+          "Knowledge": 8
         },
         "nextCardIndex": 19
       },
@@ -465,7 +465,7 @@
           "Power": 10,
           "Wealth": 10,
           "People": 10,
-          "Knowledge": 10
+          "Knowledge": 8
         }
       },
       "rightChoice": {
@@ -474,7 +474,7 @@
           "Power": 15,
           "Wealth": 5,
           "People": -5,
-          "Knowledge": 10
+          "Knowledge": 8
         }
       },
       "archetype": "terminal"

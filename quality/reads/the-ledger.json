@@ -24,16 +24,16 @@
   "Knowledge": "-"
  },
  "2L": {
-  "text": "Pour cash into paid acquisition",
-  "Wealth": "-",
-  "People": "-",
-  "Knowledge": "-"
- },
- "2R": {
   "text": "Polish the product before scaling spend",
   "Wealth": "-",
   "People": "+",
   "Knowledge": "+"
+ },
+ "2R": {
+  "text": "Pour cash into paid acquisition",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
  },
  "3L": {
   "text": "Sign for the full round and board seats",

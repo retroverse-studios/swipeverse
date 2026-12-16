@@ -184,17 +184,17 @@
   "People": "?"
  },
  "15L": {
+  "text": "Wait it out on the ground",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "15R": {
   "text": "Punch through the storm",
   "Power": "+",
   "Wealth": "+",
   "People": "-",
   "Knowledge": "-"
- },
- "15R": {
-  "text": "Wait it out on the ground",
-  "Power": "-",
-  "Wealth": "-",
-  "People": "+"
  },
  "16L": {
   "text": "Give the kid his shot",

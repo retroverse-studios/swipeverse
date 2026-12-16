@@ -70,18 +70,18 @@
   "Knowledge": "-"
  },
  "5L": {
-  "text": "Mandate code review on everything",
-  "Power": "-",
-  "Wealth": "-",
-  "People": "-",
-  "Knowledge": "+"
- },
- "5R": {
   "text": "Waive reviews to hit the date",
   "Power": "+",
   "Wealth": "+",
   "People": "+",
   "Knowledge": "-"
+ },
+ "5R": {
+  "text": "Mandate code review on everything",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
  },
  "6L": {
   "text": "Invest in the test suite now",

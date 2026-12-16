@@ -3,7 +3,7 @@
   "text": "Build it",
   "Power": "+",
   "Wealth": "+",
-  "People": "?"
+  "People": "-"
  },
  "0R": {
   "text": "Run a needs assessment first",
@@ -24,16 +24,16 @@
   "People": "+"
  },
  "2L": {
-  "text": "Use the vendor anyway",
-  "Power": "+",
-  "Wealth": "+",
-  "People": "-"
- },
- "2R": {
   "text": "Choose a sovereign host",
   "Power": "-",
   "Wealth": "-",
   "People": "+"
+ },
+ "2R": {
+  "text": "Use the vendor anyway",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
  },
  "3L": {
   "text": "Support the cut",
@@ -45,19 +45,22 @@
   "text": "Propose redeployment",
   "Power": "-",
   "Wealth": "-",
-  "People": "+"
+  "People": "+",
+  "Knowledge": "+"
  },
  "4L": {
   "text": "Sign the contract",
   "Power": "+",
   "Wealth": "+",
-  "People": "-"
+  "People": "-",
+  "Knowledge": "+"
  },
  "4R": {
   "text": "Demand provenance",
   "Power": "-",
   "Wealth": "-",
-  "People": "+"
+  "People": "+",
+  "Knowledge": "-"
  },
  "5L": {
   "text": "Say it is low-risk",
@@ -103,9 +106,8 @@
   "Knowledge": "-"
  },
  "8R": {
-  "text": "Provide a sanctioned tool",
-  "Power": "+",
-  "Wealth": "-",
+  "text": "Pay for a sanctioned tool",
+  "Power": "-",
   "People": "+",
   "Knowledge": "+"
  },
@@ -113,13 +115,13 @@
   "text": "Absorb the cost",
   "Power": "-",
   "Wealth": "+",
-  "People": "?"
+  "Knowledge": "+"
  },
  "9R": {
-  "text": "Renegotiate",
+  "text": "Renegotiate, and freeze the pilot meanwhile",
   "Power": "+",
   "Wealth": "-",
-  "People": "?"
+  "Knowledge": "-"
  },
  "10L": {
   "text": "Migrate quickly",
@@ -146,14 +148,16 @@
   "People": "+"
  },
  "12L": {
-  "text": "Adopt the template",
+  "text": "Adopt the template and move on",
+  "Power": "+",
   "Wealth": "+",
   "People": "-",
   "Knowledge": "-"
  },
  "12R": {
-  "text": "Design a proportionate framework",
-  "Power": "+",
+  "text": "Take the time to design a proportionate one",
+  "Power": "-",
+  "Wealth": "-",
   "People": "+",
   "Knowledge": "+"
  },
@@ -176,8 +180,8 @@
   "Knowledge": "-"
  },
  "14R": {
-  "text": "Focus on the customer problem",
-  "Power": "+",
+  "text": "Hold off and study the customer problem",
+  "Power": "-",
   "People": "+",
   "Knowledge": "+"
  },
@@ -209,13 +213,15 @@
   "text": "Deploy it",
   "Power": "+",
   "Wealth": "+",
-  "People": "-"
+  "People": "-",
+  "Knowledge": "+"
  },
  "17R": {
   "text": "Keep the human in the loop",
   "Power": "-",
   "Wealth": "-",
-  "People": "+"
+  "People": "+",
+  "Knowledge": "-"
  },
  "18L": {
   "text": "Promise a fixed roadmap",
@@ -227,6 +233,7 @@
   "text": "Present scenarios and assumptions",
   "Power": "-",
   "Wealth": "-",
-  "People": "+"
+  "People": "+",
+  "Knowledge": "+"
  }
 }

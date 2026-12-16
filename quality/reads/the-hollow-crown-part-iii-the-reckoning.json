@@ -180,17 +180,17 @@
   "Knowledge": "+"
  },
  "14L": {
-  "text": "Pay the debt in full at once",
-  "Power": "-",
-  "Wealth": "-",
-  "Knowledge": "+"
- },
- "14R": {
   "text": "Defy him and man the walls",
   "Power": "+",
   "Wealth": "+",
   "People": "+",
   "Knowledge": "-"
+ },
+ "14R": {
+  "text": "Pay the debt in full at once",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
  },
  "15L": {
   "text": "March west and crush the pretender",

@@ -92,15 +92,15 @@
   "Knowledge": "-"
  },
  "9L": {
-  "text": "Charge it with spears",
-  "Power": "-",
-  "Wealth": "+"
- },
- "9R": {
   "text": "Trap it with fire and pits",
   "Power": "+",
   "Wealth": "+",
   "Knowledge": "+"
+ },
+ "9R": {
+  "text": "Charge it with spears",
+  "Power": "-",
+  "Wealth": "+"
  },
  "10L": {
   "text": "Award it to the seasoned elder",
@@ -175,15 +175,15 @@
   "Knowledge": "-"
  },
  "17L": {
+  "text": "Wait for the ice to thicken",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "17R": {
   "text": "Cross while the way is open",
   "Power": "-",
   "Wealth": "+",
   "People": "-"
- },
- "17R": {
-  "text": "Wait for the ice to thicken",
-  "Wealth": "-",
-  "People": "+"
  },
  "18L": {
   "text": "Cradle the ember with your own body",

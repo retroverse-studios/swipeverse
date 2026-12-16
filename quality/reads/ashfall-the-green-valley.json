@@ -2,7 +2,8 @@
  "0L": {
   "text": "Send one unarmed emissary forward.",
   "Power": "-",
-  "People": "+"
+  "People": "+",
+  "Knowledge": "+"
  },
  "0R": {
   "text": "Roll in with gun-trucks to show strength.",
@@ -12,12 +13,15 @@
  },
  "1L": {
   "text": "Offer trade: fuel and tools for passage.",
+  "Power": "-",
   "Wealth": "-",
+  "People": "+",
   "Knowledge": "+"
  },
  "1R": {
   "text": "Demand the right of settlement.",
   "Power": "+",
+  "Wealth": "+",
   "People": "-"
  },
  "2L": {
@@ -38,26 +42,27 @@
  },
  "3R": {
   "text": "Offer to share pre-war medical knowledge.",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "+",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "4L": {
-  "text": "Pull back and sue for peace.",
-  "Power": "-",
-  "People": "+"
- },
- "4R": {
   "text": "Press the attack into the fields.",
   "Power": "+",
   "Wealth": "+",
   "People": "-"
  },
+ "4R": {
+  "text": "Pull back and sue for peace.",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
  "5L": {
   "text": "Embrace integration; mingle the camps.",
   "Power": "-",
-  "Wealth": "+",
-  "People": "+"
+  "People": "+",
+  "Knowledge": "+"
  },
  "5R": {
   "text": "Keep the convoy separate and self-reliant.",
@@ -67,32 +72,34 @@
  },
  "6L": {
   "text": "Study it patiently with their healers.",
-  "Wealth": "+",
+  "Power": "-",
   "People": "+",
   "Knowledge": "+"
  },
  "6R": {
   "text": "Seize the facility for the convoy alone.",
   "Power": "+",
+  "Wealth": "+",
   "People": "-",
   "Knowledge": "+"
  },
  "7L": {
-  "text": "Rule through fear and garrisons.",
-  "Power": "+",
-  "People": "-"
- },
- "7R": {
   "text": "Rule lightly, keep local leaders in place.",
   "Power": "-",
   "Wealth": "+",
   "People": "+"
  },
+ "7R": {
+  "text": "Rule through fear and garrisons.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
  "8L": {
   "text": "Prepare joint defenses with the valley.",
   "Power": "+",
   "Wealth": "-",
-  "Knowledge": "+"
+  "People": "+"
  },
  "8R": {
   "text": "Send scouts to gauge the threat first.",
@@ -101,6 +108,7 @@
  },
  "9L": {
   "text": "Agree to share the water fairly.",
+  "Power": "-",
   "Wealth": "-",
   "People": "+"
  },
@@ -113,6 +121,7 @@
  "10L": {
   "text": "Crack down hard on all dissent.",
   "Power": "+",
+  "Wealth": "-",
   "People": "-"
  },
  "10R": {
@@ -123,24 +132,25 @@
  "11L": {
   "text": "Ride out to parley with their chief.",
   "Power": "-",
-  "People": "+"
+  "People": "+",
+  "Knowledge": "+"
  },
  "11R": {
   "text": "Fortify the valley mouth and fight.",
   "Power": "+",
   "Wealth": "-",
-  "People": "-",
-  "Knowledge": "+"
+  "People": "-"
  },
  "12L": {
   "text": "Plan an ambush at the fuel-dry pass.",
   "Power": "+",
-  "Wealth": "+",
-  "Knowledge": "+"
+  "Wealth": "-",
+  "People": "-"
  },
  "12R": {
   "text": "Warn the valley and rally every hand.",
   "Power": "+",
+  "Wealth": "-",
   "People": "+"
  },
  "13L": {
@@ -150,13 +160,14 @@
   "People": "-"
  },
  "13R": {
-  "text": "Abandon the valley and flee north.",
+  "text": "Hand the valley back and beg for peace.",
   "Power": "-",
   "Wealth": "-",
-  "People": "-"
+  "People": "+"
  },
  "14L": {
   "text": "Pay tribute in fuel and be rid of them.",
+  "Power": "-",
   "Wealth": "-",
   "People": "+"
  },
@@ -167,13 +178,13 @@
  },
  "15L": {
   "text": "Meet them head-on in a grinding defense.",
-  "Power": "+",
+  "Power": "-",
   "Wealth": "-",
   "People": "-"
  },
  "15R": {
   "text": "Spring a tech-rigged trap to shatter them.",
-  "Power": "+",
+  "Wealth": "-",
   "People": "+",
   "Knowledge": "+"
  },
@@ -197,13 +208,11 @@
  "17R": {
   "text": "Keep the convoy armed as the valley's shield.",
   "Power": "+",
-  "Wealth": "-",
-  "People": "+"
+  "Wealth": "-"
  },
  "18L": {
   "text": "Found an elected council of valley and convoy.",
   "Power": "-",
-  "Wealth": "+",
   "People": "+"
  },
  "18R": {

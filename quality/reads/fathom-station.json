@@ -1,16 +1,16 @@
 {
  "0L": {
-  "text": "Cut air ration and stretch supplies",
-  "Power": "+",
-  "Wealth": "+",
-  "People": "-"
- },
- "0R": {
   "text": "Break protocol and hail the corporate uplink",
   "Power": "-",
   "Wealth": "+",
   "People": "+",
   "Knowledge": "-"
+ },
+ "0R": {
+  "text": "Cut air ration and stretch supplies",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
  },
  "1L": {
   "text": "Dim the lights to save air",

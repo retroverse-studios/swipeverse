@@ -6,24 +6,24 @@
     {
       "prompt": "A courier dies at your feet, and in his hand is a sealed corp case holding a prototype neural implant every faction in the megacity would kill for. What now?",
       "leftChoice": {
-        "text": "Crack the case open and study it alone",
-        "effects": {
-          "Power": -5,
-          "Wealth": 0,
-          "People": 0,
-          "Knowledge": 15
-        },
-        "nextCardIndex": 1
-      },
-      "rightChoice": {
         "text": "Alert your corporate contact immediately",
         "effects": {
-          "Power": 15,
+          "Power": 14,
           "Wealth": -10,
           "People": 0,
-          "Knowledge": 0
+          "Knowledge": -8
         },
         "nextCardIndex": 2
+      },
+      "rightChoice": {
+        "text": "Crack the case open and study it alone",
+        "effects": {
+          "Power": -10,
+          "Wealth": 0,
+          "People": 0,
+          "Knowledge": 14
+        },
+        "nextCardIndex": 1
       },
       "archetype": "chain"
     },
@@ -32,20 +32,20 @@
       "leftChoice": {
         "text": "Let her crack it wide open",
         "effects": {
-          "Power": -10,
-          "Wealth": 12,
+          "Power": -8,
+          "Wealth": 8,
           "People": 0,
-          "Knowledge": 18
+          "Knowledge": 12
         },
-        "nextCardIndex": 5
+        "nextCardIndex": 2
       },
       "rightChoice": {
         "text": "Refuse and keep it sealed",
         "effects": {
           "Power": 10,
           "Wealth": -5,
-          "People": 8,
-          "Knowledge": -5
+          "People": 0,
+          "Knowledge": -8
         },
         "nextCardIndex": 3
       },
@@ -54,24 +54,24 @@
     {
       "prompt": "Zaibatsu Corp sends a chrome-suited agent demanding the return of their stolen property.",
       "leftChoice": {
-        "text": "Hand the implant over cleanly",
+        "text": "Hand back the original and keep a copy",
         "effects": {
-          "Power": 25,
-          "Wealth": -18,
+          "Power": 16,
+          "Wealth": -14,
           "People": 0,
           "Knowledge": -10
         },
-        "nextCardIndex": 6
+        "nextCardIndex": 4
       },
       "rightChoice": {
         "text": "Stall and open negotiations",
         "effects": {
-          "Power": -8,
+          "Power": -10,
           "Wealth": 10,
-          "People": 5,
+          "People": 6,
           "Knowledge": 0
         },
-        "nextCardIndex": 8
+        "nextCardIndex": 3
       },
       "archetype": "faction"
     },
@@ -81,16 +81,16 @@
         "text": "Promise them a bootleg copy",
         "effects": {
           "Power": -12,
-          "Wealth": 20,
-          "People": -5,
+          "Wealth": 14,
+          "People": -8,
           "Knowledge": 8
         },
-        "nextCardIndex": 11
+        "nextCardIndex": 5
       },
       "rightChoice": {
         "text": "Turn them down flat",
         "effects": {
-          "Power": 8,
+          "Power": 10,
           "Wealth": -12,
           "People": 12,
           "Knowledge": 0
@@ -104,20 +104,20 @@
       "leftChoice": {
         "text": "Help evacuate the trapped families",
         "effects": {
-          "Power": -5,
+          "Power": -6,
           "Wealth": 8,
-          "People": 20,
-          "Knowledge": -5
+          "People": 16,
+          "Knowledge": -8
         },
-        "nextCardIndex": 9
+        "nextCardIndex": 5
       },
       "rightChoice": {
         "text": "Hide and protect the implant",
         "effects": {
-          "Power": 5,
-          "Wealth": -5,
-          "People": -18,
-          "Knowledge": 10
+          "Power": 0,
+          "Wealth": -8,
+          "People": -14,
+          "Knowledge": 12
         },
         "nextCardIndex": 7
       },
@@ -128,22 +128,22 @@
       "leftChoice": {
         "text": "Heed him and lay low",
         "effects": {
-          "Power": 6,
-          "Wealth": -5,
-          "People": 10,
+          "Power": 10,
+          "Wealth": -8,
+          "People": 8,
           "Knowledge": -10
         },
-        "nextCardIndex": 9
+        "nextCardIndex": 7
       },
       "rightChoice": {
         "text": "Push forward regardless",
         "effects": {
-          "Power": -8,
-          "Wealth": 12,
+          "Power": -10,
+          "Wealth": 10,
           "People": -8,
-          "Knowledge": 15
+          "Knowledge": 12
         },
-        "nextCardIndex": 11
+        "nextCardIndex": 6
       },
       "archetype": "advisor"
     },
@@ -152,22 +152,22 @@
       "leftChoice": {
         "text": "Side with the corporation",
         "effects": {
-          "Power": 20,
-          "Wealth": -18,
-          "People": -5,
+          "Power": 16,
+          "Wealth": -14,
+          "People": -8,
           "Knowledge": 0
         },
-        "nextCardIndex": 10
+        "nextCardIndex": 8
       },
       "rightChoice": {
         "text": "Side with the gang",
         "effects": {
-          "Power": -18,
-          "Wealth": 20,
-          "People": 5,
-          "Knowledge": 5
+          "Power": -14,
+          "Wealth": 16,
+          "People": -8,
+          "Knowledge": 6
         },
-        "nextCardIndex": 11
+        "nextCardIndex": 7
       },
       "archetype": "judgement"
     },
@@ -176,22 +176,22 @@
       "leftChoice": {
         "text": "Shoot your way out through the vents",
         "effects": {
-          "Power": -15,
-          "Wealth": 15,
-          "People": -5,
-          "Knowledge": 5
+          "Power": -12,
+          "Wealth": 12,
+          "People": -8,
+          "Knowledge": 0
         },
-        "nextCardIndex": 13
+        "nextCardIndex": 9
       },
       "rightChoice": {
-        "text": "Surrender the implant to save your skin",
+        "text": "Surrender the case and hide the notes",
         "effects": {
-          "Power": 20,
-          "Wealth": -15,
-          "People": 5,
-          "Knowledge": -15
+          "Power": 14,
+          "Wealth": -12,
+          "People": 0,
+          "Knowledge": -8
         },
-        "nextCardIndex": 16
+        "nextCardIndex": 8
       },
       "archetype": "crisis"
     },
@@ -200,22 +200,22 @@
       "leftChoice": {
         "text": "Put it up for auction",
         "effects": {
-          "Power": -10,
-          "Wealth": 18,
-          "People": -8,
-          "Knowledge": 5
+          "Power": -8,
+          "Wealth": 14,
+          "People": -10,
+          "Knowledge": 6
         },
-        "nextCardIndex": 14
+        "nextCardIndex": 10
       },
       "rightChoice": {
         "text": "Withdraw before it's too public",
         "effects": {
-          "Power": 10,
-          "Wealth": -5,
-          "People": 6,
-          "Knowledge": 0
+          "Power": 8,
+          "Wealth": -8,
+          "People": 8,
+          "Knowledge": -6
         },
-        "nextCardIndex": 10
+        "nextCardIndex": 9
       },
       "archetype": "opportunity"
     },
@@ -224,22 +224,22 @@
       "leftChoice": {
         "text": "Leak everything to her",
         "effects": {
-          "Power": -20,
-          "Wealth": 5,
-          "People": 25,
-          "Knowledge": 5
+          "Power": -16,
+          "Wealth": 6,
+          "People": 18,
+          "Knowledge": 0
         },
-        "nextCardIndex": 15
+        "nextCardIndex": 11
       },
       "rightChoice": {
         "text": "Keep your mouth shut",
         "effects": {
           "Power": 12,
-          "Wealth": 0,
-          "People": -15,
+          "Wealth": -5,
+          "People": -14,
           "Knowledge": 0
         },
-        "nextCardIndex": 12
+        "nextCardIndex": 10
       },
       "archetype": "petitioner"
     },
@@ -248,46 +248,46 @@
       "leftChoice": {
         "text": "Offer him an alliance",
         "effects": {
-          "Power": 8,
+          "Power": -10,
           "Wealth": 10,
           "People": 0,
-          "Knowledge": -5
+          "Knowledge": 6
         },
-        "nextCardIndex": 16
+        "nextCardIndex": 12
       },
       "rightChoice": {
         "text": "Sabotage his operation",
         "effects": {
-          "Power": -5,
-          "Wealth": 15,
+          "Power": 10,
+          "Wealth": 12,
           "People": -10,
-          "Knowledge": 8
+          "Knowledge": -6
         },
-        "nextCardIndex": 13
+        "nextCardIndex": 11
       },
       "archetype": "faction"
     },
     {
       "prompt": "You have a window to duplicate the implant. Copy it fast and dirty, or slow and controlled?",
       "leftChoice": {
-        "text": "Rush a risky mass-copy",
-        "effects": {
-          "Power": -20,
-          "Wealth": 18,
-          "People": -8,
-          "Knowledge": 25
-        },
-        "nextCardIndex": 14
-      },
-      "rightChoice": {
         "text": "Make one careful controlled copy",
         "effects": {
-          "Power": -5,
-          "Wealth": 8,
-          "People": -5,
-          "Knowledge": 10
+          "Power": 8,
+          "Wealth": -8,
+          "People": 8,
+          "Knowledge": 6
         },
-        "nextCardIndex": 16
+        "nextCardIndex": 12
+      },
+      "rightChoice": {
+        "text": "Rush a risky mass-copy",
+        "effects": {
+          "Power": -14,
+          "Wealth": 14,
+          "People": -8,
+          "Knowledge": 16
+        },
+        "nextCardIndex": 13
       },
       "archetype": "gamble"
     },
@@ -296,22 +296,22 @@
       "leftChoice": {
         "text": "Pull strings to help him",
         "effects": {
-          "Power": 15,
-          "Wealth": -15,
-          "People": 5,
+          "Power": 12,
+          "Wealth": 8,
+          "People": -10,
           "Knowledge": 0
         },
-        "nextCardIndex": 16
+        "nextCardIndex": 14
       },
       "rightChoice": {
         "text": "Refuse to get involved",
         "effects": {
           "Power": -10,
-          "Wealth": 10,
+          "Wealth": -10,
           "People": 8,
           "Knowledge": 0
         },
-        "nextCardIndex": 15
+        "nextCardIndex": 13
       },
       "archetype": "petitioner"
     },
@@ -320,43 +320,43 @@
       "leftChoice": {
         "text": "Trust a back-alley ripper's emergency surgery",
         "effects": {
-          "Power": -5,
-          "Wealth": -8,
-          "People": 5,
-          "Knowledge": 15
+          "Power": -8,
+          "Wealth": 8,
+          "People": 0,
+          "Knowledge": 12
         },
-        "nextCardIndex": 17
+        "nextCardIndex": 14
       },
       "rightChoice": {
         "text": "Crawl to a corp med-bay for help",
         "effects": {
-          "Power": 20,
-          "Wealth": -18,
-          "People": 5,
-          "Knowledge": -15
+          "Power": 14,
+          "Wealth": -12,
+          "People": 0,
+          "Knowledge": -10
         },
-        "nextCardIndex": 16
+        "nextCardIndex": 15
       },
       "archetype": "crisis"
     },
     {
-      "prompt": "After the auction dust settles, every faction is circling. You can broker peace or set them against each other.",
+      "prompt": "Every faction is circling now. You can broker peace or set them against each other.",
       "leftChoice": {
         "text": "Broker a fragile peace deal",
         "effects": {
           "Power": 8,
-          "Wealth": 8,
+          "Wealth": 5,
           "People": 12,
           "Knowledge": -10
         },
-        "nextCardIndex": 18
+        "nextCardIndex": 16
       },
       "rightChoice": {
         "text": "Play the factions against one another",
         "effects": {
           "Power": -10,
-          "Wealth": 15,
-          "People": -8,
+          "Wealth": 12,
+          "People": -10,
           "Knowledge": 10
         },
         "nextCardIndex": 15
@@ -364,24 +364,24 @@
       "archetype": "chain"
     },
     {
-      "prompt": "The leaked schematics spark a fight: neighborhood councils want the tech buried, the gangs want it distributed.",
+      "prompt": "Copies of the schematics surface and spark a fight: neighborhood councils want the tech buried, the gangs want it distributed.",
       "leftChoice": {
         "text": "Empower the citizen councils",
         "effects": {
           "Power": -5,
-          "Wealth": -15,
-          "People": 22,
-          "Knowledge": -5
+          "Wealth": -12,
+          "People": 16,
+          "Knowledge": -8
         },
-        "nextCardIndex": 18
+        "nextCardIndex": 16
       },
       "rightChoice": {
         "text": "Empower the street gangs",
         "effects": {
           "Power": -8,
-          "Wealth": 20,
-          "People": -15,
-          "Knowledge": 8
+          "Wealth": 14,
+          "People": -12,
+          "Knowledge": 10
         },
         "nextCardIndex": 17
       },
@@ -392,8 +392,8 @@
       "leftChoice": {
         "text": "Sell the implant to the highest corp bidder",
         "effects": {
-          "Power": 25,
-          "Wealth": -15,
+          "Power": 16,
+          "Wealth": -14,
           "People": -10,
           "Knowledge": -5
         },
@@ -403,9 +403,9 @@
         "text": "Destroy the implant for good",
         "effects": {
           "Power": -10,
-          "Wealth": 5,
-          "People": 20,
-          "Knowledge": -25
+          "Wealth": 0,
+          "People": 14,
+          "Knowledge": -16
         },
         "nextCardIndex": 19
       },
@@ -416,22 +416,22 @@
       "leftChoice": {
         "text": "Go out fighting in a blaze of chrome",
         "effects": {
-          "Power": -20,
-          "Wealth": 20,
-          "People": -5,
-          "Knowledge": 5
+          "Power": -14,
+          "Wealth": 14,
+          "People": -6,
+          "Knowledge": 6
         },
         "nextCardIndex": 19
       },
       "rightChoice": {
         "text": "Broker a final surrender",
         "effects": {
-          "Power": 15,
-          "Wealth": -15,
+          "Power": 12,
+          "Wealth": -12,
           "People": 8,
           "Knowledge": -10
         },
-        "nextCardIndex": 19
+        "nextCardIndex": 18
       },
       "archetype": "terminal"
     },
@@ -440,20 +440,20 @@
       "leftChoice": {
         "text": "Vanish into the sprawl with the tech",
         "effects": {
-          "Power": -10,
-          "Wealth": 12,
-          "People": -5,
-          "Knowledge": 15
+          "Power": -8,
+          "Wealth": 10,
+          "People": -8,
+          "Knowledge": 12
         },
         "nextCardIndex": 19
       },
       "rightChoice": {
         "text": "Broadcast the truth to the whole grid",
         "effects": {
-          "Power": -15,
+          "Power": -12,
           "Wealth": 5,
-          "People": 22,
-          "Knowledge": 5
+          "People": 16,
+          "Knowledge": -6
         },
         "nextCardIndex": 19
       },

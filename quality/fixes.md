@@ -127,3 +127,155 @@ One habit of swiping won each of these, so a few answers changed sides. Every ot
 | Ivory Tower | 6, 11 | L R LR RL | none |
 | Critical Mass | 2, 7 | L LR | none |
 | The Long Winter | 7 | R LR | none |
+
+## 2026-12-16: Ashfall: The Green Valley
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 99% / 86% / 71% | 100% | 100% | 1/20 | 2/19 | L |
+| After | 90% / 56% / 31% | 100% | 100% | 7/20 | 2/19 | none |
+
+- Wealth and knowledge hardly moved, so every choice was power against people. Scouting, study, farming and fuel now count.
+- Giving the valley back is now a real way out of the revolt, where fleeing north led to a card about settling there.
+- The answers on cards 5 and 8 swapped sides.
+
+## 2026-12-16: Sands of the Nile
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 54% / 17% / 4.9% | 94% | 78% | 5/20 | 2/19 | none |
+| After | 85% / 44% / 14% | 99% | 98% | 10/20 | 2/19 | none |
+
+- Grain only drained. Audits, dowries and grain held back now save some.
+- A quarter of the effects went against the words, so they changed, and nine answers are reworded.
+- Giving the last barge to the temple now leads to the starving villagers, a card random play never reached before.
+- The answers on card 3 swapped sides.
+
+## 2026-12-16: The Uneasy Crown
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 80% / 35% / 17% | 99% | 91% | 4/20 | 12/19 | R RL |
+| After | 84% / 40% / 17% | 100% | 100% | 11/20 | 9/19 | none |
+
+- The council bar moved without a pattern. It now likes secrecy and favours, and dislikes investigations.
+- New forks: sending the elders home leads to the bread riots, blackmailing the Chancellor leads to his flight, and the marriage silences the rival claimant.
+- The answers on cards 3 and 8 swapped sides.
+
+## 2026-12-16: Steampunk Chronicles
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 96% / 74% / 47% | 100% | 100% | 4/20 | 7/19 | L LR RL |
+| After | 87% / 49% / 20% | 100% | 99% | 13/20 | 5/19 | none |
+
+- Four in ten effects went against the words. They now follow them, and several answers are reworded.
+- Reporting the courier no longer burns the blueprint, because the rest of the story needs it.
+- Blaming the Guild for the explosion now leads to the Guild's strike.
+- The answers on card 1 swapped sides.
+
+## 2026-12-16: The AI Strategy Table
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 99% / 88% / 64% | 100% | 92% | 16/20 | 19/19 | LR RL |
+| After | 83% / 43% / 16% | 100% | 100% | 15/20 | 12/19 | none |
+
+- The risk bar fell when you took a risk. It now rises.
+- Effects are about twice the size.
+- New forks: asking for provenance skips the regulator, fixing the data first skips the failed pilot, and renegotiating skips the deprecated model.
+- Five answers are reworded so that each has a cost. The answers on card 3 swapped sides.
+- `play/ai-strategy-table.json` in the store has the same cards.
+
+## 2026-12-16: Ashfall: The Dead Highway
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 96% / 64% / 43% | 100% | 100% | 2/20 | 11/19 | RL |
+| After | 92% / 60% / 30% | 100% | 100% | 11/20 | 9/19 | none |
+
+- People only drained. Sharing, waiting and paying tolls now win them back.
+- Grabbing only what fits gets you out of the ghost city before the drones wake.
+
+## 2026-12-16: The Table
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 91% / 55% / 23% | 100% | 99% | 8/20 | 1/19 | L LR RL |
+| After | 86% / 50% / 24% | 100% | 100% | 14/20 | 1/19 | none |
+
+- Nearly every answer raised wealth. Walking away, holding out and lawyers now cost it.
+- A third of the effects went against the words. They now follow them.
+- The answers on card 1 swapped sides.
+
+## 2026-12-16: The Season
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 77% / 36% / 13% | 100% | 98% | 14/20 | 1/19 | L |
+| After | 81% / 41% / 13% | 100% | 98% | 15/20 | 1/19 | none |
+
+- The Payroll bar is now called Club Funds. A reader took it for the wage bill, and so read good news as bad.
+- The effects on a few cards changed to follow the words. The answers on card 8 swapped sides.
+
+## 2026-12-16: The Defender's Dilemma
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 96% / 78% / 57% | 100% | 100% | 5/20 | 13/19 | L R LR RL |
+| After | 82% / 42% / 17% | 100% | 99% | 17/20 | 12/19 | none |
+
+- Security nearly always drained, and careful answers gained almost nothing. They are now worth as much as the careless ones cost.
+- Demanding long passwords now leads straight to the staff dodging the rules.
+- The answers on cards 4 and 8 swapped sides.
+- `play/defenders-dilemma.json` in the store has the same cards.
+
+## 2026-12-16: Under the Black Flag
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 66% / 21% / 7.5% | 99% | 96% | 8/20 | 16/19 | R |
+| After | 78% / 32% / 10% | 99% | 96% | 13/20 | 10/19 | none |
+
+- New forks on six cards. Riding the storm gets you past the blockade, the reef passage avoids the whirlpool, and a fast dive gets you away before Red Isabel arrives.
+- A few effects changed to follow the words. The answers on card 10 swapped sides.
+
+## 2026-12-16: Ghost Circuit: The Prototype Wars
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 78% / 46% / 22% | 95% | 91% | 3/20 | 2/19 | R LR RL |
+| After | 82% / 44% / 17% | 100% | 100% | 14/20 | 1/19 | none |
+
+- The forks jumped so far ahead that a game was about 6 cards. It is now about 11.
+- Two answers gave the implant away, though the player still had it later. They are reworded, and so are two prompts.
+- Effects are smaller and follow the words. The answers on cards 1 and 12 swapped sides.
+
+## 2026-12-16: small changes
+
+No effect changed direction in these. Some got bigger or smaller, mostly because one bar kept filling up, and a few answers swapped sides.
+
+| Deck | | Random (easy / standard / hard) | Careful | Reader | Depends | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| The Waking Crown | Before | 39% / 7.8% / 0.4% | 78% | 78% | 6/19 | none |
+|  | After | 60% / 25% / 4.7% | 94% | 90% | 9/19 | none |
+| The Precursor Rim | Before | 78% / 37% / 14% | 95% | 99% | 5/20 | R |
+|  | After | 87% / 41% / 18% | 99% | 99% | 8/20 | none |
+| The Hollow Crown, Part III: The Reckoning | Before | 55% / 14% / 2.3% | 97% | 87% | 11/20 | L LR RL |
+|  | After | 69% / 24% / 5.7% | 99% | 95% | 12/20 | none |
+| The Aerodrome | Before | 90% / 57% / 31% | 99% | 95% | 7/20 | L LR |
+|  | After | 81% / 50% / 29% | 99% | 91% | 7/20 | none |
+| House of Ravenmoor | Before | 64% / 26% / 8.3% | 99% | 70% | 13/20 | LR RL |
+|  | After | 76% / 35% / 12% | 100% | 98% | 14/20 | none |
+| First Fire | Before | 92% / 45% / 20% | 100% | 91% | 8/20 | R LR RL |
+|  | After | 88% / 41% / 16% | 99% | 91% | 10/20 | none |
+| Fathom Station | Before | 62% / 23% / 4.2% | 94% | 87% | 6/19 | L |
+|  | After | 76% / 31% / 6.5% | 95% | 95% | 12/19 | none |
+| The Ledger | Before | 52% / 14% / 2.8% | 95% | 97% | 8/20 | none |
+|  | After | 82% / 35% / 8.3% | 96% | 99% | 16/20 | none |
+| Merge Conflict | Before | 65% / 25% / 9.9% | 94% | 96% | 12/20 | LR |
+|  | After | 77% / 33% / 12% | 98% | 94% | 14/20 | none |
+
+## The starter decks were read with the wrong names
+
+In the baseline, the reader saw the starter decks' bars as Power, Wealth, People and Knowledge. The app calls them something else, such as Corp. Power and Street Cred in Ghost Circuit. The tester now uses the app's names, and all three decks have been read again. Their Reader and Words figures in the baseline are too low.

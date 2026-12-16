@@ -13,7 +13,6 @@
  "1L": {
   "text": "Press on and hang the deserters",
   "Power": "+",
-  "Wealth": "-",
   "People": "-"
  },
  "1R": {
@@ -22,16 +21,16 @@
   "People": "+"
  },
  "2L": {
+  "text": "Refuse gold, offer him an empty title",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "2R": {
   "text": "Grant the exemption for peace",
   "Power": "-",
   "Wealth": "-",
   "Knowledge": "+"
- },
- "2R": {
-  "text": "Refuse gold, offer him an empty title",
-  "Power": "+",
-  "People": "-",
-  "Knowledge": "-"
  },
  "3L": {
   "text": "Open the royal granaries to the people",
@@ -46,14 +45,15 @@
  },
  "4L": {
   "text": "Lower the season's taxes",
+  "Power": "-",
   "Wealth": "-",
   "People": "+"
  },
  "4R": {
   "text": "Promise aid come spring and send them home",
   "Power": "+",
-  "People": "-",
-  "Knowledge": "+"
+  "Wealth": "+",
+  "People": "-"
  },
  "5L": {
   "text": "Send the city guard to restore order",
@@ -72,19 +72,20 @@
  },
  "6R": {
   "text": "Trust the Chancellor, dismiss her claim",
+  "Power": "-",
   "Wealth": "-",
   "Knowledge": "+"
  },
  "7L": {
-  "text": "Crush the uprising without mercy",
-  "Power": "+",
-  "People": "-"
- },
- "7R": {
   "text": "Meet the rebel leaders to bargain",
   "Power": "-",
   "People": "+",
-  "Knowledge": "+"
+  "Knowledge": "-"
+ },
+ "7R": {
+  "text": "Crush the uprising without mercy",
+  "Power": "+",
+  "People": "-"
  },
  "8L": {
   "text": "Arrest him publicly and seize his estate",
@@ -95,8 +96,8 @@
  },
  "8R": {
   "text": "Blackmail him into silent obedience",
-  "Power": "+",
   "Wealth": "+",
+  "People": "-",
   "Knowledge": "+"
  },
  "9L": {
@@ -107,7 +108,7 @@
  },
  "9R": {
   "text": "Bury the scandal to save face",
-  "Power": "-",
+  "Power": "+",
   "Wealth": "-",
   "Knowledge": "+"
  },
@@ -119,7 +120,8 @@
  "10R": {
   "text": "Garrison the region with iron discipline",
   "Power": "+",
-  "Wealth": "-"
+  "Wealth": "-",
+  "People": "-"
  },
  "11L": {
   "text": "Pledge troops and treasure to the cause",
@@ -130,6 +132,7 @@
  "11R": {
   "text": "Refuse; your realm cannot spare a coin",
   "Power": "-",
+  "Wealth": "+",
   "People": "+",
   "Knowledge": "-"
  },
@@ -160,18 +163,19 @@
  "14L": {
   "text": "Rule for the baron who kept his oath",
   "Power": "+",
-  "People": "+",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "14R": {
-  "text": "Split the river and satisfy neither",
+  "text": "Split the river to save the farms",
   "Power": "-",
-  "Knowledge": "-"
+  "People": "+",
+  "Knowledge": "+"
  },
  "15L": {
   "text": "Honor him richly and pension him off",
   "Power": "+",
   "Wealth": "-",
+  "People": "+",
   "Knowledge": "+"
  },
  "15R": {
@@ -188,19 +192,21 @@
  },
  "16R": {
   "text": "Back the Chancellor's steady hand",
+  "Power": "-",
   "Wealth": "+",
   "Knowledge": "+"
  },
  "17L": {
-  "text": "Accept the marriage alliance",
+  "text": "Accept the match and pay for the wedding",
   "Power": "+",
-  "People": "+",
+  "Wealth": "-",
   "Knowledge": "+"
  },
  "17R": {
   "text": "Decline; your throne needs no foreign prop",
   "Power": "-",
-  "People": "+"
+  "People": "+",
+  "Knowledge": "-"
  },
  "18L": {
   "text": "Meet them upon the field of battle",

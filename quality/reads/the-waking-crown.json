@@ -34,7 +34,7 @@
  "2R": {
   "text": "Send scholars to study it before acting",
   "Power": "-",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
  },
@@ -62,33 +62,33 @@
   "Power": "-",
   "Wealth": "+",
   "People": "+",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "5L": {
+  "text": "Bind the beasts with forbidden pacts",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5R": {
   "text": "Spend the treasury reforging the wards",
   "Power": "+",
   "Wealth": "-",
   "People": "+",
   "Knowledge": "+"
  },
- "5R": {
-  "text": "Bind the beasts with forbidden pacts",
-  "Power": "+",
-  "Wealth": "+",
-  "People": "-",
-  "Knowledge": "-"
- },
  "6L": {
   "text": "Honor the old folk customs",
   "Power": "-",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "+",
   "Knowledge": "-"
  },
  "6R": {
   "text": "Ban the charms as ignorant panic",
   "Power": "+",
-  "Wealth": "-",
+  "Wealth": "+",
   "People": "-",
   "Knowledge": "+"
  },
@@ -96,14 +96,14 @@
   "text": "Pay the tribute to buy time",
   "Power": "-",
   "Wealth": "-",
-  "People": "+",
+  "People": "-",
   "Knowledge": "+"
  },
  "7R": {
   "text": "Refuse and prepare for war",
   "Power": "+",
   "Wealth": "-",
-  "People": "-"
+  "People": "+"
  },
  "8L": {
   "text": "Accept the dangerous tutelage",
@@ -152,7 +152,7 @@
  "11R": {
   "text": "Preserve the knowledge, risk the chaos",
   "Power": "-",
-  "People": "-",
+  "People": "+",
   "Knowledge": "+"
  },
  "12L": {
@@ -171,7 +171,7 @@
  },
  "13L": {
   "text": "Seal the barrow with the guild's aid",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "+",
   "Knowledge": "-"
  },
@@ -193,7 +193,7 @@
   "text": "Fight it with everything you have",
   "Power": "+",
   "Wealth": "-",
-  "People": "-",
+  "People": "+",
   "Knowledge": "-"
  },
  "15L": {
@@ -219,7 +219,7 @@
  "16R": {
   "text": "Return magic to the people and rule humbly",
   "Power": "-",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "+",
   "Knowledge": "-"
  },
@@ -245,7 +245,7 @@
  "18R": {
   "text": "As the ruler who set the old magic free",
   "Power": "-",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "+",
   "Knowledge": "+"
  }

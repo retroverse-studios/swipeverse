@@ -1,6 +1,7 @@
 {
  "0L": {
   "text": "Ration fuel and crawl forward",
+  "Power": "-",
   "Wealth": "+",
   "People": "-"
  },
@@ -11,20 +12,20 @@
  },
  "1L": {
   "text": "Pay the toll in scrap",
+  "Power": "-",
   "Wealth": "-",
   "People": "+"
  },
  "1R": {
   "text": "Ram the barricade at dawn",
   "Power": "+",
-  "Wealth": "+",
   "People": "-"
  },
  "2L": {
-  "text": "Siphon a leaking wreck by the road",
+  "text": "Siphon a wreck, and let the mechanic learn from it",
   "Power": "+",
   "Wealth": "+",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "2R": {
   "text": "Strip and abandon a stalled truck",
@@ -33,24 +34,31 @@
  },
  "3L": {
   "text": "Enter the ghost city",
+  "Power": "+",
+  "People": "-",
   "Knowledge": "+"
  },
  "3R": {
   "text": "Skirt the ruins entirely",
-  "Wealth": "-"
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
  },
  "4L": {
   "text": "Strip the servers and solar arrays",
+  "Wealth": "+",
   "People": "-",
   "Knowledge": "+"
  },
  "4R": {
   "text": "Take only what fits, move fast",
+  "Power": "+",
   "Wealth": "+",
-  "Knowledge": "+"
+  "People": "+"
  },
  "5L": {
-  "text": "Flee the city, leave the loot",
+  "text": "Flee the city and save everyone, not the loot",
+  "Power": "-",
   "Wealth": "-",
   "People": "+"
  },
@@ -63,11 +71,13 @@
  "6L": {
   "text": "Parley and share the road",
   "Power": "-",
-  "People": "+"
+  "People": "+",
+  "Knowledge": "+"
  },
  "6R": {
   "text": "Intimidate them off the road",
   "Power": "+",
+  "Wealth": "+",
   "People": "-"
  },
  "7L": {
@@ -77,63 +87,73 @@
  },
  "7R": {
   "text": "Turn them away",
-  "Power": "+",
+  "Power": "-",
+  "Wealth": "+",
   "People": "-"
  },
  "8L": {
   "text": "Circle the wagons and wait it out",
+  "Power": "-",
   "Wealth": "-",
   "People": "+"
  },
  "8R": {
   "text": "Drive blind through the storm",
   "Power": "+",
+  "People": "-",
   "Knowledge": "-"
  },
  "9L": {
   "text": "Rush the pumps and pray",
-  "Power": "+",
   "Wealth": "+",
   "People": "-"
  },
  "9R": {
   "text": "Sweep it carefully first",
   "Wealth": "+",
+  "People": "+",
   "Knowledge": "+"
  },
  "10L": {
   "text": "Sacrifice salvage for repairs",
+  "Power": "+",
   "Wealth": "-",
-  "Knowledge": "+"
+  "People": "+",
+  "Knowledge": "-"
  },
  "10R": {
   "text": "Push the engines untended",
-  "Power": "+",
-  "People": "-"
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "-"
  },
  "11L": {
   "text": "Favor the workers who keep us moving",
   "Power": "+",
+  "Wealth": "+",
   "People": "-"
  },
  "11R": {
   "text": "Ration equally to all",
+  "Power": "-",
   "Wealth": "-",
   "People": "+"
  },
  "12L": {
   "text": "Follow the signal",
-  "Power": "+",
-  "Knowledge": "-"
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
  },
  "12R": {
   "text": "Trust the old paper map",
-  "Wealth": "+",
-  "People": "+"
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
  },
  "13L": {
-  "text": "Trade scrap for fuel",
-  "Wealth": "+",
+  "text": "Keep the tech; pay in precious scrap",
+  "Wealth": "-",
   "People": "+"
  },
  "13R": {
@@ -148,48 +168,56 @@
  },
  "14R": {
   "text": "Pay the ransom and pass",
+  "Power": "-",
   "Wealth": "-",
   "People": "+"
  },
  "15L": {
   "text": "Haul the solar rig with us",
+  "Wealth": "+",
   "People": "-",
   "Knowledge": "+"
  },
  "15R": {
   "text": "Leave it, we can't spare the weight",
   "Wealth": "-",
-  "People": "+"
+  "People": "+",
+  "Knowledge": "-"
  },
  "16L": {
   "text": "Negotiate safe passage",
   "Power": "-",
-  "Wealth": "-"
+  "Wealth": "-",
+  "People": "+"
  },
  "16R": {
   "text": "Storm the bridge at speed",
   "Power": "+",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "-"
  },
  "17L": {
   "text": "Accept the alliance",
   "Power": "+",
-  "People": "+",
+  "Wealth": "+",
+  "People": "-",
   "Knowledge": "+"
  },
  "17R": {
   "text": "Decline and go alone",
   "Power": "-",
+  "Wealth": "-",
   "People": "+"
  },
  "18L": {
   "text": "Make the final push at full throttle",
   "Power": "+",
-  "People": "-"
+  "Wealth": "-",
+  "People": "+"
  },
  "18R": {
   "text": "Coast down carefully to save the last drops",
+  "Power": "-",
   "Wealth": "+",
   "Knowledge": "+"
  },

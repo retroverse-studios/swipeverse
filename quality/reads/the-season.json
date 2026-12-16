@@ -18,14 +18,13 @@
   "Power": "+",
   "Wealth": "+",
   "People": "-",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "1R": {
   "text": "Cave and hand him the golden deal.",
   "Power": "-",
   "Wealth": "-",
-  "People": "+",
-  "Knowledge": "-"
+  "People": "+"
  },
  "2L": {
   "text": "Fund the youth pipeline properly.",
@@ -43,28 +42,28 @@
  },
  "3L": {
   "text": "Sign the flashy marketable star.",
-  "Power": "-",
+  "Power": "+",
   "Wealth": "-",
   "People": "+",
   "Knowledge": "-"
  },
  "3R": {
   "text": "Overrule him with a data-driven bargain.",
-  "Power": "+",
+  "Power": "-",
   "Wealth": "+",
   "People": "-",
   "Knowledge": "+"
  },
  "4L": {
   "text": "Match their ambition to keep him.",
-  "Power": "+",
+  "Power": "-",
   "Wealth": "-",
   "People": "+",
   "Knowledge": "-"
  },
  "4R": {
   "text": "Cash in before his value drops.",
-  "Power": "-",
+  "Power": "+",
   "Wealth": "+",
   "People": "-",
   "Knowledge": "+"
@@ -72,44 +71,43 @@
  "5L": {
   "text": "Dismiss the press; trust your process.",
   "Power": "+",
-  "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
  },
  "5R": {
   "text": "Feed them a bold headline promise.",
   "Power": "-",
-  "Wealth": "-",
+  "Wealth": "+",
   "People": "+",
   "Knowledge": "-"
  },
  "6L": {
   "text": "Meet the supporters and hear them out.",
   "Power": "-",
-  "Wealth": "-",
+  "Wealth": "+",
   "People": "+",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "6R": {
   "text": "Have security clear them out.",
   "Power": "+",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "-",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "7L": {
+  "text": "Loan him out to season him quietly.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7R": {
   "text": "Throw him into the starting XI now.",
   "Power": "-",
   "Wealth": "+",
   "People": "+",
-  "Knowledge": "+"
- },
- "7R": {
-  "text": "Loan him out to season him quietly.",
-  "Power": "+",
-  "Wealth": "-",
-  "People": "-",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "8L": {
   "text": "Slash bonuses and defer transfers.",
@@ -135,7 +133,7 @@
  "9R": {
   "text": "Go all-out attacking spectacle.",
   "Power": "-",
-  "Wealth": "-",
+  "Wealth": "+",
   "People": "+",
   "Knowledge": "-"
  },
@@ -147,23 +145,23 @@
   "Knowledge": "-"
  },
  "10R": {
-  "text": "Bury it with a quiet settlement.",
+  "text": "Settle it quietly and keep the star.",
   "Power": "-",
-  "Wealth": "+",
-  "People": "-",
-  "Knowledge": "-"
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
  },
  "11L": {
   "text": "Rush the walking wounded back.",
-  "Power": "+",
-  "Wealth": "+",
+  "Power": "-",
+  "Wealth": "-",
   "People": "+",
   "Knowledge": "-"
  },
  "11R": {
   "text": "Blood the kids and protect the veterans.",
-  "Power": "-",
-  "Wealth": "-",
+  "Power": "+",
+  "Wealth": "+",
   "People": "-",
   "Knowledge": "+"
  },
@@ -199,69 +197,62 @@
   "text": "Bet on the unproven wonderkid.",
   "Power": "-",
   "Wealth": "+",
-  "People": "-",
+  "People": "+",
   "Knowledge": "+"
  },
  "14R": {
   "text": "Pay up for the safe veteran.",
   "Power": "+",
   "Wealth": "-",
-  "People": "+",
+  "People": "-",
   "Knowledge": "-"
  },
  "15L": {
   "text": "Assert your authority and stand firm.",
   "Power": "+",
-  "Wealth": "-",
-  "People": "-",
-  "Knowledge": "+"
+  "People": "-"
  },
  "15R": {
   "text": "Promise concessions and share power.",
   "Power": "-",
-  "Wealth": "+",
-  "People": "+",
-  "Knowledge": "-"
+  "Wealth": "-",
+  "People": "+"
  },
  "16L": {
   "text": "Fight the coup with your allies.",
   "Power": "+",
   "Wealth": "-",
-  "People": "+",
-  "Knowledge": "+"
+  "People": "+"
  },
  "16R": {
   "text": "Concede power for job security.",
   "Power": "-",
   "Wealth": "+",
-  "People": "-",
-  "Knowledge": "-"
+  "People": "-"
  },
  "17L": {
   "text": "Trust the squad; project calm belief.",
   "Power": "+",
-  "Wealth": "-",
   "People": "+",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "17R": {
   "text": "Drill them relentlessly, no mercy.",
   "Power": "+",
-  "Wealth": "+",
   "People": "-",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "18L": {
   "text": "Give them the fairy-tale line.",
   "Power": "-",
-  "Wealth": "-",
+  "Wealth": "+",
   "People": "+",
   "Knowledge": "-"
  },
  "18R": {
   "text": "Stay guarded and let results talk.",
   "Power": "+",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
  }

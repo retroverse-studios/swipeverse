@@ -8,10 +8,10 @@
       "leftChoice": {
         "text": "Descend into the crypts alone",
         "effects": {
-          "Power": 10,
+          "Power": 8,
           "Wealth": 0,
           "People": -5,
-          "Knowledge": 15
+          "Knowledge": 12
         },
         "nextCardIndex": 1
       },
@@ -21,7 +21,7 @@
           "Power": -5,
           "Wealth": -5,
           "People": 5,
-          "Knowledge": 10
+          "Knowledge": 8
         },
         "nextCardIndex": 2
       },
@@ -32,7 +32,7 @@
       "leftChoice": {
         "text": "Refuse and assert royal command",
         "effects": {
-          "Power": 20,
+          "Power": 16,
           "Wealth": 0,
           "People": 0,
           "Knowledge": -15
@@ -45,7 +45,7 @@
           "Power": -15,
           "Wealth": -5,
           "People": 10,
-          "Knowledge": 20
+          "Knowledge": 16
         },
         "nextCardIndex": 4
       },
@@ -56,7 +56,7 @@
       "leftChoice": {
         "text": "Muster the border garrisons at once",
         "effects": {
-          "Power": 15,
+          "Power": 12,
           "Wealth": -20,
           "People": 10,
           "Knowledge": -5
@@ -69,7 +69,7 @@
           "Power": -5,
           "Wealth": -5,
           "People": -10,
-          "Knowledge": 25
+          "Knowledge": 20
         },
         "nextCardIndex": 5
       },
@@ -80,10 +80,10 @@
       "leftChoice": {
         "text": "Reconstruct the rites from crypt texts",
         "effects": {
-          "Power": 5,
+          "Power": 4,
           "Wealth": -10,
           "People": 10,
-          "Knowledge": 15
+          "Knowledge": 12
         },
         "nextCardIndex": 5
       },
@@ -104,7 +104,7 @@
       "leftChoice": {
         "text": "Arrest the ringleaders",
         "effects": {
-          "Power": 15,
+          "Power": 12,
           "Wealth": 0,
           "People": -15,
           "Knowledge": 0
@@ -117,7 +117,7 @@
           "Power": -5,
           "Wealth": -5,
           "People": 10,
-          "Knowledge": 5
+          "Knowledge": 4
         },
         "nextCardIndex": 7
       },
@@ -126,24 +126,24 @@
     {
       "prompt": "A ward-stone at the eastern gate shatters, and a pack of shadow-beasts slips through in the night. Guards die. The people demand protection now.",
       "leftChoice": {
-        "text": "Spend the treasury reforging the wards",
-        "effects": {
-          "Power": 5,
-          "Wealth": -30,
-          "People": 15,
-          "Knowledge": 10
-        },
-        "nextCardIndex": 7
-      },
-      "rightChoice": {
         "text": "Bind the beasts with forbidden pacts",
         "effects": {
-          "Power": 10,
+          "Power": 8,
           "Wealth": 10,
           "People": -15,
-          "Knowledge": 20
+          "Knowledge": 16
         },
         "nextCardIndex": 8
+      },
+      "rightChoice": {
+        "text": "Spend the treasury reforging the wards",
+        "effects": {
+          "Power": 4,
+          "Wealth": -30,
+          "People": 15,
+          "Knowledge": 8
+        },
+        "nextCardIndex": 7
       },
       "archetype": "crisis"
     },
@@ -162,10 +162,10 @@
       "rightChoice": {
         "text": "Ban the charms as ignorant panic",
         "effects": {
-          "Power": 10,
+          "Power": 8,
           "Wealth": 5,
           "People": -20,
-          "Knowledge": 10
+          "Knowledge": 8
         },
         "nextCardIndex": 9
       },
@@ -179,14 +179,14 @@
           "Power": -15,
           "Wealth": -25,
           "People": 10,
-          "Knowledge": 5
+          "Knowledge": 4
         },
         "nextCardIndex": 9
       },
       "rightChoice": {
         "text": "Refuse and prepare for war",
         "effects": {
-          "Power": 20,
+          "Power": 16,
           "Wealth": -15,
           "People": -5,
           "Knowledge": 0
@@ -200,17 +200,17 @@
       "leftChoice": {
         "text": "Accept the dangerous tutelage",
         "effects": {
-          "Power": 10,
+          "Power": 8,
           "Wealth": 0,
           "People": -10,
-          "Knowledge": 25
+          "Knowledge": 20
         },
         "nextCardIndex": 11
       },
       "rightChoice": {
         "text": "Decline and keep your mind your own",
         "effects": {
-          "Power": 5,
+          "Power": 4,
           "Wealth": 0,
           "People": 10,
           "Knowledge": -15
@@ -224,7 +224,7 @@
       "leftChoice": {
         "text": "Side with the guild and punish her",
         "effects": {
-          "Power": 10,
+          "Power": 8,
           "Wealth": 5,
           "People": -15,
           "Knowledge": -5
@@ -237,7 +237,7 @@
           "Power": -10,
           "Wealth": -5,
           "People": 15,
-          "Knowledge": 20
+          "Knowledge": 16
         },
         "nextCardIndex": 13
       },
@@ -258,7 +258,7 @@
       "rightChoice": {
         "text": "Seal the gates to conserve supplies",
         "effects": {
-          "Power": 15,
+          "Power": 12,
           "Wealth": 10,
           "People": -30,
           "Knowledge": 0
@@ -272,7 +272,7 @@
       "leftChoice": {
         "text": "Burn the tomes to seize control",
         "effects": {
-          "Power": 30,
+          "Power": 24,
           "Wealth": 0,
           "People": 5,
           "Knowledge": -30
@@ -285,7 +285,7 @@
           "Power": -15,
           "Wealth": 0,
           "People": -5,
-          "Knowledge": 25
+          "Knowledge": 20
         },
         "nextCardIndex": 15
       },
@@ -296,7 +296,7 @@
       "leftChoice": {
         "text": "Impose the tax",
         "effects": {
-          "Power": 10,
+          "Power": 8,
           "Wealth": 25,
           "People": 5,
           "Knowledge": -15
@@ -309,7 +309,7 @@
           "Power": -10,
           "Wealth": -15,
           "People": -5,
-          "Knowledge": 15
+          "Knowledge": 12
         },
         "nextCardIndex": 16
       },
@@ -323,17 +323,17 @@
           "Power": 0,
           "Wealth": -10,
           "People": 10,
-          "Knowledge": 15
+          "Knowledge": 12
         },
         "nextCardIndex": 16
       },
       "rightChoice": {
         "text": "Open it and claim what sleeps within",
         "effects": {
-          "Power": 15,
+          "Power": 12,
           "Wealth": 20,
           "People": -15,
-          "Knowledge": 20
+          "Knowledge": 16
         },
         "nextCardIndex": 17
       },
@@ -344,10 +344,10 @@
       "leftChoice": {
         "text": "Accept the dragon's pact",
         "effects": {
-          "Power": 25,
+          "Power": 20,
           "Wealth": 10,
           "People": -20,
-          "Knowledge": 15
+          "Knowledge": 12
         },
         "nextCardIndex": 17
       },
@@ -368,7 +368,7 @@
       "leftChoice": {
         "text": "Back the cautious traditionalist",
         "effects": {
-          "Power": 10,
+          "Power": 8,
           "Wealth": 5,
           "People": -10,
           "Knowledge": -5
@@ -381,7 +381,7 @@
           "Power": -10,
           "Wealth": -5,
           "People": 20,
-          "Knowledge": 10
+          "Knowledge": 8
         },
         "nextCardIndex": 18
       },
@@ -392,10 +392,10 @@
       "leftChoice": {
         "text": "Rule as a sorcerer-monarch, magic and crown as one",
         "effects": {
-          "Power": 15,
+          "Power": 12,
           "Wealth": 0,
           "People": -10,
-          "Knowledge": 20
+          "Knowledge": 16
         },
         "nextCardIndex": 18
       },
@@ -415,7 +415,7 @@
       "leftChoice": {
         "text": "Root out all enemies with iron resolve",
         "effects": {
-          "Power": 20,
+          "Power": 16,
           "Wealth": -10,
           "People": -15,
           "Knowledge": 0
@@ -427,7 +427,7 @@
           "Power": -10,
           "Wealth": 0,
           "People": 20,
-          "Knowledge": 5
+          "Knowledge": 4
         }
       },
       "archetype": "crisis"
@@ -437,19 +437,19 @@
       "leftChoice": {
         "text": "As the monarch who tamed the waking world",
         "effects": {
-          "Power": 5,
+          "Power": 4,
           "Wealth": 5,
           "People": 5,
-          "Knowledge": 5
+          "Knowledge": 4
         }
       },
       "rightChoice": {
         "text": "As the ruler who set the old magic free",
         "effects": {
-          "Power": 5,
+          "Power": 4,
           "Wealth": 5,
           "People": 5,
-          "Knowledge": 5
+          "Knowledge": 4
         }
       },
       "archetype": "terminal"

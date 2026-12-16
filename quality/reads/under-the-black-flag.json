@@ -3,7 +3,7 @@
   "text": "'Gold before all, lads!'",
   "Power": "+",
   "Wealth": "+",
-  "People": "-",
+  "People": "+",
   "Knowledge": "-"
  },
  "0R": {
@@ -43,7 +43,7 @@
  "3R": {
   "text": "Haggle for a pardon without the informing",
   "Power": "-",
-  "Wealth": "+",
+  "Wealth": "-",
   "Knowledge": "+"
  },
  "4L": {
@@ -61,14 +61,12 @@
   "text": "Sign the fleet articles with her",
   "Power": "+",
   "Wealth": "+",
-  "People": "-",
-  "Knowledge": "+"
+  "People": "-"
  },
  "5R": {
   "text": "Keep your ship your own",
   "Power": "-",
-  "People": "+",
-  "Knowledge": "-"
+  "People": "+"
  },
  "6L": {
   "text": "Hand over the gunner",
@@ -108,20 +106,20 @@
   "Knowledge": "+"
  },
  "9L": {
-  "text": "Comb the port taverns for the missing corner",
-  "Wealth": "-",
-  "Knowledge": "+"
- },
- "9R": {
   "text": "Sail on the bearings you can guess",
   "Power": "+",
   "People": "-",
   "Knowledge": "-"
  },
+ "9R": {
+  "text": "Comb the port taverns for the missing corner",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
  "10L": {
   "text": "Pay his price in silver",
   "Wealth": "-",
-  "People": "+",
+  "People": "-",
   "Knowledge": "+"
  },
  "10R": {
@@ -139,14 +137,12 @@
  "11R": {
   "text": "Ride the storm's skirts and press on",
   "Power": "+",
-  "People": "-",
-  "Knowledge": "-"
+  "People": "-"
  },
  "12L": {
   "text": "Run the guns at full sail",
   "Power": "+",
-  "People": "-",
-  "Knowledge": "-"
+  "People": "-"
  },
  "12R": {
   "text": "Grease a harbor official to look away",
@@ -175,7 +171,7 @@
  "14R": {
   "text": "Crowd on sail and bull straight through",
   "Power": "+",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "-"
  },
  "15L": {
@@ -186,6 +182,7 @@
  },
  "15R": {
   "text": "Rig careful salvage over days",
+  "Power": "-",
   "Wealth": "+",
   "People": "+",
   "Knowledge": "+"
@@ -193,7 +190,7 @@
  "16L": {
   "text": "Clear for action and fight them off",
   "Power": "+",
-  "Wealth": "-",
+  "Wealth": "+",
   "People": "-"
  },
  "16R": {

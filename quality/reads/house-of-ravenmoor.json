@@ -126,18 +126,18 @@
   "Knowledge": "-"
  },
  "9L": {
-  "text": "Fight the curse with prayer and iron.",
-  "Power": "-",
-  "Wealth": "+",
-  "People": "+",
-  "Knowledge": "-"
- },
- "9R": {
   "text": "Embrace the curse and its power.",
   "Power": "+",
   "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
+ },
+ "9R": {
+  "text": "Fight the curse with prayer and iron.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
  },
  "10L": {
   "text": "Fund the séance and take part.",

@@ -1,20 +1,20 @@
 {
  "0L": {
+  "text": "Slip in a small science team quietly",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "0R": {
   "text": "Commit a war fleet to secure the site",
   "Power": "+",
   "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
  },
- "0R": {
-  "text": "Slip in a small science team quietly",
-  "Wealth": "+",
-  "People": "+",
-  "Knowledge": "+"
- },
  "1L": {
   "text": "Heed her caution and advance slowly",
-  "Wealth": "+",
+  "Wealth": "-",
   "Knowledge": "+"
  },
  "1R": {
@@ -51,7 +51,7 @@
  },
  "4R": {
   "text": "Dismiss the claim as superstition",
-  "Power": "+",
+  "Power": "-",
   "People": "-",
   "Knowledge": "+"
  },
@@ -100,25 +100,25 @@
  "9L": {
   "text": "Meet them in open battle",
   "Power": "-",
-  "Wealth": "-",
+  "Wealth": "+",
   "Knowledge": "+"
  },
  "9R": {
   "text": "Pay them to disappear",
   "Wealth": "-",
-  "People": "+"
+  "People": "-"
  },
  "10L": {
   "text": "Publish the map to all the galaxy",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "+",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "10R": {
   "text": "Seal it for military eyes only",
   "Power": "+",
   "People": "-",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "11L": {
   "text": "Approve weaponization",
@@ -132,15 +132,15 @@
   "People": "+"
  },
  "12L": {
+  "text": "Feed them false data instead",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "12R": {
   "text": "Purge the suspected agents",
   "Power": "+",
   "Wealth": "-",
   "People": "-"
- },
- "12R": {
-  "text": "Feed them false data instead",
-  "Wealth": "+",
-  "Knowledge": "+"
  },
  "13L": {
   "text": "Grant them asylum",
@@ -154,13 +154,13 @@
  },
  "14L": {
   "text": "Trigger full activation",
-  "Power": "+",
+  "Power": "-",
   "People": "-",
   "Knowledge": "+"
  },
  "14R": {
   "text": "Attempt a cautious partial activation",
-  "Wealth": "+",
+  "Wealth": "-",
   "Knowledge": "+"
  },
  "15L": {
@@ -186,7 +186,7 @@
  "17L": {
   "text": "Take command of the megastructure",
   "Power": "+",
-  "People": "+",
+  "People": "-",
   "Knowledge": "+"
  },
  "17R": {

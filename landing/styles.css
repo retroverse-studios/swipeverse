@@ -117,6 +117,22 @@ h1, h2, h3, .wordmark { font-family: 'Cinzel', serif; }
 .how li { margin-bottom: 0.7rem; }
 .how strong { color: var(--paper); }
 
+/* Narrow screens: the menu goes under the name and wraps */
+@media (max-width: 760px) {
+  .nav-inner { flex-wrap: wrap; }
+  .nav-links { width: 100%; flex-wrap: wrap; gap: 0.3rem 1rem; }
+  .nav-links a { margin-left: 0; white-space: nowrap; }
+}
+
+/* Many Worlds, the Atari cousin */
+.feature p a { color: var(--gold-bright); }
+.atari { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 2rem; align-items: center; }
+.atari p { color: var(--muted); margin-bottom: 1rem; }
+.atari p strong { color: var(--paper); }
+.atari img { width: 100%; display: block; border: 1px solid var(--border); border-radius: 8px; }
+.atari-shots { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-bottom: 1rem; }
+@media (max-width: 640px) { .atari { grid-template-columns: 1fr; } .atari > img { max-width: 220px; margin: 0 auto; } }
+
 /* Footer */
 .footer { margin-top: 4rem; border-top: 1px solid var(--border); padding: 1.5rem 0 2.5rem; }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; color: var(--muted); font-size: 0.9rem; }

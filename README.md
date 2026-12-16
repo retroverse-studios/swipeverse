@@ -15,7 +15,7 @@ A card-based survival strategy game where you swipe to shape the fate of entire 
 - **Multiple Realities**: Play through different themed scenarios, each with unique narratives
 - **Multi-Provider AI**: Generate decks with Google Gemini, OpenAI, Anthropic Claude, or Ollama (local)
 - **Reality Editor**: Create and customize your own realities with a visual graph editor
-- **Store System**: Browse and play community-created realities *(currently a demo with built-in sample content — see Roadmap)*
+- **Store System**: Browse the [SwipeVerse Store](https://store.swipeverse.app/) and add realities and decks to your collection. Anyone can submit one
 - **Progressive Web App**: Install and play offline
 - **Sound Effects**: Immersive audio feedback for game actions
 
@@ -115,19 +115,16 @@ the game is playable offline with no AI provider. Regenerate with
 or author replacements in the editor — see `decks/README.md`. The current
 decks are machine-generated and balance-checked but **not yet playtested**.
 
-### TODO: Open the Community Store for real
+### Community store (live)
 
-The store UI is finished but runs against mock data (`services/apiService.ts` fabricates
-entries with fake network delays). To make it live:
+The store is open at [store.swipeverse.app](https://store.swipeverse.app/). It is a static
+catalog kept in its own repo,
+[swipeverse-store](https://github.com/retroverse-studios/swipeverse-store), and
+`services/apiService.ts` fetches `realities.json` and `decks.json` from it. If the store
+cannot be reached, the app shows a few built-in samples.
 
-1. **Host a catalog** — the cheapest path is a public GitHub repo containing a
-   `realities.json` / `decks.json` that `fetchStoreRealities` / `fetchStoreDecks` fetch
-   via raw.githubusercontent.com. No backend needed.
-2. **Accept submissions** — start with GitHub PRs/issues against that catalog repo
-   (replace `submitReality`'s mock with a link or a `gh`-backed flow); graduate to a
-   small API (e.g. Cloudflare Workers + KV) if volume justifies it.
-3. **Remove the demo label** — delete the Demo badge and notice in
-   `components/StoreScreen.tsx` once real data is wired up.
+Submissions are pull requests to that repo, reviewed before they are merged. The
+[Creator Guide](https://store.swipeverse.app/guide/) has the steps.
 
 ### Store & content architecture (decided)
 
@@ -154,7 +151,7 @@ Decisions made while designing the store — recorded so future work doesn't rel
   scale). The PR-curated catalog gives publishing without any of that. Revisit only
   if a creator community materializes; the catalog format migrates cleanly.
 
-### Store content policy (for when submissions open)
+### Store content policy
 
 - **Threat model:** decks are inert JSON — no code execution path, and React
   escapes rendered text, so there is no "jailbreak from a deck". The real vectors:
@@ -174,6 +171,10 @@ Decisions made while designing the store — recorded so future work doesn't rel
   auto-approve high-confidence-clean, queue the rest for manual review. At early
   volumes, reviewing everything by hand is fine — the PR-based catalog makes every
   submission a human-approved diff anyway ("if I'm not comfortable, it doesn't go in").
+
+## On the Atari 2600
+
+[Many Worlds](https://many-worlds.retroverse.studio/) is SwipeVerse's cartridge cousin: one card, two answers and four bars, with six worlds of its own, on a real Atari 2600 or in the browser. Its source is in [many-worlds](https://github.com/retroverse-studios/many-worlds). The two use different deck formats.
 
 ## Technologies
 

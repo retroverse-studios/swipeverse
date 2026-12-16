@@ -25,7 +25,7 @@ Deciding a ruler's fate one swipe at a time, with four measures to keep off both
 
 ## How the work is checked
 
-- I check the work by playing it, and I have played the three starter decks. I do not review the code line by line; the automated checks below do that job.
+- I check the work by playing it, and I have played the three starter decks. Their balance has since been adjusted using the deck tester. I do not review the code line by line; the automated checks below do that job.
 - The [deck tester](quality/README.md) works through the positions a game can reach in every deck. It checks that the deck can be won and lost, that swiping at random or only one way is not a good plan, and that the best answer depends on how the game stands. Its results, good and bad, are in [`quality/`](quality/).
 - Automated tests cover the rules that choose the next card, the repair of damaged decks, play links and the deck tester itself. They run before every release, with a type check and a code style check.
 

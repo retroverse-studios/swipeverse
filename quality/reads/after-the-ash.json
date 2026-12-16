@@ -147,14 +147,14 @@
   "People": "+"
  },
  "14L": {
-  "text": "Accept the alliance and its price",
-  "Power": "+",
-  "Wealth": "-",
+  "text": "Stay independent behind your wall",
+  "Power": "-",
   "People": "+"
  },
  "14R": {
-  "text": "Stay independent behind your wall",
-  "Power": "-",
+  "text": "Accept the alliance and its price",
+  "Power": "+",
+  "Wealth": "-",
   "People": "+"
  },
  "15L": {
@@ -191,15 +191,15 @@
   "People": "+"
  },
  "18L": {
-  "text": "Inspire them with words and shared fire",
-  "Power": "+",
-  "People": "+"
- },
- "18R": {
   "text": "Trust the old-world machines to win it",
   "Power": "+",
   "People": "-",
   "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Inspire them with words and shared fire",
+  "Power": "+",
+  "People": "+"
  },
  "19L": {
   "text": "Carve the fallen's names into the gate",

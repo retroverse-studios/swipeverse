@@ -8,7 +8,7 @@
  "0R": {
   "text": "Sail alone and fast",
   "Power": "+",
-  "Wealth": "-",
+  "Wealth": "+",
   "People": "-",
   "Knowledge": "+"
  },
@@ -28,16 +28,18 @@
   "Power": "+",
   "Wealth": "-",
   "People": "-",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "2R": {
   "text": "Shelter and wait",
   "Power": "-",
   "Wealth": "+",
-  "People": "+"
+  "People": "+",
+  "Knowledge": "+"
  },
  "3L": {
   "text": "Take the extra cargo",
+  "Power": "-",
   "Wealth": "+",
   "People": "-"
  },
@@ -49,41 +51,40 @@
  },
  "4L": {
   "text": "Heed the old navigator",
-  "Wealth": "+",
+  "Power": "-",
   "People": "+",
   "Knowledge": "+"
  },
  "4R": {
   "text": "Trust the printed chart",
   "Power": "+",
-  "Wealth": "-",
   "People": "-",
   "Knowledge": "-"
  },
  "5L": {
-  "text": "Surrender a few hands",
-  "Power": "-",
-  "Wealth": "+",
-  "People": "-"
- },
- "5R": {
   "text": "Refuse and stall them",
   "Power": "+",
   "Wealth": "-",
   "People": "+"
  },
+ "5R": {
+  "text": "Trade a few hands for safe passage",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
  "6L": {
   "text": "Chance the shortcut",
   "Wealth": "+",
   "People": "-",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "6R": {
   "text": "Keep to known water",
   "Power": "+",
   "Wealth": "-",
   "People": "+",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "7L": {
   "text": "Grant the ration",
@@ -98,17 +99,17 @@
   "People": "-"
  },
  "8L": {
-  "text": "Clear for action and fight",
-  "Power": "+",
-  "Wealth": "-",
-  "People": "-"
- },
- "8R": {
   "text": "Crack on and flee",
   "Power": "-",
   "Wealth": "+",
   "People": "+",
   "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Clear for action and fight",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
  },
  "9L": {
   "text": "Take the smuggling deal",
@@ -127,22 +128,20 @@
   "Power": "+",
   "Wealth": "+",
   "People": "-",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "10R": {
   "text": "Jettison cargo to float free",
-  "Power": "+",
   "Wealth": "-",
-  "People": "+",
-  "Knowledge": "-"
+  "People": "+"
  },
  "11L": {
-  "text": "Side with the gunner",
-  "Power": "+",
-  "People": "-"
+  "text": "Side with the gunner, the crew's favourite",
+  "Power": "-",
+  "People": "+"
  },
  "11R": {
-  "text": "Side with the helmsman",
+  "text": "Side with the helmsman, your best at the charts",
   "Power": "+",
   "People": "-",
   "Knowledge": "+"
@@ -157,7 +156,6 @@
   "text": "Bluff the lawyer off",
   "Power": "+",
   "Wealth": "-",
-  "People": "+",
   "Knowledge": "-"
  },
  "13L": {
@@ -197,31 +195,30 @@
   "People": "-"
  },
  "16L": {
-  "text": "Run before the wind",
+  "text": "Run before the wind and land early",
   "Power": "+",
-  "Wealth": "-",
+  "Wealth": "+",
   "People": "-",
   "Knowledge": "-"
  },
  "16R": {
-  "text": "Navigate careful and slow",
+  "text": "Take the long, careful track",
   "Power": "-",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "+",
   "Knowledge": "+"
  },
  "17L": {
-  "text": "Pay the gratuity",
+  "text": "Pay the gratuity from the strongbox",
   "Power": "-",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "+"
  },
  "17R": {
   "text": "Sneak through the fog",
   "Power": "+",
-  "Wealth": "-",
   "People": "-",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "18L": {
   "text": "Settle the dues honestly",
@@ -231,10 +228,8 @@
  },
  "18R": {
   "text": "Contest it in court",
-  "Power": "+",
   "Wealth": "+",
-  "People": "-",
-  "Knowledge": "-"
+  "People": "-"
  },
  "19L": {
   "text": "Toast the crew and the voyage",

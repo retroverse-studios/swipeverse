@@ -16,14 +16,12 @@
  "1L": {
   "text": "Restrain the hothead, keep him alive",
   "Power": "+",
-  "Wealth": "+",
   "People": "+",
   "Knowledge": "-"
  },
  "1R": {
   "text": "Let the young samurai duel",
   "Power": "-",
-  "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
  },
@@ -59,55 +57,50 @@
   "text": "Hire the ronin as auxiliaries",
   "Power": "+",
   "Wealth": "-",
-  "People": "-",
   "Knowledge": "-"
  },
  "4R": {
-  "text": "Hunt them down before harvest",
-  "Power": "+",
-  "Wealth": "+",
-  "People": "+",
+  "text": "Hunt them down, whatever it costs",
+  "Wealth": "-",
+  "People": "-",
   "Knowledge": "+"
  },
  "5L": {
   "text": "Stage a lavish welcome",
   "Power": "+",
   "Wealth": "-",
-  "People": "+",
+  "People": "-",
   "Knowledge": "-"
  },
  "5R": {
   "text": "Receive him with honest austerity",
   "Power": "-",
   "Wealth": "+",
-  "People": "-",
   "Knowledge": "+"
  },
  "6L": {
-  "text": "Accept the merchant's loan",
-  "Power": "-",
-  "Wealth": "+",
-  "People": "+",
-  "Knowledge": "-"
- },
- "6R": {
   "text": "Refuse; the clan will not beg",
   "Power": "+",
   "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
  },
+ "6R": {
+  "text": "Accept the merchant's loan",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
  "7L": {
   "text": "Heed the gray-beards",
   "Power": "-",
-  "Wealth": "+",
   "People": "+",
   "Knowledge": "+"
  },
  "7R": {
   "text": "Assert your own command",
   "Power": "+",
-  "Wealth": "-",
   "People": "-",
   "Knowledge": "-"
  },
@@ -115,28 +108,25 @@
   "text": "Launch the winter campaign now",
   "Power": "+",
   "Wealth": "-",
-  "People": "+",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "8R": {
   "text": "Delay until the spring thaw",
   "Power": "-",
   "Wealth": "+",
-  "People": "-",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "9L": {
   "text": "Execute the spy publicly",
   "Power": "+",
-  "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
  },
  "9R": {
   "text": "Turn the spy to your service",
-  "Power": "-",
-  "Wealth": "+",
-  "People": "+",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
   "Knowledge": "-"
  },
  "10L": {
@@ -185,19 +175,17 @@
   "text": "Bribe the inspector for a favorable report",
   "Power": "+",
   "Wealth": "-",
-  "People": "+",
   "Knowledge": "-"
  },
  "13R": {
   "text": "Accept the shogun's judgment with grace",
   "Power": "-",
   "Wealth": "+",
-  "People": "-",
   "Knowledge": "+"
  },
  "14L": {
-  "text": "Steady the young lord's nerve",
-  "Power": "+",
+  "text": "Tell him the clan is his, and step back",
+  "Power": "-",
   "People": "+",
   "Knowledge": "+"
  },
@@ -231,9 +219,8 @@
  "16R": {
   "text": "Send your finest champion",
   "Power": "-",
-  "Wealth": "+",
   "People": "-",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "17L": {
   "text": "Hold the line to the last",
@@ -252,29 +239,23 @@
  "18L": {
   "text": "Root out the traitor ruthlessly",
   "Power": "+",
-  "Wealth": "+",
   "People": "-",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "18R": {
   "text": "Forgive, and bind the clan together",
   "Power": "-",
-  "Wealth": "-",
   "People": "+",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "19L": {
   "text": "Broker a lasting peace and secure the young lord's rule",
-  "Power": "+",
   "Wealth": "+",
-  "People": "+",
-  "Knowledge": "+"
+  "People": "+"
  },
  "19R": {
   "text": "Claim the province's ascendance in your lord's name",
   "Power": "+",
-  "Wealth": "+",
-  "People": "+",
-  "Knowledge": "-"
+  "Wealth": "+"
  }
 }

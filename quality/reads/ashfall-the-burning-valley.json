@@ -1,15 +1,15 @@
 {
  "0L": {
-  "text": "Hold the streets and cover the retreat",
-  "Power": "+",
-  "Wealth": "-",
-  "People": "+"
- },
- "0R": {
   "text": "Sound the horns and flee at once",
   "Power": "-",
   "Wealth": "-",
   "People": "-"
+ },
+ "0R": {
+  "text": "Hold the streets and cover the retreat",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
  },
  "1L": {
   "text": "Hand over parts and let her work",
@@ -59,16 +59,16 @@
   "Knowledge": "+"
  },
  "5L": {
-  "text": "Ambush and silence him",
-  "Power": "+",
-  "Wealth": "-",
-  "People": "-"
- },
- "5R": {
   "text": "Kill your lights and hide the convoy",
   "Power": "-",
   "People": "+",
   "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Ambush and silence him",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
  },
  "6L": {
   "text": "Reroute through the flats",
@@ -116,15 +116,15 @@
   "Knowledge": "-"
  },
  "10L": {
-  "text": "Send a truck back for them",
-  "Wealth": "-",
-  "People": "+"
- },
- "10R": {
   "text": "We can't stop — I'm sorry",
   "Power": "+",
   "Wealth": "+",
   "People": "-"
+ },
+ "10R": {
+  "text": "Send a truck back for them",
+  "Wealth": "-",
+  "People": "+"
  },
  "11L": {
   "text": "Cut the trailer loose",

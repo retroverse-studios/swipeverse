@@ -2,102 +2,88 @@
  "0L": {
   "text": "Take the retainer and the case.",
   "Wealth": "+",
-  "People": "?",
   "Knowledge": "+"
  },
  "0R": {
   "text": "Turn her away—something's rotten.",
   "Power": "+",
   "Wealth": "-",
-  "People": "?",
   "Knowledge": "-"
  },
  "1L": {
-  "text": "Set up a cold, wet stakeout.",
-  "Power": "+",
+  "text": "Set up a cold, lonely stakeout.",
+  "Power": "-",
   "Wealth": "-",
-  "People": "-",
   "Knowledge": "+"
  },
  "1R": {
   "text": "Shake down your street contacts first.",
   "Power": "+",
-  "Wealth": "-",
-  "People": "+",
-  "Knowledge": "+"
+  "People": "-"
  },
  "2L": {
   "text": "Slip out and tail the goon.",
   "Power": "+",
-  "Wealth": "?",
   "People": "-",
   "Knowledge": "+"
  },
  "2R": {
-  "text": "Kill the lights and lay low.",
+  "text": "Kill the lights and phone a friend.",
   "Power": "-",
-  "Wealth": "+",
-  "People": "?",
+  "People": "+",
   "Knowledge": "-"
  },
  "3L": {
   "text": "Wait all night in the rain.",
-  "Power": "+",
-  "Wealth": "-",
-  "People": "-",
+  "Power": "-",
   "Knowledge": "+"
  },
  "3R": {
   "text": "Slide the clerk a folded bill.",
-  "Power": "-",
   "Wealth": "-",
   "People": "+",
   "Knowledge": "+"
  },
  "4L": {
+  "text": "Keep your mouth shut.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "4R": {
   "text": "Sell him a tip.",
   "Power": "-",
   "Wealth": "+",
   "People": "+",
   "Knowledge": "-"
  },
- "4R": {
-  "text": "Keep your mouth shut.",
-  "Power": "+",
-  "Wealth": "?",
-  "People": "-",
-  "Knowledge": "+"
- },
  "5L": {
   "text": "Cash in the favor for the files.",
-  "Power": "-",
-  "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
  },
  "5R": {
   "text": "Save the favor for a rainier day.",
   "Power": "+",
-  "Wealth": "?",
+  "People": "+",
   "Knowledge": "-"
  },
  "6L": {
   "text": "Slip out the kitchen door.",
   "Power": "-",
-  "Wealth": "?",
-  "People": "+",
+  "People": "-",
   "Knowledge": "-"
  },
  "6R": {
   "text": "Flash the license, play it cool.",
   "Power": "+",
-  "People": "-",
+  "People": "+",
   "Knowledge": "+"
  },
  "7L": {
   "text": "Lean on him, hard.",
   "Power": "+",
-  "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
  },
@@ -112,102 +98,88 @@
   "text": "Tail it down to the docks.",
   "Power": "+",
   "Wealth": "-",
-  "People": "?",
   "Knowledge": "+"
  },
  "8R": {
-  "text": "Catch the plate and back off.",
+  "text": "Catch the plate and pass it to Brannigan.",
   "Power": "-",
-  "Wealth": "+",
-  "People": "?",
-  "Knowledge": "+"
+  "People": "+"
  },
  "9L": {
   "text": "Phone it in to Brannigan.",
   "Power": "-",
-  "Wealth": "?",
   "People": "+",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "9R": {
   "text": "Search the body before the cops come.",
   "Power": "+",
-  "Wealth": "?",
   "People": "-",
   "Knowledge": "+"
  },
  "10L": {
-  "text": "Trust the dockworker.",
-  "Power": "-",
-  "Wealth": "?",
+  "text": "Trust the dockworker. Buy him breakfast.",
+  "Wealth": "-",
   "People": "+",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "10R": {
-  "text": "Trust the showgirl.",
+  "text": "Trust the showgirl. Go after the badge.",
   "Power": "+",
-  "Wealth": "?",
-  "People": "+",
+  "People": "-",
   "Knowledge": "+"
  },
  "11L": {
   "text": "Swing first and swing hard.",
   "Power": "+",
-  "Wealth": "-",
   "People": "-",
   "Knowledge": "-"
  },
  "11R": {
   "text": "Take the beating and listen.",
   "Power": "-",
-  "People": "+",
   "Knowledge": "+"
  },
  "12L": {
   "text": "Open the box at the bank.",
   "Power": "+",
-  "Wealth": "?",
-  "People": "-",
+  "Wealth": "-",
   "Knowledge": "+"
  },
  "12R": {
   "text": "Sell the key to the highest bidder.",
+  "Power": "-",
   "Wealth": "+",
-  "People": "+",
   "Knowledge": "-"
  },
  "13L": {
-  "text": "Lay the truth on the table.",
+  "text": "Show your hand and throw her out.",
   "Power": "+",
   "Wealth": "-",
-  "People": "-",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "13R": {
   "text": "Play along and let her hang herself.",
-  "Power": "+",
+  "Power": "-",
   "Wealth": "+",
-  "People": "?",
   "Knowledge": "+"
  },
  "14L": {
   "text": "Tell him where to stuff it.",
   "Power": "+",
   "Wealth": "-",
-  "People": "-",
-  "Knowledge": "+"
+  "People": "-"
  },
  "14R": {
   "text": "Bargain for protection instead.",
   "Power": "-",
-  "Wealth": "?",
   "People": "+",
   "Knowledge": "-"
  },
  "15L": {
   "text": "Threaten to blow it all open.",
   "Power": "+",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
  },
@@ -215,36 +187,31 @@
   "text": "Pocket his bribe and walk.",
   "Power": "-",
   "Wealth": "+",
-  "People": "?",
   "Knowledge": "-"
  },
  "16L": {
   "text": "Corner him at the pier's end.",
   "Power": "+",
-  "Wealth": "?",
   "People": "-",
   "Knowledge": "+"
  },
  "16R": {
   "text": "Whistle up Brannigan for backup.",
   "Power": "-",
-  "Wealth": "?",
   "People": "+",
   "Knowledge": "+"
  },
  "17L": {
   "text": "Run and dig up the proof.",
   "Power": "+",
-  "Wealth": "-",
-  "People": "?",
+  "People": "-",
   "Knowledge": "+"
  },
  "17R": {
-  "text": "Surrender and trust the truth.",
-  "Power": "-",
-  "Wealth": "?",
-  "People": "+",
-  "Knowledge": "+"
+  "text": "Surrender with your head held high.",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "-"
  },
  "18L": {
   "text": "Lay the whole rotten scheme bare.",

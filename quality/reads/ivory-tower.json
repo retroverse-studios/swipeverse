@@ -61,16 +61,16 @@
   "Knowledge": "-"
  },
  "5L": {
-  "text": "Grant raises you can't quite afford",
-  "Power": "+",
-  "Wealth": "-",
-  "People": "+"
- },
- "5R": {
   "text": "Offer titles and perks instead of cash",
   "Power": "-",
   "Wealth": "+",
   "People": "-"
+ },
+ "5R": {
+  "text": "Grant raises you can't quite afford",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
  },
  "6L": {
   "text": "Cut library and lab budgets",
@@ -126,17 +126,17 @@
   "People": "-"
  },
  "10L": {
-  "text": "Rally allies and dominate the meeting",
-  "Power": "+",
-  "Wealth": "+",
-  "People": "-"
- },
- "10R": {
   "text": "Offer reforms and share power",
   "Power": "-",
   "Wealth": "-",
   "People": "+",
   "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Rally allies and dominate the meeting",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
  },
  "11L": {
   "text": "Commission the full authentication",

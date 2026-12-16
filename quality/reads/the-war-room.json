@@ -1,15 +1,15 @@
 {
  "0L": {
-  "text": "Assert authority at once",
-  "Power": "+",
-  "Wealth": "-",
-  "People": "-"
- },
- "0R": {
   "text": "Tour the lines quietly first",
   "Power": "-",
   "People": "+",
   "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Assert authority at once",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
  },
  "1L": {
   "text": "Reinforce the night watch",
@@ -163,27 +163,27 @@
   "Knowledge": "+"
  },
  "13L": {
-  "text": "Accept the reinforcements",
-  "Power": "-",
-  "Wealth": "+",
-  "People": "+"
- },
- "13R": {
   "text": "Decline and stay independent",
   "Power": "+",
   "Wealth": "-",
   "Knowledge": "+"
  },
- "14L": {
-  "text": "Give supplies to the wounded",
-  "Wealth": "-",
+ "13R": {
+  "text": "Accept the reinforcements",
+  "Power": "-",
+  "Wealth": "+",
   "People": "+"
  },
- "14R": {
+ "14L": {
   "text": "Reserve supplies for the fight",
   "Power": "+",
   "Wealth": "+",
   "People": "-"
+ },
+ "14R": {
+  "text": "Give supplies to the wounded",
+  "Wealth": "-",
+  "People": "+"
  },
  "15L": {
   "text": "Accept the truce",

@@ -62,14 +62,14 @@
   "Wealth": "-"
  },
  "6L": {
-  "text": "Step between the blades yourself",
-  "Power": "+",
-  "People": "+"
- },
- "6R": {
   "text": "Let them settle it as men",
   "People": "-",
   "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Step between the blades yourself",
+  "Power": "+",
+  "People": "+"
  },
  "7L": {
   "text": "Hang the thrall as warning",

@@ -14,18 +14,18 @@
   "Knowledge": "+"
  },
  "1L": {
-  "text": "Let her publish early",
-  "Power": "+",
-  "Wealth": "+",
-  "People": "-",
-  "Knowledge": "+"
- },
- "1R": {
   "text": "Insist she wait for verification",
   "Power": "-",
   "Wealth": "-",
   "People": "+",
   "Knowledge": "-"
+ },
+ "1R": {
+  "text": "Let her publish early",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
  },
  "2L": {
   "text": "Launch an internal leak hunt",
@@ -84,17 +84,17 @@
   "Knowledge": "-"
  },
  "6L": {
-  "text": "Verify quietly before telling anyone",
-  "Power": "-",
-  "Wealth": "-",
-  "People": "+",
-  "Knowledge": "+"
- },
- "6R": {
   "text": "Announce the triumph immediately",
   "Power": "+",
   "Wealth": "+",
   "People": "-",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Verify quietly before telling anyone",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
   "Knowledge": "+"
  },
  "7L": {

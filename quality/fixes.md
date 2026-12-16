@@ -78,3 +78,52 @@ Figures are at Standard difficulty unless they say otherwise. [README.md](README
 - The React card now says Maria loves the slick demo, so there is a reason to say yes.
 - Games are shorter, about 12 cards at random instead of 20, because choices skip cards and some games are lost.
 - `play/client-website-dilemma.json` in the store has the same cards.
+
+## 2026-12-16: Rain City
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 68% / 27% / 8.1% | 98% | 24% | 4/20 | 4/19 | L R |
+| After | 84% / 42% / 15% | 92% | 100% | 13/20 | 1/19 | none |
+
+- The case only ever grew, so most games ended with that bar full. Walking away, selling tips and showing your hand now cost it.
+- A third of the effects went against the words. They now follow them, and seven answers are reworded.
+- Players could find the key in Kessler's coat without finding Kessler. Every route to the key now goes through the warehouse.
+- The answers on card 5 swapped sides.
+
+## 2026-12-16: Dead Reckoning
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 76% / 38% / 12% | 95% | 23% | 10/20 | 17/19 | L LR |
+| After | 85% / 47% / 20% | 100% | 100% | 13/20 | 3/19 | none |
+
+- The convoy, the press gang, the survey and the bribe moved captaincy or cargo against the words. They now follow them.
+- New forks: trading hands away leaves you short when the privateer comes, sheltering from the squall meets the stranded factor, and running before the wind skips the blockade.
+- The gunner and the helmsman now have something to tell them apart.
+- Cards 8 and 16 no longer speak of a storm and a visit that some routes never meet.
+- The answers on cards 6 and 9 swapped sides.
+
+## 2026-12-16: The Way of the Blade
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 83% / 47% / 21% | 97% | 26% | 6/20 | 0/19 | L R RL |
+| After | 86% / 47% / 20% | 99% | 99% | 14/20 | 1/19 | none |
+
+- Many effects went against the words. Holding the young samurai back now shows authority, and bribes and hired ronin cost bushido.
+- The last cards could send a player back and forth between the pass and the traitor. The story now only moves forward.
+- The answers on card 7 swapped sides.
+
+## 2026-12-16: answers swapped, nothing else
+
+One habit of swiping won each of these, so a few answers changed sides. Every other figure is the same as in the baseline.
+
+| Deck | Cards swapped | One way before | One way after |
+| --- | --- | --- | --- |
+| The War Room | 1, 14, 15 | L R LR RL | none |
+| Ashfall: The Burning Valley | 1, 6, 11 | L R LR RL | LR |
+| After the Ash | 15, 19 | L R | none |
+| Ivory Tower | 6, 11 | L R LR RL | none |
+| Critical Mass | 2, 7 | L LR | none |
+| The Long Winter | 7 | R LR | none |

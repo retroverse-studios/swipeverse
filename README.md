@@ -107,14 +107,14 @@ npm run build
 
 ## Roadmap
 
-### Starter decks (shipped — playtesting pending)
+### Starter decks (shipped)
 
 Each built-in reality bundles a generated starter deck (`decks/*.json`), so
 the game is playable offline with no AI provider. Regenerate with
 `ANTHROPIC_API_KEY=... npm run generate:decks` (optionally pass reality ids),
 or author replacements in the editor — see `decks/README.md`. Test any deck
 with `npm run test:decks`; [quality/README.md](quality/README.md) explains the results. The current
-decks are machine-generated and balance-checked but **not yet playtested**.
+decks are machine-generated, balance-checked and playtested.
 
 ### Community store (live)
 
@@ -185,9 +185,11 @@ Decisions made while designing the store — recorded so future work doesn't rel
 - **React Flow** — Visual editor
 - **PWA** — Offline support
 
-## How it is made
+## Who made this, and how
 
-Michael Borck had the idea for SwipeVerse and directs the work. Generative AI models were used all through its development, for brainstorming, for trying out versions, and for writing most of the code, the starter decks and the text. He reviews and approves what is published. The game can also call an AI model of the player's choice while it runs. That is a feature, described above.
+I'm Michael Borck. SwipeVerse was my idea and I direct the work. Generative AI models wrote most of the code, the starter decks and the text, and made the art. I review, edit and approve what is published. [`AI-USE.md`](AI-USE.md) says which parts the models made and how the work is checked. The game can also call an AI model of the player's choice while it runs. That is a feature, described above.
+
+More of what I make this way is at [2600.retroverse.studio](https://2600.retroverse.studio/) and [worlds.retroverse.studio](https://worlds.retroverse.studio/), and I wrote about the method in [*Design the Game, Direct the AI*](https://michael-borck.github.io/design-the-game-direct-ai/).
 
 ## License
 

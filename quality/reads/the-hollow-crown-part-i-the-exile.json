@@ -1,16 +1,15 @@
 {
  "0L": {
-  "text": "Flee at once, taking only the guardsman",
+  "text": "Flee at once and save the guardsman's life",
   "Power": "-",
   "Wealth": "-",
-  "People": "-"
+  "People": "+"
  },
  "0R": {
   "text": "Delay to grab the royal seal from the vault",
   "Power": "+",
   "Wealth": "+",
-  "People": "-",
-  "Knowledge": "+"
+  "People": "-"
  },
  "1L": {
   "text": "Beg shelter at a farmhouse, revealing nothing",
@@ -21,44 +20,41 @@
  "1R": {
   "text": "Seek the provincial capital and old allies",
   "Power": "+",
-  "Wealth": "+",
-  "People": "+",
+  "Wealth": "-",
   "Knowledge": "+"
  },
  "2L": {
-  "text": "Accept his gold and pledge future favor",
+  "text": "Refuse; debts to merchants strangle kings",
   "Power": "+",
-  "Wealth": "+",
+  "Wealth": "-",
   "People": "+"
  },
  "2R": {
-  "text": "Refuse; debts to merchants strangle kings",
+  "text": "Accept his gold and pledge future favor",
   "Power": "-",
-  "Wealth": "-",
-  "People": "-",
-  "Knowledge": "+"
+  "Wealth": "+",
+  "People": "-"
  },
  "3L": {
   "text": "Offer him a duchy in the realm you'll reclaim",
   "Power": "+",
-  "Wealth": "-"
+  "Wealth": "-",
+  "People": "-"
  },
  "3R": {
   "text": "Appeal to his honor and old oaths",
-  "Power": "+",
+  "Power": "-",
   "People": "+",
   "Knowledge": "+"
  },
  "4L": {
   "text": "Vow to find proof of the forgery",
-  "Wealth": "-",
-  "People": "+",
+  "Power": "-",
   "Knowledge": "+"
  },
  "4R": {
   "text": "Dismiss lies with steel, not scholarship",
   "Power": "+",
-  "Wealth": "-",
   "People": "-",
   "Knowledge": "-"
  },
@@ -77,19 +73,19 @@
  },
  "6L": {
   "text": "Welcome him and learn the enemy's movements",
-  "Power": "+",
+  "Power": "-",
   "People": "+",
   "Knowledge": "+"
  },
  "6R": {
   "text": "Distrust him; deserters betray twice",
-  "Power": "-",
+  "Power": "+",
   "People": "-",
   "Knowledge": "-"
  },
  "7L": {
   "text": "Wager everything on the dice",
-  "Power": "+",
+  "Power": "-",
   "Wealth": "+",
   "People": "-"
  },
@@ -97,21 +93,19 @@
   "text": "Walk out and rely on your growing band",
   "Power": "+",
   "Wealth": "-",
-  "People": "+",
-  "Knowledge": "+"
+  "People": "+"
  },
  "8L": {
   "text": "Set a trap and take one alive",
   "Power": "+",
-  "Wealth": "-",
+  "People": "-",
   "Knowledge": "+"
  },
  "8R": {
-  "text": "Scatter your camp and vanish into the hills",
+  "text": "Vanish into the hills and keep your people safe",
   "Power": "-",
   "Wealth": "-",
-  "People": "-",
-  "Knowledge": "-"
+  "People": "+"
  },
  "9L": {
   "text": "Rule for the wronged farmer, restore the granary",
@@ -122,15 +116,13 @@
  "9R": {
   "text": "Force a marriage-truce binding both to you",
   "Power": "+",
-  "People": "+",
-  "Knowledge": "+"
+  "People": "-"
  },
  "10L": {
   "text": "Print the confession across the province",
   "Power": "+",
   "Wealth": "-",
-  "People": "+",
-  "Knowledge": "+"
+  "People": "+"
  },
  "10R": {
   "text": "Hold the proof secret as leverage",
@@ -141,7 +133,6 @@
  "11L": {
   "text": "Reveal yourself publicly and denounce him",
   "Power": "+",
-  "Wealth": "-",
   "People": "+",
   "Knowledge": "-"
  },
@@ -160,54 +151,52 @@
  },
  "12R": {
   "text": "Demand blessing on your terms alone",
-  "Power": "-",
-  "People": "-",
-  "Knowledge": "+"
+  "Power": "+",
+  "People": "-"
  },
  "13L": {
-  "text": "Trust her and share your plans",
-  "Power": "+",
-  "Knowledge": "-"
- },
- "13R": {
-  "text": "Use her but tell her nothing vital",
-  "Power": "+",
-  "Wealth": "?",
+  "text": "Trust her, and trade your plans for her secrets",
+  "Power": "-",
   "People": "+",
   "Knowledge": "+"
  },
- "14L": {
-  "text": "Lock down the camp and interrogate everyone",
+ "13R": {
+  "text": "Pay for her reports but tell her nothing",
   "Power": "+",
   "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
  },
+ "14L": {
+  "text": "Lock down the camp and interrogate everyone",
+  "Power": "+",
+  "People": "-"
+ },
  "14R": {
   "text": "Feign death to draw the traitor out",
-  "Power": "+",
-  "People": "+",
+  "Power": "-",
+  "People": "-",
   "Knowledge": "+"
  },
  "15L": {
   "text": "Lead the night raid yourself",
   "Power": "+",
   "People": "+",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "15R": {
-  "text": "Burn the mill from afar, taking no prisoners",
-  "Power": "+",
+  "text": "Watch the mill and learn who pays them",
+  "Power": "-",
   "Wealth": "-",
   "People": "-",
-  "Knowledge": "-"
+  "Knowledge": "+"
  },
  "16L": {
   "text": "Accept the shadow-ally's terms",
   "Power": "+",
   "Wealth": "+",
-  "People": "+",
-  "Knowledge": "-"
+  "People": "-",
+  "Knowledge": "+"
  },
  "16R": {
   "text": "Refuse — a traitor to one is a traitor to all",
@@ -238,19 +227,19 @@
  "18R": {
   "text": "Swear privately, sparing the risk of spies",
   "Power": "-",
-  "Wealth": "+",
   "People": "-",
   "Knowledge": "+"
  },
  "19L": {
   "text": "Raise the banner and march toward the heartland",
   "Power": "+",
-  "People": "+"
+  "Wealth": "-",
+  "People": "-"
  },
  "19R": {
   "text": "Raise the banner and send envoys to rally the realm",
-  "Power": "+",
-  "Wealth": "+",
+  "Power": "-",
+  "Wealth": "-",
   "People": "+",
   "Knowledge": "+"
  }

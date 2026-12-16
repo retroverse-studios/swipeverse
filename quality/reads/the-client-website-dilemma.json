@@ -3,14 +3,14 @@
   "text": "Build it for the launch",
   "Power": "+",
   "Wealth": "-",
-  "People": "?",
+  "People": "+",
   "Knowledge": "-"
  },
  "0R": {
   "text": "Explain the trade-off and defer",
   "Power": "-",
   "Wealth": "+",
-  "People": "+",
+  "People": "-",
   "Knowledge": "+"
  },
  "1L": {
@@ -43,7 +43,6 @@
  },
  "3L": {
   "text": "Remove the unnecessary plugins",
-  "Power": "+",
   "Wealth": "+",
   "People": "+",
   "Knowledge": "-"
@@ -57,14 +56,14 @@
  },
  "4L": {
   "text": "Use React",
-  "Power": "?",
+  "Power": "+",
   "Wealth": "-",
   "People": "-",
   "Knowledge": "-"
  },
  "4R": {
   "text": "Stay with the simple stack",
-  "Power": "?",
+  "Power": "-",
   "Wealth": "+",
   "People": "+",
   "Knowledge": "+"
@@ -100,7 +99,6 @@
  "7L": {
   "text": "Launch on the promised date",
   "Power": "+",
-  "Wealth": "?",
   "People": "-",
   "Knowledge": "+"
  },
@@ -134,7 +132,6 @@
  },
  "9R": {
   "text": "Swap in a third-party form",
-  "Power": "+",
   "Wealth": "-",
   "People": "-",
   "Knowledge": "+"
@@ -143,28 +140,27 @@
   "text": "Add the font",
   "Power": "+",
   "Wealth": "-",
-  "People": "?",
+  "People": "-",
   "Knowledge": "-"
  },
  "10R": {
   "text": "Use a system font",
   "Power": "-",
   "Wealth": "+",
-  "People": "?",
+  "People": "+",
   "Knowledge": "+"
  },
  "11L": {
-  "text": "Optimise the images",
+  "text": "Optimise every image by hand",
   "Power": "+",
   "Wealth": "-",
   "People": "+",
-  "Knowledge": "+"
+  "Knowledge": "-"
  },
  "11R": {
-  "text": "Upgrade the hosting",
-  "Power": "?",
+  "text": "Pay for faster hosting instead",
   "Wealth": "-",
-  "People": "+",
+  "People": "-",
   "Knowledge": "+"
  },
  "12L": {
@@ -192,7 +188,8 @@
   "text": "Skip it for now",
   "Power": "-",
   "Wealth": "+",
-  "People": "-"
+  "People": "-",
+  "Knowledge": "+"
  },
  "14L": {
   "text": "Adjust the palette for access",
@@ -212,19 +209,18 @@
   "text": "Cut scope",
   "Power": "-",
   "Wealth": "+",
-  "People": "-",
   "Knowledge": "+"
  },
  "15R": {
   "text": "Work overtime",
   "Power": "+",
   "Wealth": "-",
-  "People": "+",
+  "People": "-",
   "Knowledge": "+"
  },
  "16L": {
   "text": "Stop and learn it",
-  "Power": "+",
+  "Power": "-",
   "Wealth": "-",
   "People": "+",
   "Knowledge": "-"
@@ -240,20 +236,18 @@
   "text": "Build a small FAQ bot",
   "Power": "+",
   "Wealth": "-",
-  "People": "?",
+  "People": "-",
   "Knowledge": "-"
  },
  "17R": {
   "text": "Recommend a contact form",
-  "Power": "+",
+  "Power": "-",
   "Wealth": "+",
-  "People": "+",
   "Knowledge": "+"
  },
  "18L": {
   "text": "Launch with a documented register",
   "Power": "+",
-  "Wealth": "+",
   "People": "-",
   "Knowledge": "+"
  },

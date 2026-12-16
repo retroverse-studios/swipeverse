@@ -1,0 +1,229 @@
+{
+ "0L": {
+  "text": "Hold the streets and cover the retreat",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "0R": {
+  "text": "Sound the horns and flee at once",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "1L": {
+  "text": "Hand over parts and let her work",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "No time — we leave on what runs",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "2L": {
+  "text": "Burn it all to deny them",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Grab an armful and run",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "3L": {
+  "text": "Take everyone we can fit",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "3R": {
+  "text": "Only those who can fight or fix",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Grab fuel and food, fast",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "4R": {
+  "text": "Search for old-world gear too",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Ambush and silence him",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "5R": {
+  "text": "Kill your lights and hide the convoy",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "6L": {
+  "text": "Reroute through the flats",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Push straight for the pass anyway",
+  "Power": "+",
+  "People": "-"
+ },
+ "7L": {
+  "text": "Merge and share the road",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "7R": {
+  "text": "Refuse — we travel lighter alone",
+  "Power": "-",
+  "People": "-"
+ },
+ "8L": {
+  "text": "Seat the medic",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "8R": {
+  "text": "Seat the gunner",
+  "Power": "+",
+  "People": "-"
+ },
+ "9L": {
+  "text": "Drive dark and quiet",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "9R": {
+  "text": "Burn flares to light the way",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "10L": {
+  "text": "Send a truck back for them",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "10R": {
+  "text": "We can't stop — I'm sorry",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "11L": {
+  "text": "Cut the trailer loose",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "11R": {
+  "text": "Fight the fire, save the cargo",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "12L": {
+  "text": "Arm the convoy",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "12R": {
+  "text": "Trade it all for fuel and stores",
+  "Power": "-",
+  "Wealth": "+"
+ },
+ "13L": {
+  "text": "Scout for a weak point in the line",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13R": {
+  "text": "Send envoys to bribe your way through",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "14L": {
+  "text": "Trust the map and take the tunnel",
+  "Power": "+",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Send scouts ahead to be sure",
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "15L": {
+  "text": "Ram straight through the barricade",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "15R": {
+  "text": "Slip past quietly on the flank",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Trust him and follow the gap",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Bind him and question him first",
+  "Power": "+",
+  "People": "-"
+ },
+ "17L": {
+  "text": "Full throttle, no one stops",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "17R": {
+  "text": "Hold and parley for passage",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "18L": {
+  "text": "Order a rear guard to hold and die",
+  "Power": "+",
+  "People": "-"
+ },
+ "18R": {
+  "text": "Everyone pushes through together",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "19L": {
+  "text": "Point the convoy toward the far cities",
+  "People": "+"
+ },
+ "19R": {
+  "text": "Make camp and count the survivors",
+  "Wealth": "+"
+ }
+}

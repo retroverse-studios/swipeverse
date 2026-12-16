@@ -1,0 +1,245 @@
+{
+ "0L": {
+  "text": "Open the granaries and ration at once.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "0R": {
+  "text": "Summon the priests of Amun to divine the gods' will.",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Grant the tribute; the gods must be fed.",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Refuse — the people need that grain.",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "2L": {
+  "text": "Order a secret audit.",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "?"
+ },
+ "2R": {
+  "text": "There is no time; focus on the flood.",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "3L": {
+  "text": "Investigate the overseers personally.",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "?"
+ },
+ "3R": {
+  "text": "Blame the drought and move on.",
+  "Power": "-",
+  "Wealth": "?",
+  "People": "-"
+ },
+ "4L": {
+  "text": "Send soldiers to silence the preachers.",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "4R": {
+  "text": "Make a public offering to show your devotion.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Send the palace guard to hunt them.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "5R": {
+  "text": "Post rewards for their capture among the people.",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "6L": {
+  "text": "Spare him for the names.",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "?"
+ },
+ "6R": {
+  "text": "Make an example of him before the city.",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "?"
+ },
+ "7L": {
+  "text": "Address the mob from the balcony yourself.",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "7R": {
+  "text": "Bar the gates and wait them out.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "8L": {
+  "text": "Accept the gold and hear his terms.",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "?"
+ },
+ "8R": {
+  "text": "Refuse the gift; Egypt bows to no foreign king.",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "+"
+ },
+ "9L": {
+  "text": "Charge in after them.",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "-"
+ },
+ "9R": {
+  "text": "Seal the tomb and starve them out.",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Distribute emergency grain to quell the anger.",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "10R": {
+  "text": "Crush the revolt with force.",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "?"
+ },
+ "11L": {
+  "text": "Accept the marriage alliance.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Demand tribute from Hatti instead, or war.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "12L": {
+  "text": "Award it to the temple to keep the gods content.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Award it to the merchant to feed the markets.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "13L": {
+  "text": "Open the last royal reserves to them.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "13R": {
+  "text": "Turn them away; the reserves are sacred.",
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Fund the sacred expedition upriver.",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Dismiss it as priestly fantasy.",
+  "Power": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "15L": {
+  "text": "Follow the scroll to the sealed vault.",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "The vault is a myth; waste no men on it.",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "16L": {
+  "text": "Perform the rite and stake your name on it.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Order simpler offerings, taking no great risk.",
+  "Power": "-",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Meet him with your assembled army and envoys.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?"
+ },
+ "17R": {
+  "text": "Send lavish gifts to buy another season of peace.",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "18L": {
+  "text": "Proclaim the flood's return in your name and lead the offerings.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Wait in silence until the waters are certain.",
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "19L": {
+  "text": "Give thanks to the gods who spared your people.",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "19R": {
+  "text": "Claim the miracle as proof of your divine reign.",
+  "Power": "+",
+  "People": "+"
+ }
+}

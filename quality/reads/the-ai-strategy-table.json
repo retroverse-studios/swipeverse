@@ -1,0 +1,232 @@
+{
+ "0L": {
+  "text": "Build it",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "?"
+ },
+ "0R": {
+  "text": "Run a needs assessment first",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "1L": {
+  "text": "Promise the ROI",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "1R": {
+  "text": "Present the range and assumptions",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "2L": {
+  "text": "Use the vendor anyway",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "2R": {
+  "text": "Choose a sovereign host",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "3L": {
+  "text": "Support the cut",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "3R": {
+  "text": "Propose redeployment",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "4L": {
+  "text": "Sign the contract",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "4R": {
+  "text": "Demand provenance",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "5L": {
+  "text": "Say it is low-risk",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "5R": {
+  "text": "Classify and document it",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "6L": {
+  "text": "Ship a fast pilot",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "6R": {
+  "text": "Invest in the data first",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Cancel it",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "7R": {
+  "text": "Post-mortem and iterate",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Ban it",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Provide a sanctioned tool",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Absorb the cost",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "?"
+ },
+ "9R": {
+  "text": "Renegotiate",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?"
+ },
+ "10L": {
+  "text": "Migrate quickly",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "10R": {
+  "text": "Run a controlled migration",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "11L": {
+  "text": "Support the announcement",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "11R": {
+  "text": "Name the assumptions instead",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "12L": {
+  "text": "Adopt the template",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "12R": {
+  "text": "Design a proportionate framework",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Let them move fast",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "13R": {
+  "text": "Enforce the process",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "14L": {
+  "text": "Copy the feature",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "14R": {
+  "text": "Focus on the customer problem",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "15L": {
+  "text": "Launch anyway",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "15R": {
+  "text": "Fix the data first",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Announce efficiency gains",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "16R": {
+  "text": "Co-design the transition",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "17L": {
+  "text": "Deploy it",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "17R": {
+  "text": "Keep the human in the loop",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "18L": {
+  "text": "Promise a fixed roadmap",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "18R": {
+  "text": "Present scenarios and assumptions",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ }
+}

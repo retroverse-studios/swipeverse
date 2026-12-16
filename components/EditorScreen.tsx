@@ -5,7 +5,8 @@ import { BackIcon, SaveIcon, DeleteIcon, UploadIcon, ExportIcon, AddIcon, Genera
 import { generateBranchingDeckFromPrompt } from '../services/aiService';
 import { validateAndRepairDeck } from '../services/aiProvider';
 import { sanitizeRealities } from '../services/storageValidation';
-import { analyzeDeck, DeckAnalysis } from '../services/deckSolver';
+import { testDeck, type DeckReport } from '../services/deckTester.ts';
+import DeckReportPanel from './DeckReportPanel';
 import { fetchStoreArtIndex, StoreArtIndex, STORE_ART_BASE } from '../services/apiService';
 import { VisualEditor } from './VisualEditor';
 
@@ -46,7 +47,8 @@ const EditorScreen: React.FC<EditorScreenProps> = ({
     const [sourceMaterial, setSourceMaterial] = useState('');
     const [deckSize, setDeckSize] = useState(20);
     const [autoTheme, setAutoTheme] = useState(true);
-    const [deckAnalysis, setDeckAnalysis] = useState<DeckAnalysis | null>(null);
+    const [deckAnalysis, setDeckAnalysis] = useState<DeckReport | null>(null);
+    const [isTesting, setIsTesting] = useState(false);
     const [storeArt, setStoreArt] = useState<StoreArtIndex | null>(null);
     const [storeArtSet, setStoreArtSet] = useState('');
 
@@ -163,7 +165,14 @@ const EditorScreen: React.FC<EditorScreenProps> = ({
             addToast("No custom deck to analyze — add cards or generate a story first.", 'error');
             return;
         }
-        setDeckAnalysis(analyzeDeck(formData.deck));
+        const deck = formData.deck;
+        setDeckAnalysis(null);
+        setIsTesting(true);
+        // Let the button repaint first: a long deck with few branches takes a few seconds.
+        setTimeout(() => {
+            setDeckAnalysis(testDeck(deck, { cap: 600_000 }));
+            setIsTesting(false);
+        }, 30);
     };
 
     const handleDeckChange = (newDeck: Deck) => {
@@ -733,8 +742,8 @@ const EditorScreen: React.FC<EditorScreenProps> = ({
                                 <button onClick={handleAddDeckToLibraryClick} disabled={isGeneratingDeck || !formData.deck?.cards?.length} className="py-1 px-3 rounded-md text-sm bg-white/10 hover:bg-white/20 disabled:opacity-50" title="Save a copy of this deck to My Library (in the store screen) so it can be reused across realities">
                                     📚 To Library
                                 </button>
-                                <button onClick={handleAnalyzeDeck} disabled={isGeneratingDeck} className="flex items-center gap-2 py-1 px-3 rounded-md text-sm bg-cyan-500/20 text-cyan-300 hover:bg-cyan-500/40 disabled:opacity-50" title="Check the deck is winnable and losable at every difficulty">
-                                    ⚖ Analyze
+                                <button onClick={handleAnalyzeDeck} disabled={isGeneratingDeck || isTesting} className="flex items-center gap-2 py-1 px-3 rounded-md text-sm bg-cyan-500/20 text-cyan-300 hover:bg-cyan-500/40 disabled:opacity-50" title="Check the deck is winnable, fair, and has interesting decisions">
+                                    {isTesting ? '⚖ Testing…' : '⚖ Analyze'}
                                 </button>
                                 <button onClick={() => handleBulkArt(false)} disabled={isGeneratingDeck} className="py-1 px-3 rounded-md text-sm bg-white/10 hover:bg-white/20 disabled:opacity-50" title="Apply one random art theme coherently across the whole deck">
                                     🎲 Random
@@ -773,38 +782,7 @@ const EditorScreen: React.FC<EditorScreenProps> = ({
                             </div>
                         </div>
 
-                        {deckAnalysis && (
-                            <div className="mb-4 bg-black/30 border border-cyan-500/30 rounded-lg p-4 text-sm">
-                                <div className="flex justify-between items-center mb-2">
-                                    <h4 className="font-bold text-cyan-300">⚖ Deck Analysis</h4>
-                                    <button onClick={() => setDeckAnalysis(null)} className="text-gray-500 hover:text-white text-xs">dismiss</button>
-                                </div>
-                                <table className="w-full text-left mb-3">
-                                    <thead>
-                                        <tr className="text-gray-500 text-xs uppercase tracking-wider">
-                                            <th className="pb-1">Difficulty</th><th>Winnable</th><th>Losable</th><th>Random-play survival</th><th>Example winning line</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        {deckAnalysis.perDifficulty.map(d => (
-                                            <tr key={d.difficulty} className="border-t border-gray-800">
-                                                <td className="py-1 capitalize">{d.difficulty}</td>
-                                                <td className={d.winnable === 'yes' ? 'text-green-400' : 'text-red-400 font-bold'}>{d.winnable}</td>
-                                                <td className={d.losable === 'yes' ? 'text-green-400' : 'text-yellow-400 font-bold'}>{d.losable}</td>
-                                                <td>{(d.survival * 100).toFixed(1)}%</td>
-                                                <td className="text-gray-400 max-w-[180px] truncate" title={d.winningLine?.map(s => s === 'leftChoice' ? '⇦' : '⇨').join('')}>
-                                                    {d.winningLine ? `${d.winningLine.map(s => s === 'leftChoice' ? '⇦' : '⇨').join('')} (${d.winningLine.length})` : '—'}
-                                                </td>
-                                            </tr>
-                                        ))}
-                                    </tbody>
-                                </table>
-                                <ul className="space-y-1 text-gray-300 list-disc pl-5">
-                                    {deckAnalysis.suggestions.map((s, i) => <li key={i}>{s}</li>)}
-                                </ul>
-                            </div>
-                        )}
-
+                        {deckAnalysis && <DeckReportPanel report={deckAnalysis} onDismiss={() => setDeckAnalysis(null)} />}
 
                         {editorView === 'form' && (
                             <div className='flex-grow flex flex-col'>

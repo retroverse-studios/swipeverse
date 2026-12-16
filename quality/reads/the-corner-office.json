@@ -1,0 +1,256 @@
+{
+ "0L": {
+  "text": "Pledge loyalty to Voss",
+  "Power": "+",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Stay independent",
+  "Power": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "1L": {
+  "text": "Shield the whistleblower",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Bury the documents",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "2L": {
+  "text": "Explore the merger",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "2R": {
+  "text": "Reject them coldly",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "3L": {
+  "text": "Guarantee the contracts",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "3R": {
+  "text": "Stall for time",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Spin a counter-story",
+  "Power": "+",
+  "Wealth": "?",
+  "Knowledge": "-"
+ },
+ "4R": {
+  "text": "Go silent, no comment",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Deploy the poison pill",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "5R": {
+  "text": "Track the buyers instead",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "6L": {
+  "text": "Bet company capital on the squeeze",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Verify quietly first",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Grant the parachute",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "7R": {
+  "text": "Fire him for cause",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Side with expansion",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "8R": {
+  "text": "Side with austerity",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Reassure the market boldly",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "9R": {
+  "text": "Let the numbers speak",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "?"
+ },
+ "10L": {
+  "text": "Grant the board seat",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Decline the outsider",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Go public to protect her",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Relocate her quietly",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "12L": {
+  "text": "Cooperate fully",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Lawyer up and stonewall",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13L": {
+  "text": "Rally your allies",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13R": {
+  "text": "Offer a power-sharing truce",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Fund the project",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Cut it loose",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "15L": {
+  "text": "Call their bluff",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "15R": {
+  "text": "Negotiate a merger of equals",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Deflect onto the raider",
+  "Power": "+",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "16R": {
+  "text": "Own it publicly",
+  "Power": "-",
+  "Wealth": "?",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Champion the workforce and independence",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "17R": {
+  "text": "Deliver shareholder value above all",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18L": {
+  "text": "Consolidate your reign",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Reform the company for the long haul",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "0L": {
+  "text": "Build it for the launch",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "0R": {
+  "text": "Explain the trade-off and defer",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Build a CMS",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "1R": {
+  "text": "Keep static HTML",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "2L": {
+  "text": "Fix the mobile booking now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Add it to the backlog",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "3L": {
+  "text": "Remove the unnecessary plugins",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "3R": {
+  "text": "Keep them for the feature set",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Use React",
+  "Power": "?",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "4R": {
+  "text": "Stay with the simple stack",
+  "Power": "?",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Fix accessibility now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "5R": {
+  "text": "Launch and fix later",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "6L": {
+  "text": "Patch and test it",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "6R": {
+  "text": "Disable the plugin",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Launch on the promised date",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7R": {
+  "text": "Delay for the audit",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "8L": {
+  "text": "Automate the menu update",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Keep updating it manually",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Fix the endpoint",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "9R": {
+  "text": "Swap in a third-party form",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Add the font",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "10R": {
+  "text": "Use a system font",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "11L": {
+  "text": "Optimise the images",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Upgrade the hosting",
+  "Power": "?",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Say yes",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "12R": {
+  "text": "Say no and protect the date",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Add privacy-friendly analytics",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Skip it for now",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "14L": {
+  "text": "Adjust the palette for access",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "14R": {
+  "text": "Keep the brand colours",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "15L": {
+  "text": "Cut scope",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Work overtime",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Stop and learn it",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "16R": {
+  "text": "Ship it",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Build a small FAQ bot",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "17R": {
+  "text": "Recommend a contact form",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18L": {
+  "text": "Launch with a documented register",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Delay the launch",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ }
+}

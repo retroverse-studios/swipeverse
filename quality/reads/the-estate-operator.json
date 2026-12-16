@@ -1,0 +1,256 @@
+{
+ "0L": {
+  "text": "Wake the on-call engineer",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Wait until the morning",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "1L": {
+  "text": "Renew now and disrupt the window",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Defer to next sprint",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "2L": {
+  "text": "Raise the memory limit",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Profile and fix the leak",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "3L": {
+  "text": "Grant root for now",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "3R": {
+  "text": "Refuse and provide a container",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Skip it and retry Monday",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "4R": {
+  "text": "Investigate and rerun now",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Buy the platform",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Build a basic check first",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "6L": {
+  "text": "Roll back the patch",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "6R": {
+  "text": "Fix forward and keep the patch",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Allow the shortcut",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "7R": {
+  "text": "Follow the runbook",
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Deploy now",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Defer to Monday",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Cut resources now",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "9R": {
+  "text": "Absorb the cost and investigate",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Fix it manually now",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "10R": {
+  "text": "Fix it in code and review the zone",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "11L": {
+  "text": "Delete old logs",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "11R": {
+  "text": "Add storage and keep the logs",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Hire a replacement",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Redistribute the work",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "13L": {
+  "text": "Say yes and absorb it",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Negotiate the scope",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Fix it now",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Add it to the backlog",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "15L": {
+  "text": "Give them a break",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "15R": {
+  "text": "Push through the week",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "16L": {
+  "text": "Sign the lock-in",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "16R": {
+  "text": "Stay flexible",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Rebuild and redeploy now",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "17R": {
+  "text": "Isolate the service and patch later",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "18L": {
+  "text": "Pilot the AI tool",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Fix the basics first",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "0L": {
+  "text": "Assert authority at once",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "0R": {
+  "text": "Tour the lines quietly first",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Reinforce the night watch",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Conserve strength, ignore the probes",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "2L": {
+  "text": "Send a patrol to recover it",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Write off the loss",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "3L": {
+  "text": "Enforce strict rationing",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "3R": {
+  "text": "Keep full rations for morale",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "4L": {
+  "text": "Confront and discipline him",
+  "Power": "+",
+  "People": "-"
+ },
+ "4R": {
+  "text": "Let it slide to keep the peace",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "5L": {
+  "text": "Trust it and plan around it",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "5R": {
+  "text": "Suspect a trap and verify it",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "6L": {
+  "text": "Rally the defenders yourself",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "6R": {
+  "text": "Fall back to the inner line",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Side with the grizzled veteran",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "7R": {
+  "text": "Side with the sharp young officer",
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Promise a measured attack",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "8R": {
+  "text": "Refuse and demand more time",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "9L": {
+  "text": "Pardon them publicly",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "9R": {
+  "text": "Execute them for discipline",
+  "Power": "+",
+  "People": "-"
+ },
+ "10L": {
+  "text": "Gamble on the assault",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "10R": {
+  "text": "Cancel and hold ground",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "11L": {
+  "text": "Push out before the snow",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Fortify for a winter siege",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "12L": {
+  "text": "Crush it with loyal troops",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "12R": {
+  "text": "Negotiate with the ringleaders",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Accept the reinforcements",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "13R": {
+  "text": "Decline and stay independent",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Give supplies to the wounded",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "14R": {
+  "text": "Reserve supplies for the fight",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "15L": {
+  "text": "Accept the truce",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "15R": {
+  "text": "Refuse and probe their lines",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Attempt the flank march",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Play it safe with a frontal feint",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "17L": {
+  "text": "Commit to a decisive assault",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "17R": {
+  "text": "Dig in and let them break on you",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "18L": {
+  "text": "Lead from the front",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "18R": {
+  "text": "Command from the rear",
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "19L": {
+  "text": "Accept the accolades from HQ",
+  "Power": "+",
+  "People": "-"
+ },
+ "19R": {
+  "text": "Return quietly to your troops",
+  "People": "+"
+ }
+}

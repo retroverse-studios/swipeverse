@@ -1,0 +1,253 @@
+{
+ "0L": {
+  "text": "Accept the gift, rename the hall",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "0R": {
+  "text": "Decline; heritage isn't for sale",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Defend the naming defiantly",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "1R": {
+  "text": "Add a review clause, hedge quietly",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "2L": {
+  "text": "Open a formal, transparent inquiry",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "2R": {
+  "text": "Bury it to protect the department",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "3L": {
+  "text": "Meet them, concede a seat",
+  "Power": "+",
+  "People": "+"
+ },
+ "3R": {
+  "text": "Order the quad cleared",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "4L": {
+  "text": "Fund preservation and scholarly study",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "4R": {
+  "text": "Auction it discreetly to collectors",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "5L": {
+  "text": "Grant raises you can't quite afford",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "5R": {
+  "text": "Offer titles and perks instead of cash",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "6L": {
+  "text": "Cut library and lab budgets",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "6R": {
+  "text": "Protect academics, defer maintenance",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Split it and demand collaboration",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "7R": {
+  "text": "Award it to Classics' rare-texts project",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Match the offer with a new institute",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "8R": {
+  "text": "Let her go, keep the money",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "9L": {
+  "text": "Issue a candid public apology",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "9R": {
+  "text": "Spin it and blame a rogue actor",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "10L": {
+  "text": "Rally allies and dominate the meeting",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "10R": {
+  "text": "Offer reforms and share power",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11L": {
+  "text": "Commission the full authentication",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Celebrate it now, question it never",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "12L": {
+  "text": "Wager a large slice of the endowment",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "12R": {
+  "text": "Keep the endowment conservative",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Raise stipends across the board",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13R": {
+  "text": "Freeze pay, promise future review",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "14L": {
+  "text": "Fund emergency repairs immediately",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "14R": {
+  "text": "Shutter it and cram students elsewhere",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "15L": {
+  "text": "Grovel and keep his money",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "15R": {
+  "text": "Return the gift with your dignity",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Invest in curriculum and libraries",
+  "Power": "+",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Stage a glossy showcase visit",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "17L": {
+  "text": "Take the money, accept the leash",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "17R": {
+  "text": "Refuse; guard academic freedom",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18L": {
+  "text": "Display it as the university's soul",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Sell it to secure the future",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "19L": {
+  "text": "Pledge scholarship above all else",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "19R": {
+  "text": "Pledge stability and growth",
+  "Power": "+",
+  "Wealth": "+"
+ }
+}

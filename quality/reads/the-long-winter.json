@@ -1,0 +1,219 @@
+{
+ "0L": {
+  "text": "Ration the stores harshly",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "0R": {
+  "text": "Keep the feasts to hold morale",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "1L": {
+  "text": "Seat the families far apart",
+  "Power": "-",
+  "People": "+"
+ },
+ "1R": {
+  "text": "Force them to share a bench",
+  "Power": "+",
+  "People": "-"
+ },
+ "2L": {
+  "text": "Heed her and prepare",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "2R": {
+  "text": "Dismiss the old woman's dread",
+  "Power": "-",
+  "Knowledge": "-"
+ },
+ "3L": {
+  "text": "Grant him shelter for his coin",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "3R": {
+  "text": "Cast him back into the cold",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Send men out to dig",
+  "Power": "+",
+  "People": "+"
+ },
+ "4R": {
+  "text": "Wait it out and burn stores",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "5L": {
+  "text": "Shelter them and claim their cargo",
+  "Power": "-",
+  "Wealth": "+"
+ },
+ "5R": {
+  "text": "Honor the guest-code, take nothing",
+  "Power": "+",
+  "Wealth": "-"
+ },
+ "6L": {
+  "text": "Step between the blades yourself",
+  "Power": "+",
+  "People": "+"
+ },
+ "6R": {
+  "text": "Let them settle it as men",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Hang the thrall as warning",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "7R": {
+  "text": "Pardon him and seek the true thief",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Lead the hunt across the ice",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "8R": {
+  "text": "Stay safe and eat the stores",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "9L": {
+  "text": "Bless the winter raid",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "9R": {
+  "text": "Forbid such dishonor",
+  "Power": "+",
+  "People": "-"
+ },
+ "10L": {
+  "text": "Quarantine the afflicted",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "10R": {
+  "text": "Let the völva tend them",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11L": {
+  "text": "Sacrifice livestock to Odin",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Refuse and save the beasts",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "12L": {
+  "text": "Tolerate the new faith",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "12R": {
+  "text": "Drive them back to the old gods",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Accept and pay the dowry",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "13R": {
+  "text": "Refuse the entanglement",
+  "Power": "-",
+  "Wealth": "+"
+ },
+ "14L": {
+  "text": "Smother it with precious stores",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "14R": {
+  "text": "Save the silver, risk the sleepers",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "15L": {
+  "text": "Set a weregild, blood-price in silver",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "15R": {
+  "text": "Exile the killer into the snow",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "16L": {
+  "text": "Trade furs for fresh grain",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "16R": {
+  "text": "Hoard your silver for lean days",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "17L": {
+  "text": "Crush the uprising with steel",
+  "Power": "+",
+  "People": "-"
+ },
+ "17R": {
+  "text": "Reconcile them over a feast",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "18L": {
+  "text": "Trust the runes and hold a great feast",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Trust your own arm, not the bones",
+  "Power": "+",
+  "Knowledge": "-"
+ },
+ "19L": {
+  "text": "Give thanks to the old gods",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "19R": {
+  "text": "Raise your horn to the surviving clan",
+  "Power": "+",
+  "People": "+"
+ }
+}

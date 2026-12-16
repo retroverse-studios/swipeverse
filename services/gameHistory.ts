@@ -5,7 +5,7 @@
  * All data stored in localStorage.
  */
 
-import { Stats, StatName } from "../types";
+import type { Stats, StatName } from "../types";
 
 // ─── Types ───────────────────────────────────────────────────────
 

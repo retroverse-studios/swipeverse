@@ -1,0 +1,251 @@
+{
+ "0L": {
+  "text": "Anchor high and justify it with your metrics",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Open with a fair number to build goodwill",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Take the smaller round, protect ownership",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Take the bigger check, accept more dilution",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "2L": {
+  "text": "Concede a board seat to close",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Hold firm on founder control",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "3L": {
+  "text": "Refuse exclusivity, keep the market open",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "3R": {
+  "text": "Grant narrow, time-boxed exclusivity",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Negotiate a liability cap",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "4R": {
+  "text": "Accept the broad indemnity to win now",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "5L": {
+  "text": "Hold the standard grant",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "5R": {
+  "text": "Offer an outsized grant to close her",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "6L": {
+  "text": "Genuinely cultivate a second offer",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "6R": {
+  "text": "Bluff a stronger alternative",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "7L": {
+  "text": "Explore politely, keep building",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "7R": {
+  "text": "Engage the acquisition seriously",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Hold the deadline you created",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Extend and buy time to learn more",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Accept a modest increase, secure supply",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "9R": {
+  "text": "Threaten to switch from a weak position",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "10L": {
+  "text": "Walk away on principle",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Take the good-looking deal anyway",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Probe their deadline and trade around it",
+  "Power": "-",
+  "People": "+"
+ },
+ "11R": {
+  "text": "Press leverage while they're pinned",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Trade the preference for valuation",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Accept participating preferred for cash",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13L": {
+  "text": "Structure a win-win trade",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13R": {
+  "text": "Press for the one-sided win",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "14L": {
+  "text": "Keep your reservation price hidden",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "14R": {
+  "text": "Reveal your walk-away to build trust",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "15L": {
+  "text": "Side with your co-founder",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "15R": {
+  "text": "Override and take the founder's call",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "16L": {
+  "text": "Concede minor points to close",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Hold on all points",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "17L": {
+  "text": "Refuse the re-trade",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17R": {
+  "text": "Accept the tweak to close fast",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "-"
+ },
+ "18L": {
+  "text": "Sign the deal as agreed",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Push for one last concession",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ }
+}

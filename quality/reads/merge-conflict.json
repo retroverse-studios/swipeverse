@@ -1,0 +1,282 @@
+{
+ "0L": {
+  "text": "Rally everyone to ship fast",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "0R": {
+  "text": "Spend a week auditing the codebase first",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Adopt the shiny new framework",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "1R": {
+  "text": "Stick with the boring proven stack",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "2L": {
+  "text": "Duct-tape a live hotfix on the spot",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Own the failure and reschedule the demo",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "3L": {
+  "text": "Take the tech debt, ship the demo",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "3R": {
+  "text": "Slip the date, keep it clean",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Optimize now for future scale",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "4R": {
+  "text": "Ship simple, optimize once you can measure",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "5L": {
+  "text": "Mandate code review on everything",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Waive reviews to hit the date",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "6L": {
+  "text": "Invest in the test suite now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Defer tests, plan to firefight later",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "7L": {
+  "text": "Full rewrite from scratch",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7R": {
+  "text": "Strangler pattern, migrate incrementally",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Side with the pragmatic quick fix",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Side with the careful abstraction",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Buy the SaaS auth provider",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "9R": {
+  "text": "Build auth in-house",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Pair the junior in to spread knowledge",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Keep the expert siloed and moving fast",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Ship an unreviewed hotfix now",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "11R": {
+  "text": "Roll back to the last good release",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Invest in monitoring and tracing now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Fly blind, bolt on logging later",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13L": {
+  "text": "Merge the giant branch and pray",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Split it into small, safe PRs",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Accept the extra feature",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "14R": {
+  "text": "Say no and protect the scope",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "15L": {
+  "text": "Delay launch to patch it properly",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Ship with a quick mitigation",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "16L": {
+  "text": "Run a blameless postmortem",
+  "Power": "-",
+  "Wealth": "?",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Assign blame publicly to satisfy the top",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "-",
+  "Knowledge": "?"
+ },
+ "17L": {
+  "text": "Phased canary rollout with flags",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17R": {
+  "text": "Big-bang cutover overnight",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "18L": {
+  "text": "Give them time off, redistribute load",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Push everyone through to launch",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "19L": {
+  "text": "Launch quietly and watch the dashboards",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "19R": {
+  "text": "Launch loud with a public announcement",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ }
+}

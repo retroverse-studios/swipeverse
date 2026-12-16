@@ -1,0 +1,234 @@
+{
+ "0L": {
+  "text": "Accept his devotion",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "0R": {
+  "text": "Demand a grander shrine",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "1L": {
+  "text": "Bow to your elders",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Refuse to kneel",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "2L": {
+  "text": "Beg them for the omen",
+  "Power": "-",
+  "Knowledge": "+"
+ },
+ "2R": {
+  "text": "Turn your back on them",
+  "Power": "+",
+  "Knowledge": "-"
+ },
+ "3L": {
+  "text": "Pour divinity into the chains",
+  "Power": "-",
+  "People": "+"
+ },
+ "3R": {
+  "text": "Ignore it, court worship instead",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "4L": {
+  "text": "Perform the miracle",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "4R": {
+  "text": "Demand tribute before any wonder",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "5L": {
+  "text": "Drink deep of the vision",
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Sip only a careful glimpse",
+  "Wealth": "?",
+  "Knowledge": "+"
+ },
+ "6L": {
+  "text": "Clasp hands as allies",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "6R": {
+  "text": "Spurn the upstart",
+  "Power": "+",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "7L": {
+  "text": "Shower them with blessings",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "7R": {
+  "text": "Collect the heaped tribute",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "8L": {
+  "text": "Open the heavens for them",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "?"
+ },
+ "8R": {
+  "text": "Withhold rain until they pay",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "9L": {
+  "text": "Bribe them with tribute",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "?"
+ },
+ "9R": {
+  "text": "Sway them with fiery oratory",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "?"
+ },
+ "10L": {
+  "text": "Burn your divinity to heal them",
+  "Power": "-",
+  "People": "+"
+ },
+ "10R": {
+  "text": "Study the dying for prophecy",
+  "Wealth": "?",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "11L": {
+  "text": "Accept their patronage",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "11R": {
+  "text": "Refuse their tainted gold",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "12L": {
+  "text": "Act on the warning now",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Hoard the secret for leverage",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Grant him certain victory",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "13R": {
+  "text": "Demand a blood sacrifice first",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Steal the relic",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "14R": {
+  "text": "Leave it untouched",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "15L": {
+  "text": "Rally the mortals to war",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "15R": {
+  "text": "Seek prophecy of its weakness",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Favor the stronger city",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "16R": {
+  "text": "Force a peace between them",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "17L": {
+  "text": "Meet it with naked divinity",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "17R": {
+  "text": "Ensnare it with prophecy's trick",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18L": {
+  "text": "Accept the offered throne",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "18R": {
+  "text": "Seize a greater seat by force",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "19L": {
+  "text": "Rule with an open hand",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "19R": {
+  "text": "Rule with an iron fist",
+  "Power": "+",
+  "People": "-"
+ }
+}

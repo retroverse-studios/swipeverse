@@ -1,0 +1,245 @@
+{
+ "0L": {
+  "text": "Declare an internal alert quietly",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Obey the board, say nothing yet",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "1L": {
+  "text": "Pay the gouging price",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "1R": {
+  "text": "Ration and refuse",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "2L": {
+  "text": "Hold an honest press briefing",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "2R": {
+  "text": "Issue a flat denial",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "3L": {
+  "text": "Accept the trial deal",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "3R": {
+  "text": "Refuse, protect patients",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "4L": {
+  "text": "Promise hazard pay you can't afford",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "4R": {
+  "text": "Invoke emergency mandatory shifts",
+  "Power": "+",
+  "People": "-"
+ },
+ "5L": {
+  "text": "Share everything openly",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Withhold to protect the hospital",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "6L": {
+  "text": "Roll it out hospital-wide",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Wait for more evidence",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Take the donation and the name",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "7R": {
+  "text": "Decline the vanity deal",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "8L": {
+  "text": "Fire the organizers",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "8R": {
+  "text": "Sit down and negotiate",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "9L": {
+  "text": "Settle quietly with a gag order",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "9R": {
+  "text": "Admit the risk publicly, pause the drug",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Fast-track your own catch-up study",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Focus purely on patient care",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Welcome the volunteer tent",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Refuse—liability too high",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "12L": {
+  "text": "Present your data and stand firm",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Offer to share power with a co-director",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "13L": {
+  "text": "Open the doors to cameras",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Decline, keep control of the message",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "14L": {
+  "text": "Open your books completely",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Cooperate but shield past mistakes",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "15L": {
+  "text": "Convert the closed east wing overnight",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "15R": {
+  "text": "Divert new arrivals to other hospitals",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "16L": {
+  "text": "Let them lead to speed publication",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Insist on shared, honest credit",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Credit the frontline staff publicly",
+  "Power": "-",
+  "Wealth": "?",
+  "People": "+"
+ },
+ "17R": {
+  "text": "Let the board take the spotlight",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "18L": {
+  "text": "Found the preparedness unit",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Bank the savings for stability",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ }
+}

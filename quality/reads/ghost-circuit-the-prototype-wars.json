@@ -1,0 +1,267 @@
+{
+ "0L": {
+  "text": "Crack the case open and study it alone",
+  "Power": "-",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Alert your corporate contact immediately",
+  "Power": "-",
+  "Wealth": "+"
+ },
+ "1L": {
+  "text": "Let her crack it wide open",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Refuse and keep it sealed",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "2L": {
+  "text": "Hand the implant over cleanly",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Stall and open negotiations",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "3L": {
+  "text": "Promise them a bootleg copy",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "3R": {
+  "text": "Turn them down flat",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "4L": {
+  "text": "Help evacuate the trapped families",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "4R": {
+  "text": "Hide and protect the implant",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Heed him and lay low",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "5R": {
+  "text": "Push forward regardless",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "6L": {
+  "text": "Side with the corporation",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "6R": {
+  "text": "Side with the gang",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Shoot your way out through the vents",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7R": {
+  "text": "Surrender the implant to save your skin",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "8L": {
+  "text": "Put it up for auction",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Withdraw before it's too public",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "9L": {
+  "text": "Leak everything to her",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "9R": {
+  "text": "Keep your mouth shut",
+  "Power": "+",
+  "People": "-"
+ },
+ "10L": {
+  "text": "Offer him an alliance",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Sabotage his operation",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Rush a risky mass-copy",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "11R": {
+  "text": "Make one careful controlled copy",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Pull strings to help him",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "12R": {
+  "text": "Refuse to get involved",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "13L": {
+  "text": "Trust a back-alley ripper's emergency surgery",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Crawl to a corp med-bay for help",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Broker a fragile peace deal",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Play the factions against one another",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "15L": {
+  "text": "Empower the citizen councils",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "15R": {
+  "text": "Empower the street gangs",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Sell the implant to the highest corp bidder",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "16R": {
+  "text": "Destroy the implant for good",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Go out fighting in a blaze of chrome",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "17R": {
+  "text": "Broker a final surrender",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "18L": {
+  "text": "Vanish into the sprawl with the tech",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Broadcast the truth to the whole grid",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "19L": {
+  "text": "As a survivor who kept the balance",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "19R": {
+  "text": "As a legend who changed the game",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ }
+}

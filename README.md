@@ -112,7 +112,8 @@ npm run build
 Each built-in reality bundles a generated starter deck (`decks/*.json`), so
 the game is playable offline with no AI provider. Regenerate with
 `ANTHROPIC_API_KEY=... npm run generate:decks` (optionally pass reality ids),
-or author replacements in the editor — see `decks/README.md`. The current
+or author replacements in the editor — see `decks/README.md`. Test any deck
+with `npm run test:decks`; [quality/README.md](quality/README.md) explains the results. The current
 decks are machine-generated and balance-checked but **not yet playtested**.
 
 ### Community store (live)

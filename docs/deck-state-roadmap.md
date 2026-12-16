@@ -6,7 +6,7 @@ _Drafted 2026-07-22, alongside shipping stat-conditional branches._
 
 **Provable winnability is the product.** The Analyze button and the store's
 generation gate rest on an exhaustive BFS over game states
-(`services/deckSolver.ts`, mirrored in `scripts/deck-solver.mjs`). Any
+(`services/deckTester.ts`, which the scripts run too). Any
 deck-schema feature must keep that search tractable, or it doesn't ship.
 Expressiveness is added only when a real deck hits the wall of the current
 model — not speculatively.

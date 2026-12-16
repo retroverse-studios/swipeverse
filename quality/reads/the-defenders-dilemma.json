@@ -1,0 +1,251 @@
+{
+ "0L": {
+  "text": "Leave it for now, plan a proper fix",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Ban shared logins immediately",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "1L": {
+  "text": "Do a quick basic check first",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "1R": {
+  "text": "Grant full access to keep Dave happy",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "2L": {
+  "text": "Disable the old accounts today",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Leave them, someone might need them",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "3L": {
+  "text": "Tolerate his Gmail for now",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "3R": {
+  "text": "Move him onto company email now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "4L": {
+  "text": "Quarantine it, don't plug it in",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "4R": {
+  "text": "Let him plug it in to help find the owner",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Buy the basic protection",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Decline and save the money",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "?"
+ },
+ "6L": {
+  "text": "Be honest and admit the gaps",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Talk it up to look organised",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Give an honest, short statement",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "7R": {
+  "text": "Say 'no comment' and stall",
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Explain honestly, including limits",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Reassure her it's totally safe",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Alert all staff straight away",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "9R": {
+  "text": "Handle it quietly, don't alarm folk",
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Reset the affected credentials now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "10R": {
+  "text": "Assume it's fine and just watch",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11L": {
+  "text": "Fund proper backups",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Skip it for now and hope",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "12L": {
+  "text": "Set a moderate, sensible rule",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Demand long passwords, changed monthly",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13L": {
+  "text": "Roll out MFA for everyone",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Postpone it, too much hassle now",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Set up a separate guest Wi-Fi",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Keep sharing the main Wi-Fi",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "15L": {
+  "text": "Ease off on a few controls",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Hold firm on every control",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "16L": {
+  "text": "Invest sensibly in essentials",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "?"
+ },
+ "16R": {
+  "text": "Cut spending to please Dave",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Remote wipe the stolen laptop",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "17R": {
+  "text": "Do nothing and hope it's fine",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18L": {
+  "text": "Tell the honest 'assume breach' story",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Promise the board you're bulletproof",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ }
+}

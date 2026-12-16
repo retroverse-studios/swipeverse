@@ -14,7 +14,8 @@ import Anthropic from "@anthropic-ai/sdk";
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { checkPlayable } from "./deck-solver.mjs";
+import { DECISION_RULES } from "../services/decisionRules.ts";
+import { testDeck } from "../services/deckTester.ts";
 
 const DECK_SIZE = 20;
 const MAX_EFFECT = 50;
@@ -50,7 +51,7 @@ const REALITIES = [
 
 // Mirrors buildBranchingDeckPrompt in services/aiProvider.ts (minus the JSON
 // schema block — structured outputs enforce the shape instead).
-function buildPrompt(reality) {
+function buildPrompt(reality, problems = []) {
     return `
 A story creator wants a deck of ${DECK_SIZE} cards for the game based on this high-level prompt: "${reality.storyPrompt}".
 Generate a full, unique, and challenging deck of ${DECK_SIZE} scenario cards that follows the creator's prompt.
@@ -58,7 +59,8 @@ Give the generated deck a cool, thematic name based on the prompt, and write a o
 Create a branching narrative using the 'nextCardIndex' property on choices to make the story interactive and replayable. Make sure jumps are valid (within the 0 to ${DECK_SIZE - 1} range). The final card in the array (index ${DECK_SIZE - 1}) should be the 'win' or final ending card.
 CRITICAL — the story must be completable: there must exist at least one sequence of choices that reaches the final card (index ${DECK_SIZE - 1}) and finishes the story. Trace a main path from card 0 to card ${DECK_SIZE - 1} first, then add loops and detours that branch off and rejoin it. Never create a set of loops the player can't escape toward the ending.
 The choices should have plausible but non-obvious consequences.
-Stat changes should generally be between -35 and +35. Balance matters: this is the first deck a new player experiences, so avoid choices where several stats swing hard in the same direction, and make sure a player who mixes left and right choices can plausibly survive to the final card.
+${DECISION_RULES}
+${problems.length ? `IMPORTANT: a deck tester rejected your last attempt. Avoid these faults: ${problems.join(" ")}\n` : ""}Stat changes should generally be between -35 and +35. Balance matters: this is the first deck a new player experiences, so avoid choices where several stats swing hard in the same direction, and make sure a player who mixes left and right choices can plausibly survive to the final card.
 Ensure the prompts are engaging, varied, and fit the ${reality.name} theme.
 The Power stat is named ${reality.statNames.Power}.
 The Wealth stat is named ${reality.statNames.Wealth}.
@@ -164,7 +166,7 @@ function balanceReport(deck) {
 
 const client = new Anthropic();
 
-async function generateDeck(reality, attempt = 1) {
+async function generateDeck(reality, attempt = 1, problems = []) {
     const MAX_ATTEMPTS = 3;
     console.log(`\nGenerating "${reality.name}" (${reality.id})${attempt > 1 ? ` — attempt ${attempt}` : ''}...`);
     const stream = client.messages.stream({
@@ -173,7 +175,7 @@ async function generateDeck(reality, attempt = 1) {
         thinking: { type: "adaptive" },
         system: reality.systemInstruction,
         output_config: { format: { type: "json_schema", schema: deckSchema } },
-        messages: [{ role: "user", content: buildPrompt(reality) }],
+        messages: [{ role: "user", content: buildPrompt(reality, problems) }],
     });
     const message = await stream.finalMessage();
     if (message.stop_reason === "refusal") throw new Error("Request was refused");
@@ -181,14 +183,14 @@ async function generateDeck(reality, attempt = 1) {
     const text = message.content.filter(b => b.type === "text").map(b => b.text).join("");
     const deck = validateAndRepairDeck(JSON.parse(text));
 
-    // Playability gate: the deck must be winnable AND losable at every
-    // difficulty (exact solver over the game's rules). Reject and retry.
-    const playable = checkPlayable(deck);
-    if (!playable.ok) {
-        console.log(`  ✗ rejected: ${playable.failures.join(", ")}`);
-        if (attempt >= MAX_ATTEMPTS) throw new Error(`"${reality.name}" failed the playability gate ${MAX_ATTEMPTS} times`);
-        return generateDeck(reality, attempt + 1);
+    // Deck tester: reject a deck with a clear fault and say what it was.
+    const report = testDeck(deck);
+    if (report.fails.length > 0) {
+        console.log(`  ✗ rejected: ${report.fails.join(" ")}`);
+        if (attempt >= MAX_ATTEMPTS) throw new Error(`"${reality.name}" failed the deck tester ${MAX_ATTEMPTS} times`);
+        return generateDeck(reality, attempt + 1, report.fails);
     }
+    for (const warning of report.warnings) console.log(`  - ${warning}`);
 
     const outPath = join(OUT_DIR, `${reality.id}.json`);
     writeFileSync(outPath, JSON.stringify(deck, null, 2) + "\n");

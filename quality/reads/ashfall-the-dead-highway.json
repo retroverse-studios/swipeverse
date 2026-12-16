@@ -1,0 +1,200 @@
+{
+ "0L": {
+  "text": "Ration fuel and crawl forward",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "0R": {
+  "text": "Burn hard toward a rumored fuel stop",
+  "Power": "+",
+  "Wealth": "-"
+ },
+ "1L": {
+  "text": "Pay the toll in scrap",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "1R": {
+  "text": "Ram the barricade at dawn",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "2L": {
+  "text": "Siphon a leaking wreck by the road",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Strip and abandon a stalled truck",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "3L": {
+  "text": "Enter the ghost city",
+  "Knowledge": "+"
+ },
+ "3R": {
+  "text": "Skirt the ruins entirely",
+  "Wealth": "-"
+ },
+ "4L": {
+  "text": "Strip the servers and solar arrays",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "4R": {
+  "text": "Take only what fits, move fast",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Flee the city, leave the loot",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "5R": {
+  "text": "Fight the drones for their cores",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "6L": {
+  "text": "Parley and share the road",
+  "Power": "-",
+  "People": "+"
+ },
+ "6R": {
+  "text": "Intimidate them off the road",
+  "Power": "+",
+  "People": "-"
+ },
+ "7L": {
+  "text": "Welcome them aboard",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "7R": {
+  "text": "Turn them away",
+  "Power": "+",
+  "People": "-"
+ },
+ "8L": {
+  "text": "Circle the wagons and wait it out",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "8R": {
+  "text": "Drive blind through the storm",
+  "Power": "+",
+  "Knowledge": "-"
+ },
+ "9L": {
+  "text": "Rush the pumps and pray",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "9R": {
+  "text": "Sweep it carefully first",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Sacrifice salvage for repairs",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Push the engines untended",
+  "Power": "+",
+  "People": "-"
+ },
+ "11L": {
+  "text": "Favor the workers who keep us moving",
+  "Power": "+",
+  "People": "-"
+ },
+ "11R": {
+  "text": "Ration equally to all",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "12L": {
+  "text": "Follow the signal",
+  "Power": "+",
+  "Knowledge": "-"
+ },
+ "12R": {
+  "text": "Trust the old paper map",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "13L": {
+  "text": "Trade scrap for fuel",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "13R": {
+  "text": "Trade old-world tech for supplies",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "14L": {
+  "text": "Fight through the choke point",
+  "Power": "+",
+  "People": "-"
+ },
+ "14R": {
+  "text": "Pay the ransom and pass",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "15L": {
+  "text": "Haul the solar rig with us",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Leave it, we can't spare the weight",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "16L": {
+  "text": "Negotiate safe passage",
+  "Power": "-",
+  "Wealth": "-"
+ },
+ "16R": {
+  "text": "Storm the bridge at speed",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "17L": {
+  "text": "Accept the alliance",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17R": {
+  "text": "Decline and go alone",
+  "Power": "-",
+  "People": "+"
+ },
+ "18L": {
+  "text": "Make the final push at full throttle",
+  "Power": "+",
+  "People": "-"
+ },
+ "18R": {
+  "text": "Coast down carefully to save the last drops",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "19L": {
+  "text": "Sound the horns and descend as one",
+  "People": "+"
+ }
+}

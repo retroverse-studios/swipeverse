@@ -1,0 +1,236 @@
+{
+ "0L": {
+  "text": "Take the night runs",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "0R": {
+  "text": "Keep to daylight routes",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Order the pilots up anyway",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "1R": {
+  "text": "Ground the fleet and refund the mail",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "2L": {
+  "text": "Chase the record",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Politely decline the stunt",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "3L": {
+  "text": "Match the offer to keep them",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "3R": {
+  "text": "Let them walk, hire greenhorns",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "4L": {
+  "text": "Heed him and reroute",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "4R": {
+  "text": "Take the fast valley route",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "5L": {
+  "text": "Underbid everyone aggressively",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "?"
+ },
+ "5R": {
+  "text": "Bid safe and sustainable",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "6L": {
+  "text": "Slip him an envelope",
+  "Power": "+",
+  "Wealth": "-"
+ },
+ "6R": {
+  "text": "Refuse and go through channels",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "?"
+ },
+ "7L": {
+  "text": "Thread the mountain shortcut",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "7R": {
+  "text": "Fly the long safe arc",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Grant the whole crew a raise",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "8R": {
+  "text": "Deny it, promise better times",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "9L": {
+  "text": "Set down in a pasture, save the crew",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "?"
+ },
+ "9R": {
+  "text": "Nurse the wounded bird home",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "?"
+ },
+ "10L": {
+  "text": "Back the cautious veteran",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Back the daring young flyer",
+  "Power": "+",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Pay a generous pension",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "11R": {
+  "text": "Offer only the bare minimum",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "12L": {
+  "text": "Fly the mystery charter",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "12R": {
+  "text": "Refuse; stick to the mail",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Buy emergency fuel at any price",
+  "Power": "+",
+  "Wealth": "-"
+ },
+ "13R": {
+  "text": "Ration what's left, cut routes",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "14L": {
+  "text": "Open every book and comply",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Quietly bribe the inspector",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "?"
+ },
+ "15L": {
+  "text": "Punch through the storm",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "15R": {
+  "text": "Wait it out on the ground",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "16L": {
+  "text": "Give the kid his shot",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "16R": {
+  "text": "Tell him to earn his hours first",
+  "Power": "+",
+  "People": "-"
+ },
+ "17L": {
+  "text": "Buy the forecasts",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "17R": {
+  "text": "Trust your own weathered instincts",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "18L": {
+  "text": "Sign the exclusive government deal",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "18R": {
+  "text": "Stay independent",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ }
+}

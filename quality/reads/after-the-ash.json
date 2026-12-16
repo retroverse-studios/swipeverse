@@ -1,0 +1,212 @@
+{
+ "0L": {
+  "text": "Send light scouts to learn the truth",
+  "Power": "-",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Reinforce the walls and wait",
+  "Power": "+",
+  "Wealth": "-"
+ },
+ "1L": {
+  "text": "Repel them with a hard sortie",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "1R": {
+  "text": "Hold the wall and shout for parley",
+  "Power": "-",
+  "People": "+"
+ },
+ "2L": {
+  "text": "Trade stores for their medicine",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "2R": {
+  "text": "Turn them away; distrust their eyes",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "3L": {
+  "text": "Impose strict water rationing",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "3R": {
+  "text": "Dig a deeper shaft with salvaged pumps",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Descend and explore the bunker",
+  "Power": "-",
+  "Knowledge": "+"
+ },
+ "4R": {
+  "text": "Weld it shut; some doors stay closed",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "5L": {
+  "text": "Pay the tribute in scrap",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "5R": {
+  "text": "Defy them from the wall",
+  "Power": "+",
+  "People": "-"
+ },
+ "6L": {
+  "text": "Let them leave with a share of stores",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "6R": {
+  "text": "Persuade them to stay and rebuild",
+  "Power": "+",
+  "People": "+"
+ },
+ "7L": {
+  "text": "Emergency rationing, no exceptions",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "7R": {
+  "text": "Raid the neighbor clan's spring",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "8L": {
+  "text": "Give it to the sick children first",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "8R": {
+  "text": "Reserve it for the fighters who guard all",
+  "Power": "+",
+  "People": "-"
+ },
+ "9L": {
+  "text": "Pry it open with jacks and muscle",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "9R": {
+  "text": "Take days to crack the code cleanly",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Follow the AI's optimizations",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Cut its power; trust no ghost",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Execute the spy as a warning",
+  "Power": "+",
+  "People": "-"
+ },
+ "11R": {
+  "text": "Turn him; buy his secrets with mercy",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Quarantine the whole district",
+  "Power": "+",
+  "People": "-"
+ },
+ "12R": {
+  "text": "Run the bunker's medical bay at full power",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Hoard the fuel for the militia",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "13R": {
+  "text": "Share it to warm every hearth",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "14L": {
+  "text": "Accept the alliance and its price",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "14R": {
+  "text": "Stay independent behind your wall",
+  "Power": "-",
+  "People": "+"
+ },
+ "15L": {
+  "text": "Heed her; ration the tech's use",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Push deeper; knowledge is survival",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "16L": {
+  "text": "Fire it on the massing raiders",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "16R": {
+  "text": "Keep it armed as silent deterrent",
+  "Power": "+",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Sally out to break their line",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "17R": {
+  "text": "Seal the gates and outlast them",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "18L": {
+  "text": "Inspire them with words and shared fire",
+  "Power": "+",
+  "People": "+"
+ },
+ "18R": {
+  "text": "Trust the old-world machines to win it",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "19L": {
+  "text": "Carve the fallen's names into the gate",
+  "People": "+"
+ },
+ "19R": {
+  "text": "Turn your eyes to the horizon and rebuild",
+  "Knowledge": "+"
+ }
+}

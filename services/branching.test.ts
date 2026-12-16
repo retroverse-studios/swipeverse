@@ -1,9 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { resolveNextIndex } from './branching';
 import { applyDifficultyModifier } from './gameHistory';
-import { analyzeDeck } from './deckSolver';
 import { buildLinkedReality } from './playLink';
-import type { Choice, Deck, Stats } from '../types';
+import type { Choice, Stats } from '../types';
 
 const stats: Stats = { Power: 50, Wealth: 70, People: 50, Knowledge: 50 };
 
@@ -41,34 +40,6 @@ describe('applyDifficultyModifier', () => {
     expect(applyDifficultyModifier(10, 'easy')).toBe(7);
     expect(applyDifficultyModifier(-10, 'hard')).toBe(-13);
     expect(applyDifficultyModifier(10, 'standard')).toBe(10);
-  });
-});
-
-describe('analyzeDeck', () => {
-  const gentle: Deck = {
-    name: 'Gentle',
-    cards: [
-      {
-        prompt: 'A',
-        leftChoice: { text: 'l', effects: { Power: 5 } },
-        rightChoice: { text: 'r', effects: { Power: -5 } },
-      },
-      {
-        prompt: 'B',
-        leftChoice: { text: 'l', effects: {} },
-        rightChoice: { text: 'r', effects: {} },
-      },
-    ],
-  };
-
-  it('finds a trivially winnable deck winnable', () => {
-    const analysis = analyzeDeck(gentle);
-    expect(analysis.perDifficulty.every((d) => d.winnable === 'yes')).toBe(true);
-  });
-
-  it('flags a deck that can never lose', () => {
-    const analysis = analyzeDeck(gentle);
-    expect(analysis.suggestions.some((s) => s.includes('Impossible to lose'))).toBe(true);
   });
 });
 

@@ -1,0 +1,250 @@
+{
+ "0L": {
+  "text": "Kneel and pledge the engines will fly.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "0R": {
+  "text": "Warn that the aetherium reserves are too thin.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "?"
+ },
+ "1L": {
+  "text": "Broker a measured supply contract.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "?"
+ },
+ "1R": {
+  "text": "Send guards to seize the vaults by royal decree.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "2L": {
+  "text": "Lead the repair crews yourself through the vents.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "?"
+ },
+ "2R": {
+  "text": "Seal the foundry and let the shift burn out.",
+  "Power": "-",
+  "Wealth": "?",
+  "People": "-"
+ },
+ "3L": {
+  "text": "Study it quietly by candlelight.",
+  "Power": "-",
+  "Wealth": "?",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "3R": {
+  "text": "Burn it and report the courier to the Crown.",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "4L": {
+  "text": "Give her a cell from your stores.",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "4R": {
+  "text": "Refuse; every cell is spoken for by the Crown.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "5L": {
+  "text": "Cool it with rationed cells and keep testing.",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Push the output higher to impress the Crown.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "6L": {
+  "text": "Prioritize her warships over palace parades.",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "6R": {
+  "text": "Serve the palace first; parades keep the Crown pleased.",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "-"
+ },
+ "7L": {
+  "text": "Share only the safe, incomplete schematics.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "7R": {
+  "text": "Hand them the full blueprint for a fortune in cells.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "8L": {
+  "text": "Buy the crates and hide the ledgers.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "8R": {
+  "text": "Turn them away to keep your hands clean.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "9L": {
+  "text": "Fund the pensions from the war budget.",
+  "Power": "-",
+  "Wealth": "?",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "9R": {
+  "text": "Promise medals instead of coin.",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "-"
+ },
+ "10L": {
+  "text": "Feed them a sabotaged version of the design.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "10R": {
+  "text": "Ignore the rumor and trust the truce.",
+  "Power": "?",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "11L": {
+  "text": "Ignite it at cautious half-throttle.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Open it full; let the Crown witness a miracle.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "?",
+  "Knowledge": "-"
+ },
+ "12L": {
+  "text": "Back the veteran who keeps quotas high.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "12R": {
+  "text": "Promote the reformer the workers adore.",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "13L": {
+  "text": "Name the courier and surrender a decoy sketch.",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Plead ignorance and shred every record.",
+  "Power": "-",
+  "Wealth": "?",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Take the blame publicly and vow repairs.",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "14R": {
+  "text": "Blame the Guild's inferior cells.",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "-"
+ },
+ "15L": {
+  "text": "Design a fail-safe governor in secret.",
+  "Power": "-",
+  "Wealth": "?",
+  "People": "?",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Dismiss the warning; the Crown loves it too much.",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "16L": {
+  "text": "Return a share and keep the peace.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "16R": {
+  "text": "Break the strike with royal marines.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "17L": {
+  "text": "Deliver a stable, limited version.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17R": {
+  "text": "Gamble on decoding the last forbidden page.",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18L": {
+  "text": "Complete the perpetual engine, consequences be damned.",
+  "Power": "+",
+  "Wealth": "?",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Burn the final page and settle for what works.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ }
+}

@@ -1,5 +1,6 @@
 import { Reality, Stats, StatName, StatBranch, Deck, CARD_ARCHETYPES, CardArchetype } from "../types";
 import { DECK_SIZE } from "../constants";
+import { DECISION_RULES } from "./decisionRules.ts";
 
 const ARCHETYPE_GUIDE = `Tag each card with an "archetype" that best matches it: petitioner (someone asks you for something), crisis (something bad happens to you), opportunity (a windfall or offer), faction (a power bloc acts), advisor (information or a warning), chain (part of a multi-card storyline), judgement (two parties in dispute and you pick a side), gamble (uncertain outcome), terminal (endings, death, collapse). Most decks are roughly half petitioner cards.`;
 
@@ -24,6 +25,7 @@ export function buildInitialDeckPrompt(reality: Reality, currentStats: Stats, de
 The player is starting a new game with this situation: ${statsSummary}.
 Generate a full, unique, and challenging deck of ${deckSize} scenario cards for the game.
 The choices should have plausible but non-obvious consequences.
+${DECISION_RULES}
 Stat changes should generally be between -35 and +35.
 Ensure the prompts are engaging, varied, and fit the ${reality.name} theme. Do not repeat scenarios within the deck.
 Give the deck a cool, thematic name and a one-sentence synopsis.
@@ -85,6 +87,7 @@ Also write an "intro": a short prologue of 2-3 sentences shown before the first 
 Create a branching narrative using the 'nextCardIndex' property on choices to make the story interactive and replayable. Make sure jumps are valid (within the 0 to ${deckSize - 1} range). The final card in the array (index ${deckSize - 1}) should be the 'win' or final ending card.
 For richer stories you may also add stat-conditional 'branches' to a choice: each branch names a stat and a threshold (gte and/or lte, values 0-100) plus a nextCardIndex; after the choice's effects apply, the first matching branch decides the next card, falling back to nextCardIndex (or the next sequential card) when none match. Use this sparingly for dramatic forks and to gate exits from loops behind an earned stat.
 The choices should have plausible but non-obvious consequences.
+${DECISION_RULES}
 Stat changes should generally be between -35 and +35.
 Ensure the prompts are engaging, varied, and fit the ${reality.name} theme.
 The Power stat is named ${reality.statNames.Power}.

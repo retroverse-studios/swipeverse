@@ -1,0 +1,266 @@
+{
+ "0L": {
+  "text": "Take it down and forensically image the disk now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Keep it live and capture volatile data first",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Complete every custody form contemporaneously",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Move the drives now, reconstruct paperwork after",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "2L": {
+  "text": "Use the admin's logs; the intelligence is too valuable",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "2R": {
+  "text": "Document them as tainted and re-collect from source",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "3L": {
+  "text": "Follow the order of volatility precisely",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "3R": {
+  "text": "Prioritize the disk image and accept volatile loss",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "4L": {
+  "text": "Bring in law enforcement immediately",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "4R": {
+  "text": "Hold off until your internal picture is firmer",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "5L": {
+  "text": "Name the crew publicly to reassure customers",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "5R": {
+  "text": "Decline attribution until evidence supports it",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "6L": {
+  "text": "Pay for certified long-term cold storage",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Use standard backups and move on",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "7L": {
+  "text": "Give a candid, caveated forensic briefing",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7R": {
+  "text": "Deliver a confident, reassuring summary",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "8L": {
+  "text": "Build the fully documented evidentiary package",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "8R": {
+  "text": "Submit a streamlined claim to speed payout",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "9L": {
+  "text": "Run the investigation under full legal privilege",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "9R": {
+  "text": "Keep findings open to speed internal response",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Perform a live memory capture and document it",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Power down cleanly to avoid altering the machine",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Use hardware write-blockers on every drive",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Use validated software imaging to keep pace",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "12L": {
+  "text": "Hash and verify every image before analysis",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Trust the imaging tool's own verification",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "13L": {
+  "text": "Keep it in-house to control cost and narrative",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Retain the external forensic firm as expert",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Conduct a formal, documented interview now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Monitor quietly and gather more evidence",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "15L": {
+  "text": "Build the exhaustive correlated timeline",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Deliver a focused timeline of critical events",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "16L": {
+  "text": "Run deep exfiltration analysis to scope it",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Assume worst case and notify broadly now",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "17L": {
+  "text": "Notify the regulator early with what you know",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "17R": {
+  "text": "Wait until forensic scope is confirmed",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18L": {
+  "text": "Deliver the prosecution-ready evidence package",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Recommend settling and dropping prosecution",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ }
+}

@@ -15,14 +15,15 @@
  *
  * Mirrors the app's Story Director prompt (services/aiProvider.ts) and
  * validation (validateAndRepairDeck); every deck must pass the exact
- * winnable-AND-losable solver gate (deck-solver.mjs) before it is staged.
+ * deck tester (services/deckTester.ts) before it is staged.
  */
 
 import Anthropic from "@anthropic-ai/sdk";
 import { writeFileSync, readFileSync, mkdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { checkPlayable } from "./deck-solver.mjs";
+import { DECISION_RULES } from "../services/decisionRules.ts";
+import { testDeck } from "../services/deckTester.ts";
 
 const DECK_SIZE = 20;
 const MAX_EFFECT = 50;
@@ -272,11 +273,11 @@ const SAGA_SPECS = [
 
 // ——— Prompt / schema / validation (mirrors generate-decks.mjs) ———
 
-function buildPrompt(spec, { storyPrompt, seriesContext } = {}, attempt = 1) {
+function buildPrompt(spec, { storyPrompt, seriesContext } = {}, problems = []) {
     const prompt = storyPrompt ?? spec.storyPrompt;
     const size = spec.deckSize ?? DECK_SIZE; // per-spec override; validator/solver work at any size
-    const balanceHint = attempt > 1 ? `
-IMPORTANT — a previous attempt at this deck was rejected by an exact solver as UNWINNABLE: on every possible path some stat hit 0 or 100 before the final card. Fix this by keeping effects small (mostly -15 to +15, rarely beyond ±25) and by making sure that for EACH stat, gains and losses alternate along the main path so its running total stays between -20 and +20 from card 0 to the final card.` : "";
+    const balanceHint = problems.length ? `
+IMPORTANT: a deck tester rejected your last attempt. Avoid these faults: ${problems.join(" ")}` : "";
     const eduBlock = spec.educational ? `
 This is an EDUCATIONAL deck teaching ${spec.educational}. Every card must be a realistic judgment dilemma drawn from the domain — never a recall quiz, never trivia. Both options must be genuinely defensible so the stat effects teach the trade-off. Use correct domain terminology naturally inside the scenario text.` : "";
     return `
@@ -288,6 +289,7 @@ Create a branching narrative using the 'nextCardIndex' property on choices to ma
 CRITICAL — the story must be completable: there must exist at least one sequence of choices that reaches the final card (index ${size - 1}) and finishes the story. Trace a main path from card 0 to card ${size - 1} first, then add loops and detours that branch off and rejoin it. Never create a set of loops the player can't escape toward the ending.
 CRITICAL — the story must be survivable: all four stats start at 50 and the player loses if any reaches 0 or 100. Along the main path, for EACH stat, keep the running total of chosen effects roughly between -20 and +20 so a sensible player can finish alive. Mix positive and negative effects per stat; never let one stat only rise or only fall along the main path.${balanceHint}
 The choices should have plausible but non-obvious consequences.
+${DECISION_RULES}
 Stat changes should generally be between -35 and +35. Balance matters: avoid choices where several stats swing hard in the same direction, and make sure a player who mixes left and right choices can plausibly survive to the final card.
 Ensure the prompts are engaging, varied, and fit the theme.
 The Power stat is named ${spec.statNames.Power}.
@@ -383,7 +385,7 @@ function applyArt(deck, artSet) {
 
 const client = new Anthropic();
 
-async function generateDeck(label, spec, promptOpts, attempt = 1) {
+async function generateDeck(label, spec, promptOpts, attempt = 1, problems = []) {
     const MAX_ATTEMPTS = 4;
     console.log(`[${label}] generating${attempt > 1 ? ` — attempt ${attempt}` : ""}...`);
     const systemInstruction = spec.systemInstruction ??
@@ -394,7 +396,7 @@ async function generateDeck(label, spec, promptOpts, attempt = 1) {
         thinking: { type: "adaptive" },
         system: systemInstruction,
         output_config: { format: { type: "json_schema", schema: deckSchema } },
-        messages: [{ role: "user", content: buildPrompt(spec, promptOpts, attempt) }],
+        messages: [{ role: "user", content: buildPrompt(spec, promptOpts, problems) }],
     });
     const message = await stream.finalMessage();
     if (message.stop_reason === "refusal") throw new Error("Request was refused");
@@ -402,12 +404,13 @@ async function generateDeck(label, spec, promptOpts, attempt = 1) {
     const text = message.content.filter(b => b.type === "text").map(b => b.text).join("");
     const deck = validateAndRepairDeck(JSON.parse(text));
 
-    const playable = checkPlayable(deck);
-    if (!playable.ok) {
-        console.log(`[${label}] ✗ rejected: ${playable.failures.join(", ")}`);
-        if (attempt >= MAX_ATTEMPTS) throw new Error(`[${label}] failed the playability gate ${MAX_ATTEMPTS} times`);
-        return generateDeck(label, spec, promptOpts, attempt + 1);
+    const report = testDeck(deck);
+    if (report.fails.length > 0) {
+        console.log(`[${label}] ✗ rejected: ${report.fails.join(" ")}`);
+        if (attempt >= MAX_ATTEMPTS) throw new Error(`[${label}] failed the deck tester ${MAX_ATTEMPTS} times`);
+        return generateDeck(label, spec, promptOpts, attempt + 1, report.fails);
     }
+    for (const warning of report.warnings) console.log(`[${label}] - ${warning}`);
     applyArt(deck, spec.artSet);
     console.log(`[${label}] ✓ "${deck.name}" — ${deck.cards.length} cards`);
     return deck;

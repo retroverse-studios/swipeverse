@@ -1,0 +1,30 @@
+# Decks fixed since the baseline
+
+Figures are at Standard difficulty unless they say otherwise. [README.md](README.md) explains them.
+
+## 2026-12-16: The Perimeter
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 11% / 1.7% / 0.4% | 48% | 62% | 2/20 | 14/19 | R |
+| After | 66% / 31% / 12% | 98% | 95% | 12/20 | 10/19 | RL |
+
+- Budget only drained and threat intel only climbed, so most games ended the same two ways. Costs are smaller and savings bigger.
+- Cutting the intruder off now costs threat intel, as the words say. So does settling for partial MFA, and handing monitoring to an outside firm. Refusing to pay the ransom costs budget.
+- New forks: the pentest leads to the access review and the EDR to the stolen passwords; cutting the intruder off skips the threat feed; full transparency brings up the backups; paying the ransom skips the rebuild.
+- Card 6 no longer says "Your EDR lights up", because a player who chose the pentest has no EDR.
+- The answers on cards 2 and 6 swapped sides.
+
+## 2026-12-16: The Estate Operator
+
+| | Random (easy / standard / hard) | Careful | Reader | Depends | Same next | One way |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before | 100% / 93% / 67% | 100% | 100% | 8/20 | 19/19 | all four |
+| After | 83% / 45% / 17% | 100% | 100% | 15/20 | 14/19 | none |
+
+- Effects were too small to threaten anyone. They are nearly twice the size.
+- Deploying late on a Friday now costs team trust and pleases the client's purse. Saying yes to a client when the team is full costs trust too. Renewing the certificate costs uptime, as the card says.
+- New forks: granting root leads to the failed backup; the Friday deploy leads to the broken DNS record; cutting cloud resources leads to the full disk; hiring a replacement skips the overloaded-team card.
+- Two cards now depend on the bars. The burned-out engineer turns up if trust is at 40 or lower, or if you said yes to the client. The critical CVE passes you by if security is at 60 or higher.
+- Games are shorter, about 13 cards at random instead of 20, because choices skip cards.
+- `play/estate-operator.json` in the store has the same cards.

@@ -1,0 +1,229 @@
+{
+ "0L": {
+  "text": "'Gold before all, lads!'",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "0R": {
+  "text": "'Every course put to a vote.'",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "1L": {
+  "text": "Come about and give them a broadside",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "1R": {
+  "text": "Slip into the fogbank and vanish",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "2L": {
+  "text": "Hear the terms in your cabin",
+  "Power": "-",
+  "Wealth": "+"
+ },
+ "2R": {
+  "text": "Run the black flag up and send him home",
+  "Power": "+",
+  "People": "+"
+ },
+ "3L": {
+  "text": "Take the purse and the strings",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "3R": {
+  "text": "Haggle for a pardon without the informing",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Call the crew and swear you'd never sell them",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "4R": {
+  "text": "Flog the loudest doubter into silence",
+  "Power": "+",
+  "People": "-"
+ },
+ "5L": {
+  "text": "Sign the fleet articles with her",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Keep your ship your own",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "6L": {
+  "text": "Hand over the gunner",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "6R": {
+  "text": "Refuse and stare her down",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "7L": {
+  "text": "Storm the escort head-on",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "7R": {
+  "text": "Pick off the stragglers by night",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Take her hold and let her burn",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Spare him for his charts and knowledge",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Comb the port taverns for the missing corner",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "9R": {
+  "text": "Sail on the bearings you can guess",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "10L": {
+  "text": "Pay his price in silver",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Put a pistol to his good eye",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11L": {
+  "text": "Anchor in the lee and wait it out",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Ride the storm's skirts and press on",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "12L": {
+  "text": "Run the guns at full sail",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "12R": {
+  "text": "Grease a harbor official to look away",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "13L": {
+  "text": "Trust the veterans' deepwater course",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13R": {
+  "text": "Let the young bloods run the reef",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "14L": {
+  "text": "Read the currents and thread the eye",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Crowd on sail and bull straight through",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "15L": {
+  "text": "Send divers deep and fast for the lot",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "15R": {
+  "text": "Rig careful salvage over days",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Clear for action and fight them off",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "16R": {
+  "text": "Parley and buy them off with a cut",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "17L": {
+  "text": "Split the shares generously",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "17R": {
+  "text": "Take the captain's double cut",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "18L": {
+  "text": "Take the pardon and swallow the anchor",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "18R": {
+  "text": "Refuse it and sail into the horizon",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "0L": {
+  "text": "Buy a round for the whole house",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Pin the badge on and get to work",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "1L": {
+  "text": "Pay for her gossip",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Keep your distance from saloon talk",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "2L": {
+  "text": "Track them with a lean, fast posse",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "2R": {
+  "text": "Hunker down and protect the town",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "3L": {
+  "text": "Accept his riders as deputies",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "3R": {
+  "text": "Refuse — the law answers to the town",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Prepare the town and check the paperwork",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "4R": {
+  "text": "Let the company sort its own business",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "5L": {
+  "text": "Scout the canyon quietly first",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Fortify the town and wait",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "6L": {
+  "text": "Rule for the homesteader",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Rule for the baron's men",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "7L": {
+  "text": "Organize a proper bounty hunt",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "7R": {
+  "text": "Sell what you know to freelance hunters",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "8L": {
+  "text": "Push all your chips in",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Play cautious and read his tells",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Agree to meet Rourke alone",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "9R": {
+  "text": "Refuse and prepare an ambush",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Take the deal and look the other way",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "10R": {
+  "text": "Spring the fight here and now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "11L": {
+  "text": "Lead the bucket brigade yourself",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Save the jail and the county records",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "12L": {
+  "text": "Fund the church and Sunday order",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "12R": {
+  "text": "Keep the law strictly secular",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Side with the railroad's progress",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Stand with the townsfolk",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Register every claim fairly",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Seize the strike for the county coffers",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "15L": {
+  "text": "Stand your ground against the baron",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Bend the knee for now",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "16L": {
+  "text": "Arm the townsfolk as a militia",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Hire hard-eyed mercenaries",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "17L": {
+  "text": "Rig a clever trap on Main Street",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17R": {
+  "text": "Call for a fair, public duel",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18L": {
+  "text": "Walk out and face them yourself",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Let your deputy take the shot",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "19L": {
+  "text": "Hang up the badge and ride into the sunset",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "19R": {
+  "text": "Stay on as the sheriff the town earned",
+  "Power": "+",
+  "People": "+"
+ }
+}

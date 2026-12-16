@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Reality } from '../types';
 import { Difficulty } from '../services/gameHistory';
-import { deckSurvival } from '../services/deckSolver';
+import { sampledCoin } from '../services/deckTester.ts';
 import { fetchStoreDecks } from '../services/apiService';
 import { AddIcon, EditIcon, StoreIcon } from './icons';
 import { cardBackFor, pickCardArt, resolveAssetUrl } from '../constants';
@@ -321,7 +321,11 @@ const MainMenu: React.FC<MainMenuProps> = (props) => {
     setSurvival(null);
     const deck = selectedForPlay?.deck;
     if (!deck || !deck.cards || deck.cards.length === 0) return;
-    const timer = setTimeout(() => setSurvival(deckSurvival(deck)), 30);
+    const timer = setTimeout(() => setSurvival({
+      easy: sampledCoin(deck, 'easy'),
+      standard: sampledCoin(deck, 'standard'),
+      hard: sampledCoin(deck, 'hard'),
+    }), 30);
     return () => clearTimeout(timer);
   }, [selectedForPlay]);
 

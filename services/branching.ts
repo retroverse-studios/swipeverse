@@ -1,7 +1,7 @@
 /**
  * Next-card resolution — the single source of truth for deck navigation,
  * shared by the game engine (GameScreen) and the solver (deckSolver) so the
- * two can never disagree. scripts/deck-solver.mjs mirrors this in plain JS.
+ * two can never disagree. The scripts run these same TypeScript files.
  *
  * Order of precedence after a swipe's effects are applied:
  *   1. first matching stat branch (checked in author order)
@@ -9,7 +9,7 @@
  *   3. sequential (current card + 1)
  */
 
-import { Choice, StatBranch, Stats } from '../types';
+import type { Choice, StatBranch, Stats } from '../types';
 
 export function branchMatches(branch: StatBranch, stats: Stats): boolean {
   const value = stats[branch.stat];

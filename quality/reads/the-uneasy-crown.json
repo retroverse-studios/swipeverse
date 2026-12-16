@@ -1,0 +1,217 @@
+{
+ "0L": {
+  "text": "Muster the levies and march north",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "0R": {
+  "text": "Summon him to court to negotiate",
+  "Power": "-",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Press on and hang the deserters",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "1R": {
+  "text": "Withdraw and pardon the men",
+  "Power": "-",
+  "People": "+"
+ },
+ "2L": {
+  "text": "Grant the exemption for peace",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "2R": {
+  "text": "Refuse gold, offer him an empty title",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "3L": {
+  "text": "Open the royal granaries to the people",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "3R": {
+  "text": "Ration tightly and hoard the reserve",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "4L": {
+  "text": "Lower the season's taxes",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "4R": {
+  "text": "Promise aid come spring and send them home",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Send the city guard to restore order",
+  "Power": "+",
+  "People": "-"
+ },
+ "5R": {
+  "text": "Distribute grain in the squares at once",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "6L": {
+  "text": "Order a full investigation",
+  "Power": "+",
+  "Knowledge": "-"
+ },
+ "6R": {
+  "text": "Trust the Chancellor, dismiss her claim",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Crush the uprising without mercy",
+  "Power": "+",
+  "People": "-"
+ },
+ "7R": {
+  "text": "Meet the rebel leaders to bargain",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Arrest him publicly and seize his estate",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Blackmail him into silent obedience",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Send riders to run him down",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "9R": {
+  "text": "Bury the scandal to save face",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Proclaim amnesty for those who return home",
+  "Power": "-",
+  "People": "+"
+ },
+ "10R": {
+  "text": "Garrison the region with iron discipline",
+  "Power": "+",
+  "Wealth": "-"
+ },
+ "11L": {
+  "text": "Pledge troops and treasure to the cause",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Refuse; your realm cannot spare a coin",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "12L": {
+  "text": "Fund a great cathedral to appease the Church",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Remind the Church that the crown rules here",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13L": {
+  "text": "Recall the levies to tend the harvest",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "13R": {
+  "text": "Let them press on to greater triumph",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "14L": {
+  "text": "Rule for the baron who kept his oath",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Split the river and satisfy neither",
+  "Power": "-",
+  "Knowledge": "-"
+ },
+ "15L": {
+  "text": "Honor him richly and pension him off",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Arrange a quiet, permanent retirement",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "16L": {
+  "text": "Back the spymaster's shadowed counsel",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "16R": {
+  "text": "Back the Chancellor's steady hand",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Accept the marriage alliance",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17R": {
+  "text": "Decline; your throne needs no foreign prop",
+  "Power": "-",
+  "People": "+"
+ },
+ "18L": {
+  "text": "Meet them upon the field of battle",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "18R": {
+  "text": "Offer them honor and a seat at your court",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ }
+}

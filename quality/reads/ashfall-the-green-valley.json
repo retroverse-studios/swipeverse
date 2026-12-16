@@ -1,0 +1,214 @@
+{
+ "0L": {
+  "text": "Send one unarmed emissary forward.",
+  "Power": "-",
+  "People": "+"
+ },
+ "0R": {
+  "text": "Roll in with gun-trucks to show strength.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "1L": {
+  "text": "Offer trade: fuel and tools for passage.",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Demand the right of settlement.",
+  "Power": "+",
+  "People": "-"
+ },
+ "2L": {
+  "text": "Stand down and apologize.",
+  "Power": "-",
+  "People": "+"
+ },
+ "2R": {
+  "text": "Hold the line and dig in.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "3L": {
+  "text": "Surrender half your heavy weapons as a bond.",
+  "Power": "-",
+  "People": "+"
+ },
+ "3R": {
+  "text": "Offer to share pre-war medical knowledge.",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "4L": {
+  "text": "Pull back and sue for peace.",
+  "Power": "-",
+  "People": "+"
+ },
+ "4R": {
+  "text": "Press the attack into the fields.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "5L": {
+  "text": "Embrace integration; mingle the camps.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "5R": {
+  "text": "Keep the convoy separate and self-reliant.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "6L": {
+  "text": "Study it patiently with their healers.",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Seize the facility for the convoy alone.",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Rule through fear and garrisons.",
+  "Power": "+",
+  "People": "-"
+ },
+ "7R": {
+  "text": "Rule lightly, keep local leaders in place.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "8L": {
+  "text": "Prepare joint defenses with the valley.",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "8R": {
+  "text": "Send scouts to gauge the threat first.",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Agree to share the water fairly.",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "9R": {
+  "text": "Post guards on the well you dug yourselves.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "10L": {
+  "text": "Crack down hard on all dissent.",
+  "Power": "+",
+  "People": "-"
+ },
+ "10R": {
+  "text": "Offer concessions and shared council seats.",
+  "Power": "-",
+  "People": "+"
+ },
+ "11L": {
+  "text": "Ride out to parley with their chief.",
+  "Power": "-",
+  "People": "+"
+ },
+ "11R": {
+  "text": "Fortify the valley mouth and fight.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Plan an ambush at the fuel-dry pass.",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Warn the valley and rally every hand.",
+  "Power": "+",
+  "People": "+"
+ },
+ "13L": {
+  "text": "Suppress the uprising with everything.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "13R": {
+  "text": "Abandon the valley and flee north.",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "14L": {
+  "text": "Pay tribute in fuel and be rid of them.",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "14R": {
+  "text": "Refuse and dare them to break on your walls.",
+  "Power": "+",
+  "People": "-"
+ },
+ "15L": {
+  "text": "Meet them head-on in a grinding defense.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "15R": {
+  "text": "Spring a tech-rigged trap to shatter them.",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Hold a joint rite to honor the fallen.",
+  "Power": "-",
+  "People": "+"
+ },
+ "16R": {
+  "text": "Consolidate your grip while emotions run high.",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "17L": {
+  "text": "Beach the trucks for good; become farmers.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "17R": {
+  "text": "Keep the convoy armed as the valley's shield.",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "18L": {
+  "text": "Found an elected council of valley and convoy.",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "18R": {
+  "text": "Take the crown yourself as the valley's warlord.",
+  "Power": "+",
+  "People": "-"
+ }
+}

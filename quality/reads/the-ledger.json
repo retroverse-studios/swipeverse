@@ -1,0 +1,246 @@
+{
+ "0L": {
+  "text": "Raise a friends-and-family pre-seed",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Bootstrap on your own savings",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "1L": {
+  "text": "Penetration pricing to grab share",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Value-based premium pricing",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "2L": {
+  "text": "Pour cash into paid acquisition",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Polish the product before scaling spend",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "3L": {
+  "text": "Sign for the full round and board seats",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "3R": {
+  "text": "Negotiate a smaller round, keep control",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Agree to an equal split",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "4R": {
+  "text": "Insist on a weighted split with vesting",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Hire the experienced senior",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Hire two eager juniors",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "6L": {
+  "text": "Sign the lucrative exclusive deal",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "6R": {
+  "text": "Decline, keep your pipeline diverse",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Pivot to what the data shows",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7R": {
+  "text": "Persevere and double down",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "8L": {
+  "text": "Factor receivables to free up cash",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "8R": {
+  "text": "Hold firm and wait for payment",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Launch a generous freemium tier",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "9R": {
+  "text": "Require a paid trial from day one",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "10L": {
+  "text": "Cut costs, including a small layoff",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Keep spending to chase growth",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "11L": {
+  "text": "Take the convertible note",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Stay lean and skip the money",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Counter to keep them",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "12R": {
+  "text": "Let them leave, redistribute the load",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Build the custom feature",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Hold the line on your roadmap",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Go for the big, risky launch",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Run a slow, controlled beta",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "15L": {
+  "text": "Accept the early exit",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "15R": {
+  "text": "Reject it and keep building",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Scale the sales org aggressively",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "16R": {
+  "text": "Nail product-market fit first",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Accept the down round",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "17R": {
+  "text": "Take the insider bridge loan",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "18L": {
+  "text": "Take the large Series A for hypergrowth",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Raise modestly, grow sustainably",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ }
+}

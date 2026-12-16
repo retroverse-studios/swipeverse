@@ -1,0 +1,198 @@
+{
+ "0L": {
+  "text": "Shield the flame with your own bodies",
+  "Power": "-",
+  "People": "+"
+ },
+ "0R": {
+  "text": "Feed it the last of the driftwood",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Welcome him and learn his craft",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Send him back into the cold",
+  "Power": "+",
+  "People": "-"
+ },
+ "2L": {
+  "text": "Heed her and break camp early",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "2R": {
+  "text": "Trust the old grounds and stay",
+  "Power": "-",
+  "Knowledge": "+"
+ },
+ "3L": {
+  "text": "Chase the herds across the barrens",
+  "Power": "-",
+  "Wealth": "+"
+ },
+ "3R": {
+  "text": "Hold near the safe camp",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "4L": {
+  "text": "March out and confront them",
+  "Power": "+",
+  "People": "-"
+ },
+ "4R": {
+  "text": "Quietly yield the far grounds",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "5L": {
+  "text": "Grant him the hunt",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "5R": {
+  "text": "Keep him at your side",
+  "Power": "-",
+  "People": "+"
+ },
+ "6L": {
+  "text": "Give her the extra ration",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "6R": {
+  "text": "Ration must be equal for all",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "7L": {
+  "text": "Nurse her through the sickness",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "7R": {
+  "text": "Name a new keeper at once",
+  "Power": "+",
+  "Knowledge": "-"
+ },
+ "8L": {
+  "text": "Learn every rite of the flame",
+  "Power": "+",
+  "Knowledge": "+"
+ },
+ "8R": {
+  "text": "Let the old ways die with her",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "9L": {
+  "text": "Charge it with spears",
+  "Power": "-",
+  "Wealth": "+"
+ },
+ "9R": {
+  "text": "Trap it with fire and pits",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Award it to the seasoned elder",
+  "Power": "+",
+  "People": "-"
+ },
+ "10R": {
+  "text": "Split the kill evenly between them",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "11L": {
+  "text": "Teach him the sacred spark",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "He is too young for the flame",
+  "Power": "+",
+  "People": "-"
+ },
+ "12L": {
+  "text": "Huddle close and burn the stores",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "12R": {
+  "text": "Send hunters out in the storm",
+  "Power": "-",
+  "Wealth": "+"
+ },
+ "13L": {
+  "text": "Move the whole tribe within",
+  "Power": "+",
+  "People": "+"
+ },
+ "13R": {
+  "text": "Keep it as a hunting outpost",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Accept the union",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "14R": {
+  "text": "Refuse and stand alone",
+  "Power": "+",
+  "People": "-"
+ },
+ "15L": {
+  "text": "Feed precious stores to the fire",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Refuse the wasteful rite",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "16L": {
+  "text": "Spend the moon training everyone",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Hunt now, learn later",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "17L": {
+  "text": "Cross while the way is open",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "17R": {
+  "text": "Wait for the ice to thicken",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "18L": {
+  "text": "Cradle the ember with your own body",
+  "Power": "-",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Rally the whole tribe to wall the wind",
+  "Wealth": "-",
+  "People": "+"
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "0L": {
+  "text": "Isolate the account, pull the mail logs, and hunt for who clicked",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Blast a company-wide phishing warning and quietly monitor",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Schedule it for the maintenance window three days out",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "1R": {
+  "text": "Patch now and eat the downtime — the exposure is too dangerous",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "2L": {
+  "text": "Commission the pentest — find the holes before attackers do",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "2R": {
+  "text": "Deploy the EDR — you need eyes on every endpoint now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "3L": {
+  "text": "Force an org-wide password reset immediately",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "3R": {
+  "text": "Reset only the accounts you can tie to the phish",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "4L": {
+  "text": "Revoke and re-scope everything today, business be damned",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "4R": {
+  "text": "Roll out a phased de-privileging plan with owners",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "5L": {
+  "text": "Let them run in a watched segment to learn their playbook",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Segment the network and cut them off now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "6L": {
+  "text": "Buy the premium feed — attribution and IOCs matter now",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Stick with open-source intel and community sharing",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "7L": {
+  "text": "Mandate MFA on every account, no exceptions",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7R": {
+  "text": "Require it only on privileged and remote accounts for now",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "8L": {
+  "text": "Disclose early to leadership and prep customer notice",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "8R": {
+  "text": "Investigate quietly and disclose only once confirmed",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Full transparency: timeline, scope, remediation steps",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "9R": {
+  "text": "Issue a tight, lawyer-approved minimal statement",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Run a full test restore and verify backup integrity offline",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Trust the green dashboard and move on",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Pull the plug — power down and disconnect everything now",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "11R": {
+  "text": "Isolate but keep systems live to preserve forensic evidence",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Negotiate and pay — you can't risk the leak or downtime",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "12R": {
+  "text": "Refuse to pay and commit to recovery on your own terms",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Restore from backups after scanning them in a clean-room",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Rebuild critical systems from known-good images from scratch",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Notify affected parties fully and promptly with guidance",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Delay notification until the investigation is airtight",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "15L": {
+  "text": "Make the case for a real security budget and mandate",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Promise to do more with less and rebuild goodwill",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "16L": {
+  "text": "Quietly pull that employee's activity trail yourself",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Loop in HR and legal before touching anything",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "17L": {
+  "text": "Hire and train an in-house team you control",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17R": {
+  "text": "Sign an MSSP for 24/7 monitoring and expertise",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18L": {
+  "text": "Commit to a defense-in-depth program with segmentation, logging, and drills",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "Patch the exact holes used and call it done",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "19L": {
+  "text": "'Security is a process, not a purchase — assume breach and keep testing.'",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "19R": {
+  "text": "'Trust your instincts, but prove them with evidence and least privilege.'",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ }
+}

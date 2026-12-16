@@ -1,0 +1,252 @@
+{
+ "0L": {
+  "text": "Descend into the crypts alone",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Summon the mage guild to court",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Refuse and assert royal command",
+  "Power": "+",
+  "Knowledge": "-"
+ },
+ "1R": {
+  "text": "Grant limited autonomy in exchange for aid",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "2L": {
+  "text": "Muster the border garrisons at once",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "2R": {
+  "text": "Send scholars to study it before acting",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "3L": {
+  "text": "Reconstruct the rites from crypt texts",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "3R": {
+  "text": "Let the village hedge-witches lead them",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "4L": {
+  "text": "Arrest the ringleaders",
+  "Power": "+",
+  "People": "-"
+ },
+ "4R": {
+  "text": "Invite them to help govern the mages",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Spend the treasury reforging the wards",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Bind the beasts with forbidden pacts",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "6L": {
+  "text": "Honor the old folk customs",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "6R": {
+  "text": "Ban the charms as ignorant panic",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Pay the tribute to buy time",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "7R": {
+  "text": "Refuse and prepare for war",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "8L": {
+  "text": "Accept the dangerous tutelage",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "8R": {
+  "text": "Decline and keep your mind your own",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "9L": {
+  "text": "Side with the guild and punish her",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "9R": {
+  "text": "Pardon her and take her into service",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Open the granaries to the refugees",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "10R": {
+  "text": "Seal the gates to conserve supplies",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "11L": {
+  "text": "Burn the tomes to seize control",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "11R": {
+  "text": "Preserve the knowledge, risk the chaos",
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Impose the tax",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "12R": {
+  "text": "Exempt the guild to keep them close",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Seal the barrow with the guild's aid",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "13R": {
+  "text": "Open it and claim what sleeps within",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "14L": {
+  "text": "Accept the dragon's pact",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Fight it with everything you have",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "15L": {
+  "text": "Back the cautious traditionalist",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "15R": {
+  "text": "Back the reformer",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Rule as a sorcerer-monarch, magic and crown as one",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Return magic to the people and rule humbly",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "17L": {
+  "text": "Root out all enemies with iron resolve",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "17R": {
+  "text": "Forgive and unite the fractured court",
+  "Power": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18L": {
+  "text": "As the monarch who tamed the waking world",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "18R": {
+  "text": "As the ruler who set the old magic free",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ }
+}

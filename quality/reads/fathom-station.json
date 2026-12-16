@@ -1,0 +1,257 @@
+{
+ "0L": {
+  "text": "Cut air ration and stretch supplies",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "0R": {
+  "text": "Break protocol and hail the corporate uplink",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "1L": {
+  "text": "Dim the lights to save air",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Keep the lights burning bright",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "2L": {
+  "text": "Push the crew to meet the quota",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "2R": {
+  "text": "Refuse and log a safety hold",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "3L": {
+  "text": "Grant the downtime",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "3R": {
+  "text": "Order drilling to continue",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "4L": {
+  "text": "Ping it aggressively with active sonar",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "4R": {
+  "text": "Go silent and observe",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "5L": {
+  "text": "Reroute mining to the vein",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5R": {
+  "text": "Flag it for study instead",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "6L": {
+  "text": "Recalibrate fully",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "6R": {
+  "text": "Trust the drift and log it",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Promise her a seat and calm the deck",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "7R": {
+  "text": "Confine her to quarters for morale",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "8L": {
+  "text": "Reel it in fast, whatever the cost",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "8R": {
+  "text": "Let it dive deeper for one more frame",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "9L": {
+  "text": "Seal it immediately, crew be damned",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "9R": {
+  "text": "Monitor and patch at shift change",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Signal back in the same rhythm",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Kill all external emissions and hide",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Authorize full quarantine",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "11R": {
+  "text": "Keep them working; you can't spare hands",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Send the dive team for the cache",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Leave the dead to the deep",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "13L": {
+  "text": "Follow the mapped path to the source",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "13R": {
+  "text": "Seal the data and protect the crew",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "14L": {
+  "text": "Dive to the source yourself",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Send a volunteer team with limits",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "15L": {
+  "text": "Side with the miners and their quota",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "15R": {
+  "text": "Side with the scientists and the deep",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "16L": {
+  "text": "Dump reserves into the lights and life support",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "16R": {
+  "text": "Reroute power to boost the sensor array",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Spend your last air venting to nudge them to your dock",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "17R": {
+  "text": "Guide them by the mapped light-rhythm",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "18L": {
+  "text": "Log the anomaly and request rotation home",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "18R": {
+  "text": "Volunteer to command the next descent",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ }
+}

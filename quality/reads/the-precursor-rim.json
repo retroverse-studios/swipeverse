@@ -1,0 +1,225 @@
+{
+ "0L": {
+  "text": "Commit a war fleet to secure the site",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "0R": {
+  "text": "Slip in a small science team quietly",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Heed her caution and advance slowly",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "1R": {
+  "text": "Push hard for data now",
+  "Power": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "2L": {
+  "text": "Reject their claim outright",
+  "Power": "+",
+  "People": "-"
+ },
+ "2R": {
+  "text": "Share findings to buy their peace",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "3L": {
+  "text": "Crack down with your officers",
+  "Power": "+",
+  "People": "-"
+ },
+ "3R": {
+  "text": "Negotiate and back-pay the crew",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "4L": {
+  "text": "Vow to respect their holy site",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "4R": {
+  "text": "Dismiss the claim as superstition",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "5L": {
+  "text": "Hire the mercenaries",
+  "Power": "+",
+  "Wealth": "-"
+ },
+ "5R": {
+  "text": "Decline and rely on your own ships",
+  "Power": "-",
+  "Wealth": "+"
+ },
+ "6L": {
+  "text": "Attempt a full manned docking",
+  "Power": "-",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Send only remote probes",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "7L": {
+  "text": "Rule in favor of House Varrus",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "7R": {
+  "text": "Rule in favor of the Concordance",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "8L": {
+  "text": "Accept the guild's loan",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "8R": {
+  "text": "Refuse and levy new colony taxes",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "9L": {
+  "text": "Meet them in open battle",
+  "Power": "-",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "9R": {
+  "text": "Pay them to disappear",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "10L": {
+  "text": "Publish the map to all the galaxy",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "10R": {
+  "text": "Seal it for military eyes only",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Approve weaponization",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "11R": {
+  "text": "Forbid it as too reckless",
+  "Power": "-",
+  "People": "+"
+ },
+ "12L": {
+  "text": "Purge the suspected agents",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "12R": {
+  "text": "Feed them false data instead",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "13L": {
+  "text": "Grant them asylum",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "13R": {
+  "text": "Turn them away to protect security",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "14L": {
+  "text": "Trigger full activation",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "14R": {
+  "text": "Attempt a cautious partial activation",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "15L": {
+  "text": "Launch a thorough investigation",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "15R": {
+  "text": "Rush emergency repairs",
+  "Power": "+",
+  "Wealth": "-"
+ },
+ "16L": {
+  "text": "Fund the final research push",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "16R": {
+  "text": "Divert the credits to the war fleet",
+  "Power": "+",
+  "Knowledge": "-"
+ },
+ "17L": {
+  "text": "Take command of the megastructure",
+  "Power": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17R": {
+  "text": "Hesitate and order a retreat",
+  "Power": "-",
+  "People": "-"
+ },
+ "18L": {
+  "text": "Mourn the fallen and rebuild from ashes",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "18R": {
+  "text": "Accept the ruin of your ambition",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "19L": {
+  "text": "Rule wisely as steward of the precursors",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "19R": {
+  "text": "Wield its power to reshape known space",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ }
+}

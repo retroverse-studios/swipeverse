@@ -1,0 +1,247 @@
+{
+ "0L": {
+  "text": "Join the convoy",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "0R": {
+  "text": "Sail alone and fast",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "1L": {
+  "text": "Address the grievances",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "1R": {
+  "text": "Dismiss him sharply",
+  "Power": "+",
+  "People": "-"
+ },
+ "2L": {
+  "text": "Ride it through",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "2R": {
+  "text": "Shelter and wait",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "3L": {
+  "text": "Take the extra cargo",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "3R": {
+  "text": "Decline, keep her trim",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "4L": {
+  "text": "Heed the old navigator",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "4R": {
+  "text": "Trust the printed chart",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "5L": {
+  "text": "Surrender a few hands",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "5R": {
+  "text": "Refuse and stall them",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "6L": {
+  "text": "Chance the shortcut",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "6R": {
+  "text": "Keep to known water",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "7L": {
+  "text": "Grant the ration",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "7R": {
+  "text": "Keep the cask locked",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "8L": {
+  "text": "Clear for action and fight",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-"
+ },
+ "8R": {
+  "text": "Crack on and flee",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "9L": {
+  "text": "Take the smuggling deal",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "9R": {
+  "text": "Refuse the contraband",
+  "Power": "+",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "10L": {
+  "text": "Work all hands to kedge off",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "10R": {
+  "text": "Jettison cargo to float free",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "11L": {
+  "text": "Side with the gunner",
+  "Power": "+",
+  "People": "-"
+ },
+ "11R": {
+  "text": "Side with the helmsman",
+  "Power": "+",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "12L": {
+  "text": "Submit to the survey",
+  "Power": "-",
+  "Wealth": "+",
+  "Knowledge": "+"
+ },
+ "12R": {
+  "text": "Bluff the lawyer off",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "13L": {
+  "text": "Buy the new charts",
+  "Wealth": "-",
+  "Knowledge": "+"
+ },
+ "13R": {
+  "text": "Trust your own reckoning",
+  "Power": "+",
+  "Wealth": "+",
+  "Knowledge": "-"
+ },
+ "14L": {
+  "text": "Divert for a surgeon",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+",
+  "Knowledge": "-"
+ },
+ "14R": {
+  "text": "Press on regardless",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "15L": {
+  "text": "Pledge the larger share",
+  "Power": "-",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "15R": {
+  "text": "Refuse the demand",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-"
+ },
+ "16L": {
+  "text": "Run before the wind",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "16R": {
+  "text": "Navigate careful and slow",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+",
+  "Knowledge": "+"
+ },
+ "17L": {
+  "text": "Pay the gratuity",
+  "Power": "-",
+  "Wealth": "+",
+  "People": "+"
+ },
+ "17R": {
+  "text": "Sneak through the fog",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "-",
+  "Knowledge": "+"
+ },
+ "18L": {
+  "text": "Settle the dues honestly",
+  "Power": "+",
+  "Wealth": "-",
+  "People": "+"
+ },
+ "18R": {
+  "text": "Contest it in court",
+  "Power": "+",
+  "Wealth": "+",
+  "People": "-",
+  "Knowledge": "-"
+ },
+ "19L": {
+  "text": "Toast the crew and the voyage",
+  "People": "+"
+ },
+ "19R": {
+  "text": "Begin planning the next passage",
+  "Knowledge": "+"
+ }
+}
